@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>연구실 현관</title>
+<title>삶의 비서실</title>
 <script id="hatch-space-target">
   (() => {
     const params = new URLSearchParams(location.hash.slice(1));
@@ -96,6 +96,60 @@
   .refresh-btn svg{transition:transform .5s ease}
   .refresh-btn.spinning svg{transform:rotate(360deg)}
   .foot-note{text-align:center;color:var(--sub);font-size:12.5px;margin:22px 0 0;line-height:1.6}
+
+  /* ---------- morning briefing ---------- */
+  .morning-line{
+    background:var(--teal);color:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+    padding:20px 20px 18px;margin-bottom:16px;
+  }
+  .morning-line .line-label{
+    display:flex;align-items:center;gap:7px;font-size:12px;font-weight:800;
+    letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:8px;
+  }
+  .morning-line p{margin:0;font-size:20px;line-height:1.5;font-weight:800;letter-spacing:-.01em;word-break:keep-all}
+  .mini-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+  .mini-head h2{font-size:15.5px;font-weight:800;margin:0;display:flex;align-items:center;gap:8px}
+  .mini-head h2 svg{color:var(--teal);flex:none}
+  .mini-head .meta{font-size:12px;color:var(--sub);white-space:nowrap}
+  .city-toggle{display:flex;gap:3px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:3px}
+  .city-toggle button{
+    border:0;background:transparent;border-radius:999px;min-height:34px;padding:0 14px;
+    font-size:13.5px;font-weight:700;color:var(--sub);transition:background .18s,color .18s;
+  }
+  .city-toggle button[aria-pressed="true"]{background:var(--teal);color:#fff}
+  .weather-main{display:flex;align-items:center;gap:16px}
+  .weather-ico{
+    flex:none;width:58px;height:58px;border-radius:18px;background:var(--yellow-bg);
+    color:#D97706;display:grid;place-items:center;
+  }
+  .weather-ico.rain{background:#E3EDFB;color:#2563EB}
+  .weather-ico.cloud{background:var(--bg2);color:#8A94A6}
+  .weather-now{flex:1;min-width:0}
+  .weather-now .temp{font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
+  .weather-now .cond{font-size:15px;font-weight:700;margin-top:2px}
+  .weather-now .city{font-size:12.5px;color:var(--sub);margin-top:2px}
+  .weather-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px;
+  }
+  .weather-stats div{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+  .weather-stats span{display:block;font-size:11.5px;font-weight:700;color:var(--sub)}
+  .weather-stats b{display:block;font-size:16px;margin-top:3px}
+  .weather-stats b.rain-chance{color:#2563EB}
+  .sched-list{list-style:none;margin:0;padding:0}
+  .sched{display:flex;align-items:flex-start;gap:12px;padding:11px 2px;border-top:1px solid var(--line)}
+  .sched:first-child{border-top:0;padding-top:2px}
+  .sched:last-child{padding-bottom:2px}
+  .sched .time{
+    flex:none;min-width:52px;text-align:center;background:var(--teal-tint);color:var(--teal);
+    border-radius:10px;padding:5px 6px;font-size:13px;font-weight:800;margin-top:1px;
+  }
+  .sched .time.allday{background:var(--bg2);color:var(--sub)}
+  .sched .body{flex:1;min-width:0}
+  .sched .body b{display:block;font-size:16px;line-height:1.45;word-break:keep-all}
+  .sched .body span{display:block;font-size:13px;color:var(--sub);margin-top:2px;line-height:1.5;word-break:keep-all}
+  .sched-empty{margin:0;font-size:16px;line-height:1.55;font-weight:700;word-break:keep-all}
+  .sched-next{margin:10px 0 0;font-size:13.5px;color:var(--sub);line-height:1.55;word-break:keep-all}
+  .sched-next b{color:var(--teal)}
 
   /* ---------- deadlines ---------- */
   .deadline-list{list-style:none;margin:0;padding:0}
@@ -288,7 +342,7 @@
 <body>
 
 <!-- ===================== WIDGET ===================== -->
-<section class="widget" aria-label="연구실 현관 위젯">
+<section class="widget" aria-label="삶의 비서실 위젯">
   <div class="w-eyebrow" id="wDate">오늘</div>
   <div class="w-dday" id="wDday">–</div>
   <p class="w-title" id="wTitle"></p>
@@ -299,7 +353,7 @@
 <div class="app">
 <main class="wrap">
   <header>
-    <div class="eyebrow">Lab Entrance · Briefing</div>
+    <div class="eyebrow">LIFE BUTLER · BRIEFING</div>
     <h1 id="dateTitle">오늘</h1>
     <p class="subtitle" id="dateSub"></p>
   </header>
@@ -316,12 +370,45 @@
   </a>
 
   <div class="tabs" role="tablist" aria-label="탭">
-    <button type="button" role="tab" id="tab-brief" aria-selected="true" aria-controls="panel-brief">오늘 브리핑</button>
+    <button type="button" role="tab" id="tab-brief" aria-selected="true" aria-controls="panel-brief">아침 브리핑</button>
     <button type="button" role="tab" id="tab-links" aria-selected="false" aria-controls="panel-links">바로가기</button>
   </div>
 
-  <!-- ========== 오늘 브리핑 탭 ========== -->
+  <!-- ========== 아침 브리핑 탭 ========== -->
   <section class="panel" id="panel-brief" role="tabpanel" aria-labelledby="tab-brief">
+    <div class="morning-line">
+      <div class="line-label">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/><circle cx="12" cy="12" r="3.2"/></svg>
+        오늘의 한 줄
+      </div>
+      <p id="dailyLine">오늘의 한 줄은 아직 안 적혀 있어.</p>
+    </div>
+
+    <div class="card">
+      <div class="mini-head">
+        <h2>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 12 4 4 0 0 0 7 19Z"/></svg>
+          오늘 날씨
+        </h2>
+        <div class="city-toggle" role="group" aria-label="날씨 도시 선택">
+          <button type="button" id="city-nhatrang" aria-pressed="false">나트랑</button>
+          <button type="button" id="city-busan" aria-pressed="false">부산</button>
+        </div>
+      </div>
+      <div id="weatherBody" aria-live="polite"></div>
+    </div>
+
+    <div class="card">
+      <div class="mini-head">
+        <h2>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+          오늘 일정
+        </h2>
+        <span class="meta" id="schedMeta"></span>
+      </div>
+      <div id="schedBody"></div>
+    </div>
+
     <div class="sec-head">
       <h2>
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
@@ -409,6 +496,21 @@
   var STORE_KEY = "oneul-yeongu-peulraen-v1";
   var SEMI_URL = "https://wonjaehyeon158-svg.github.io/semiconductor-news/";
   var YT_URL = "https://wonjaehyeon158-svg.github.io/yutyubeu-gipge-ilggi/";
+
+  /* ===== SCHEDULE: 매일 아침 Muse가 이 블록만 갈아끼움 =====
+     형식: "YYYY-MM-DD": {
+       line: "오늘의 한 줄",
+       items: [ { time:"09:00", title:"일정 이름", note:"메모" } ]  // time·note는 없어도 됨
+     }
+     지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
+  var SCHEDULE = {
+    "2026-12-11": {
+      line: "오늘은 바호폭포 가는 날. 물놀이 준비하고, 돌아오면 푹 쉬어.",
+      items: [
+        { title: "바호폭포 투어" }
+      ]
+    }
+  };
 
   var DEADLINES = [
     { date:"2026-12-17", title:"PSK-이녹스 웨비나", note:"웨비나 참석" },
@@ -503,6 +605,170 @@
     if(text != null) n.textContent = text;
     return n;
   }
+  function dateKey(d){
+    return d.getFullYear() + "-" +
+      String(d.getMonth()+1).padStart(2,"0") + "-" +
+      String(d.getDate()).padStart(2,"0");
+  }
+
+  /* ---------- morning: daily line + schedule (from SCHEDULE) ---------- */
+  function renderMorning(){
+    var entry = SCHEDULE[dateKey(today)] || {};
+    if(entry.line) $("dailyLine").textContent = entry.line;
+    var items = Array.isArray(entry.items) ? entry.items.filter(function(i){ return i && i.title; }) : [];
+    $("schedMeta").textContent = items.length ? items.length + "개" : "";
+    var body = $("schedBody"); body.innerHTML = "";
+    if(items.length){
+      var list = el("ul", "sched-list");
+      items.forEach(function(item){
+        var li = el("li", "sched");
+        li.appendChild(el("span", "time mono" + (item.time ? "" : " allday"), item.time || "하루"));
+        var b = el("div", "body");
+        b.appendChild(el("b", null, item.title));
+        if(item.note) b.appendChild(el("span", null, item.note));
+        li.appendChild(b);
+        list.appendChild(li);
+      });
+      body.appendChild(list);
+    } else {
+      body.appendChild(el("p", "sched-empty", "오늘은 정해진 일정이 없어"));
+      var tomorrow = new Date(today.getTime() + 86400000);
+      var next = SCHEDULE[dateKey(tomorrow)];
+      var nextItems = next && Array.isArray(next.items)
+        ? next.items.filter(function(i){ return i && i.title; }) : [];
+      if(nextItems.length){
+        var p = el("p", "sched-next");
+        p.appendChild(document.createTextNode("내일은 "));
+        p.appendChild(el("b", null, nextItems.map(function(i){ return i.title; }).join(", ")));
+        p.appendChild(document.createTextNode(" 일정이 있어."));
+        body.appendChild(p);
+      }
+    }
+  }
+
+  /* ---------- morning: weather (Open-Meteo, fetched on open) ---------- */
+  var CITIES = {
+    nhatrang: { name:"나트랑", sub:"베트남 나트랑", lat:12.2388, lon:109.1967, tz:"Asia/Ho_Chi_Minh" },
+    busan:    { name:"부산",   sub:"부산",         lat:35.1796, lon:129.0756, tz:"Asia/Seoul" }
+  };
+  /* 여행 기간(12/13까지)은 나트랑, 그 뒤로는 부산이 기본 */
+  var weatherCity = dateKey(today) <= "2026-12-13" ? "nhatrang" : "busan";
+  var weatherCache = {};
+  var weatherSeq = 0;
+
+  function weatherInfo(code){
+    var map = {
+      0:["맑음","sun"], 1:["대체로 맑음","sun"], 2:["부분적으로 흐림","partly"],
+      3:["흐림","cloud"], 45:["안개","fog"], 48:["안개","fog"],
+      51:["이슬비","rain"], 53:["이슬비","rain"], 55:["이슬비","rain"],
+      56:["어는 이슬비","rain"], 57:["어는 이슬비","rain"],
+      61:["약한 비","rain"], 63:["비","rain"], 65:["강한 비","rain"],
+      66:["어는 비","rain"], 67:["어는 비","rain"],
+      71:["약한 눈","snow"], 73:["눈","snow"], 75:["강한 눈","snow"], 77:["눈알갱이","snow"],
+      80:["소나기","rain"], 81:["소나기","rain"], 82:["강한 소나기","rain"],
+      85:["눈 소나기","snow"], 86:["눈 소나기","snow"],
+      95:["천둥번개","thunder"], 96:["우박 동반 천둥번개","thunder"], 99:["우박 동반 천둥번개","thunder"]
+    };
+    var hit = map[code];
+    return hit ? { label:hit[0], group:hit[1] } : { label:"날씨 정보", group:"cloud" };
+  }
+  function weatherIcon(group, isDay){
+    var s = 'width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+    if(group === "sun" && !isDay)
+      return '<svg ' + s + '><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5Z"/></svg>';
+    if(group === "sun")
+      return '<svg ' + s + '><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg>';
+    if(group === "partly")
+      return '<svg ' + s + '><path d="M12 3v1.8M4.6 5.6l1.3 1.3M19.4 5.6l-1.3 1.3"/><path d="M8.5 10.5a3.5 3.5 0 0 1 6.9-1"/><path d="M17.5 20a3.8 3.8 0 0 0 .3-7.6A5.2 5.2 0 0 0 7.6 14 3.4 3.4 0 0 0 8.2 20Z"/></svg>';
+    if(group === "rain")
+      return '<svg ' + s + '><path d="M17.5 15a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 8 4 4 0 0 0 7 15Z"/><path d="M8.5 18l-1 2.5M12.5 18l-1 2.5M16.5 18l-1 2.5"/></svg>';
+    if(group === "thunder")
+      return '<svg ' + s + '><path d="M17.5 14a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 7 4 4 0 0 0 7 14Z"/><path d="M12.5 14.5 9.5 19h3l-2 3.5"/></svg>';
+    if(group === "snow")
+      return '<svg ' + s + '><path d="M17.5 15a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 8 4 4 0 0 0 7 15Z"/><path d="M8 18.5h.01M12 20h.01M16 18.5h.01" stroke-width="3"/></svg>';
+    if(group === "fog")
+      return '<svg ' + s + '><path d="M17.5 13a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 6 4 4 0 0 0 7 13Z"/><path d="M5 17h14M7 20.5h10"/></svg>';
+    return '<svg ' + s + '><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 12 4 4 0 0 0 7 19Z"/></svg>';
+  }
+  function renderWeather(cityKey, data){
+    var city = CITIES[cityKey];
+    var cur = data.current || {};
+    var daily = data.daily || {};
+    var info = weatherInfo(cur.weather_code);
+    var body = $("weatherBody"); body.innerHTML = "";
+
+    var main = el("div", "weather-main");
+    var icoCls = (info.group === "rain" || info.group === "thunder" || info.group === "snow") ? " rain"
+      : (info.group === "cloud" || info.group === "fog") ? " cloud" : "";
+    var ico = el("div", "weather-ico" + icoCls);
+    ico.innerHTML = weatherIcon(info.group, cur.is_day !== 0);
+    main.appendChild(ico);
+    var now = el("div", "weather-now");
+    now.appendChild(el("div", "temp mono",
+      cur.temperature_2m != null ? Math.round(cur.temperature_2m) + "°" : "–°"));
+    now.appendChild(el("div", "cond", info.label));
+    now.appendChild(el("div", "city", city.sub + " · Open-Meteo"));
+    main.appendChild(now);
+    body.appendChild(main);
+
+    function stat(label, value, cls){
+      var d = document.createElement("div");
+      d.appendChild(el("span", null, label));
+      d.appendChild(el("b", "mono" + (cls ? " " + cls : ""), value));
+      return d;
+    }
+    var max = daily.temperature_2m_max && daily.temperature_2m_max[0];
+    var min = daily.temperature_2m_min && daily.temperature_2m_min[0];
+    var rain = daily.precipitation_probability_max && daily.precipitation_probability_max[0];
+    var stats = el("div", "weather-stats");
+    stats.appendChild(stat("최고 기온", max != null ? Math.round(max) + "°" : "–"));
+    stats.appendChild(stat("최저 기온", min != null ? Math.round(min) + "°" : "–"));
+    stats.appendChild(stat("비 올 확률", rain != null ? Math.round(rain) + "%" : "–", "rain-chance"));
+    body.appendChild(stats);
+  }
+  function loadWeather(){
+    var cityKey = weatherCity;
+    var city = CITIES[cityKey];
+    $("city-nhatrang").setAttribute("aria-pressed", cityKey === "nhatrang" ? "true" : "false");
+    $("city-busan").setAttribute("aria-pressed", cityKey === "busan" ? "true" : "false");
+    if(weatherCache[cityKey]){ renderWeather(cityKey, weatherCache[cityKey]); return; }
+    var seq = ++weatherSeq;
+    var body = $("weatherBody"); body.innerHTML = "";
+    var box = el("div", "skeleton");
+    box.setAttribute("aria-label", city.name + " 날씨 불러오는 중");
+    ["w60","w45"].forEach(function(w){ box.appendChild(el("i", w)); });
+    body.appendChild(box);
+
+    var url = "https://api.open-meteo.com/v1/forecast" +
+      "?latitude=" + city.lat + "&longitude=" + city.lon +
+      "&current=temperature_2m,weather_code,is_day" +
+      "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max" +
+      "&timezone=" + encodeURIComponent(city.tz) + "&forecast_days=1";
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 12000) : null;
+    fetch(url, { signal: ctrl ? ctrl.signal : undefined })
+      .then(function(res){
+        if(timer) clearTimeout(timer);
+        if(!res.ok) throw new Error("http " + res.status);
+        return res.json();
+      })
+      .then(function(data){
+        weatherCache[cityKey] = data;
+        if(seq === weatherSeq && weatherCity === cityKey) renderWeather(cityKey, data);
+      })
+      .catch(function(){
+        if(seq !== weatherSeq || weatherCity !== cityKey) return;
+        body.innerHTML = "";
+        var err = el("div", "brief-error");
+        err.appendChild(el("p", null, city.name + " 날씨를 가져오지 못했어."));
+        err.appendChild(el("p", "sub", "연결을 확인하고 다시 시도해 줘."));
+        var retry = el("button", "retry-btn", "날씨 다시 불러오기");
+        retry.type = "button";
+        retry.addEventListener("click", loadWeather);
+        err.appendChild(retry);
+        body.appendChild(err);
+      });
+  }
 
   /* ---------- header ---------- */
   function renderHeader(){
@@ -511,7 +777,7 @@
     var h = new Date().getHours();
     $("dateSub").textContent =
       h < 6  ? "늦은 밤이에요. 브리핑만 가볍게 보고 쉬세요." :
-      h < 11 ? "좋은 아침이에요. 오늘 브리핑부터 확인해요." :
+      h < 11 ? "좋은 아침이에요. 아침 브리핑부터 확인해요." :
       h < 14 ? "점심은 챙겼어요? 오후 브리핑이 나왔는지 봐요." :
       h < 18 ? "오후예요. 새 뉴스와 마감부터 확인해요." :
       h < 23 ? "하루 마무리 전에 내일 마감까지 확인해요." :
@@ -551,12 +817,12 @@
   /* ---------- widget ---------- */
   function renderWidget(){
     $("wDate").textContent =
-      (today.getMonth()+1) + "/" + today.getDate() + " " + WEEK[today.getDay()] + " · 연구실 현관";
+      (today.getMonth()+1) + "/" + today.getDate() + " " + WEEK[today.getDay()] + " · 삶의 비서실";
     var items = sortedDeadlines();
     var next = items.filter(function(d){ return d.diff >= 0; })[0];
     if(!next){
       $("wDday").textContent = "마감 없음";
-      $("wTitle").textContent = "오늘 브리핑을 확인해 보세요.";
+      $("wTitle").textContent = "아침 브리핑을 확인해 보세요.";
       $("wList").innerHTML = "";
       return;
     }
@@ -905,6 +1171,8 @@
   $("tab-brief").addEventListener("click", function(){ switchTab("brief"); });
   $("tab-links").addEventListener("click", function(){ switchTab("links"); });
   $("refreshBtn").addEventListener("click", loadBriefing);
+  $("city-nhatrang").addEventListener("click", function(){ weatherCity = "nhatrang"; loadWeather(); });
+  $("city-busan").addEventListener("click", function(){ weatherCity = "busan"; loadWeather(); });
 
   $("linkForm").addEventListener("submit", function(ev){
     ev.preventDefault();
@@ -924,6 +1192,8 @@
   });
 
   renderHeader();
+  renderMorning();
+  loadWeather();
   renderDeadlines();
   renderWidget();
   renderIdeas();
