@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>유튜브 깊게 읽기</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&display=swap">
+<style>
+:root{color-scheme:light;
+--bg:#FAF7F0;--section:#F5EFE3;--surface:#FFFFFF;--text:#1A1A1A;--dim:#6B7280;
+--border:#E8E2D6;--teal:#0E4F4A;--deep:#14532D;--coral:#FF7A59;--warn:#FFF7D6;
+--teal-tint:#E4EFEc;--coral-tint:#FFEAE3;--green:#16A34A;--red:#DC2626;
+--radius:20px;--shadow:0 2px 10px rgba(26,26,26,.05),0 1px 3px rgba(26,26,26,.04);
+--mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);
+font-family:Pretendard,"Pretendard Variable","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0;min-height:36px}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+a{color:var(--teal)}
+main{max-width:520px;margin:0 auto;padding:30px 16px 128px}
+h1{font-size:27px;font-weight:800;line-height:1.3;margin:0;letter-spacing:-.02em}
+h2{font-size:18px;font-weight:800;line-height:1.4;margin:0;letter-spacing:-.01em}
+.eyebrow{font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--teal);
+letter-spacing:.14em;text-transform:uppercase;margin:0 0 7px}
+.sub{color:var(--dim);font-size:14px;margin:9px 0 0;line-height:1.65}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+padding:19px 18px;box-shadow:var(--shadow)}
+.stack{display:flex;flex-direction:column;gap:13px;margin-top:16px}
+.meta{color:var(--dim);font-family:var(--mono);font-size:12px;font-weight:500}
+.row{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.badge{display:inline-block;border-radius:999px;padding:3px 10px;font-size:11.5px;font-weight:800;
+background:var(--teal-tint);color:var(--teal);line-height:1.5}
+.badge.series{background:var(--coral-tint);color:#C24E33}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}
+.stat{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+padding:14px 14px 12px;box-shadow:var(--shadow)}
+.stat b{display:block;font-family:var(--mono);font-size:24px;font-weight:800;line-height:1.15;color:var(--teal)}
+.stat b small{font-family:Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif;
+font-size:12.5px;font-weight:700;color:var(--dim);margin-left:2px}
+.stat span{display:block;font-size:12px;font-weight:600;color:var(--dim);margin-top:3px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:6px 14px;border-radius:999px;
+background:var(--surface);border:1px solid var(--border);color:var(--dim);
+font-size:14px;font-weight:700;box-shadow:var(--shadow)}
+.chip-cnt{font-family:var(--mono);font-size:12px;font-weight:700;opacity:.75}
+.chip.sel{background:var(--teal);border-color:var(--teal);color:#fff}
+.deep-head{display:block;width:100%;text-align:left}
+.deep-title{font-size:19px;font-weight:800;line-height:1.42;letter-spacing:-.01em;margin:11px 0 7px}
+.oneline{color:var(--dim);font-size:14.5px;line-height:1.65;margin:0}
+.expand-hint{display:flex;align-items:center;justify-content:space-between;gap:8px;
+margin-top:15px;font-weight:800;font-size:14.5px;color:var(--teal);min-height:36px}
+.plus{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;flex:none;
+border-radius:50%;background:var(--coral);color:#fff;transition:transform .2s}
+.plus svg{width:17px;height:17px}
+.open .plus{transform:rotate(45deg)}
+.deep-body{display:none;border-top:1px solid var(--border);margin-top:16px;padding-top:4px}
+.open .deep-body{display:block}
+.intro{font-size:15.5px;line-height:1.78;margin:14px 0 0}
+.caveat{margin-top:14px;background:var(--warn);border:1px solid #F1E2A4;border-radius:14px;
+padding:13px 15px;font-size:14px;line-height:1.65}
+.points{margin:20px 0 0;padding:0;list-style:none;counter-reset:pt}
+.points li{counter-increment:pt;position:relative;padding:0 0 0 40px;margin:0 0 16px;
+font-size:15.5px;line-height:1.78}
+.points li::before{content:counter(pt);position:absolute;left:0;top:3px;width:27px;height:27px;
+border-radius:50%;background:var(--teal-tint);color:var(--teal);font-family:var(--mono);
+display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800}
+.meaning{margin-top:22px;background:var(--section);border-radius:16px;padding:17px}
+.meaning h3{font-size:15px;font-weight:800;color:var(--deep);margin:0 0 7px}
+.meaning p{margin:0;font-size:15.5px;line-height:1.75}
+.term{display:inline;min-height:0;padding:2px 1px;margin:-2px -1px;font-weight:800;color:inherit;
+text-decoration:underline dotted var(--teal) 2px;text-underline-offset:4px;border-radius:4px}
+.term:active{background:var(--teal-tint)}
+.cta{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:52px;
+border-radius:999px;background:#111111;color:#fff;font-weight:800;
+font-size:15.5px;margin-top:18px;text-decoration:none}
+.cta svg{width:17px;height:17px;flex:none}
+.conn{margin-top:20px}
+.conn h3{font-size:15px;font-weight:800;margin:0 0 9px}
+.conn a{display:block;background:var(--bg);border:1px solid var(--border);border-radius:14px;
+padding:13px 15px;margin:8px 0;text-decoration:none;color:var(--text);
+font-weight:700;font-size:14.5px;line-height:1.55}
+.conn a small{display:block;color:var(--dim);font-weight:600;font-size:13.5px;margin-top:4px;line-height:1.6}
+.conn .none{color:var(--dim);font-size:14px;margin:0}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:30;
+background:rgba(255,255,255,.97);border-top:1px solid var(--border);
+padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+.tabbar-in{max-width:520px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr)}
+.tab{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 2px 8px;
+font-size:12px;font-weight:700;color:var(--dim);min-height:60px}
+.tab svg{width:54px;height:30px;padding:5px 15px;border-radius:999px}
+.tab.sel{color:var(--teal);font-weight:800}
+.tab.sel svg{background:var(--teal-tint)}
+.summary-num{margin:12px 0 0;padding:0;list-style:none;counter-reset:sm}
+.summary-num li{counter-increment:sm;position:relative;padding-left:26px;margin:9px 0;
+font-size:15px;line-height:1.72}
+.summary-num li::before{content:counter(sm);position:absolute;left:0;top:1px;
+font-family:var(--mono);font-size:13px;font-weight:800;color:var(--teal);
+background:var(--teal-tint);width:20px;height:20px;border-radius:50%;
+display:flex;align-items:center;justify-content:center}
+.src-links{margin-top:14px;border-top:1px solid var(--border);padding-top:6px}
+.src-links a{display:flex;align-items:center;gap:7px;min-height:44px;font-weight:700;
+font-size:14.5px;text-decoration:none;line-height:1.5;padding:4px 0;color:var(--teal)}
+.src-links svg{width:15px;height:15px;flex:none}
+.calendar{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+padding:18px 14px 14px;box-shadow:var(--shadow);margin-top:16px}
+.calendar h2{font-size:17px;padding:0 4px}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;margin-top:12px}
+.cal-dow{text-align:center;color:var(--dim);font-size:12px;font-weight:800;padding:4px 0}
+.cal-day{min-height:54px;border-radius:12px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:1px;color:var(--dim);font-family:var(--mono);
+font-size:14.5px;font-weight:700;padding:4px 0}
+.cal-day.has{background:var(--teal-tint);color:var(--text)}
+.cal-day.sel{background:var(--teal);color:#fff}
+.cal-day .cnt{font-size:10.5px;font-weight:800;color:var(--teal);line-height:1.2}
+.cal-day.sel .cnt{color:#fff}
+.cal-day:disabled{opacity:.38;cursor:default}
+.arch-item{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:13px 2px;
+border-bottom:1px solid var(--border);min-height:52px}
+.arch-item:last-child{border-bottom:0}
+.arch-item .t{flex:1;font-weight:700;font-size:14.5px;line-height:1.5}
+.search{display:flex;align-items:center;gap:8px;background:var(--surface);
+border:1px solid var(--border);border-radius:999px;
+padding:4px 8px 4px 16px;box-shadow:var(--shadow);margin-top:16px}
+.search svg{width:18px;height:18px;color:var(--dim);flex:none}
+.search input{flex:1;border:0;background:none;font:inherit;font-size:15.5px;color:var(--text);
+min-height:44px;outline:none;min-width:0}
+.search input::placeholder{color:var(--dim)}
+.term-card{display:block;width:100%;text-align:left}
+.term-name{font-size:17px;font-weight:800}
+.term-def{color:var(--dim);font-size:14px;line-height:1.65;margin:5px 0 0}
+.empty{text-align:center;color:var(--dim);font-weight:700;padding:44px 20px}
+.sheet-wrap{position:fixed;inset:0;z-index:50}
+.sheet-bg{position:absolute;inset:0;background:rgba(26,26,26,.45);width:100%;min-height:0}
+.sheet{position:absolute;left:0;right:0;bottom:0;margin:0 auto;max-width:520px;max-height:86vh;
+overflow-y:auto;background:var(--surface);border-radius:24px 24px 0 0;
+padding:14px 22px calc(24px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+animation:sheet-up .25s ease-out}
+@keyframes sheet-up{from{transform:translateY(100%)}to{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.sheet{animation:none}.plus{transition:none}}
+.grab{width:44px;height:5px;border-radius:99px;background:var(--border);margin:0 auto 16px}
+.sheet h2{font-size:23px}
+.sheet .def{font-size:16px;line-height:1.78;margin:12px 0 0}
+.sheet .from{color:var(--dim);font-size:13.5px;line-height:1.65;margin:16px 0 0}
+.foot-note{color:var(--dim);font-size:12.5px;line-height:1.65;margin:24px 4px 0}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav class="tabbar" aria-label="주요 탭"><div class="tabbar-in" id="tabbar"></div></nav>
+<div id="sheet-root"></div>
+<script>
+var DATA = {"videos": [{"num": 1, "channel": "크랩", "title": "나 진짜 예쁜 패딩 샀는데…", "id": "zVL2HCDEWWo", "dur": "4:20", "intro": "본격적인 겨울에 접어들었지만 남쪽에서는 반팔을 입는 사람이 나타나고, 주말 비에 개장 앞둔 스키장 눈마저 녹았다. 12월 초부터 이례적인 고온이 12월 기온 기록을 갈아치우고 있다.", "caveat": "", "points": ["12월 초부터 이례적인 고온이 이어졌다. 제주 성산 낮 최고 기온은 25.4도까지 올라 역대 12월 최고 기온을 경신했고, 부산도 20.9도까지 오르며 1904년 기상 관측을 시작한 이래 가장 높은 12월 기온을 기록했다. 최근 닷새 사이 전국 97개 기상 관측 지점 중 약 40곳에서 12월 최고 기온 기록이 새로 쓰였다.", "원인은 슈퍼 엘니뇨를 넘어선 메가 엘니뇨다. 엘니뇨가 나타나면 남서쪽에서 더운 공기가 들어오는 형태가 되는데, 지금은 남서풍이 강화되면서 우리나라 쪽으로 따뜻한 공기가 들어오고 있다. 본래 북서쪽에서 들어와야 할 찬 공기는 남서풍에 밀려 힘을 못 쓴다.", "찬 공기가 유난히 약한 데는 유라시아 대륙의 고온도 한몫한다. 유라시아 서쪽이 더워서, 추위를 먹고 사는 시베리아 고기압이 강해지지 못했고 눈도 적게 왔다. 시베리아 고기압이 못 자란 상태에서 엘니뇨로 남서풍까지 강화돼 지금처럼 덥다.", "그렇다고 한파가 없는 겨울은 아니다. 따뜻한 겨울이 한동안 이어지고 다음 주까지 큰 추위는 안 보이지만, 기류가 바뀌어 북쪽에서 한기가 내려오면 강한 한파가 올 수 있다. 북극 해빙이 많이 녹은 지금, 따뜻함과 한파가 극단적으로 공존하는 상태다.", "앞으로의 겨울은 따뜻한 쪽으로 기울지만 한파도 반복된다. 따뜻한 겨울이 확률적으로 더 많아지고, 겨울은 짧아지고 평균 기온은 올라가고 한파 일수와 눈은 줄어드는 방향이다. 다만 한 번씩 강한 한파가 오는 패턴이 자주 보일 전망이다."], "meaning": "따뜻하다고 끝이 아니라, 따뜻함과 혹한이 번갈아 오는 낯선 겨울이 일상이 될 수 있다는 것.", "oneline": "패딩 샀는데 반팔 날씨 — 올해 겨울은 따뜻함과 한파가 번갈아 오는 겨울이다.", "terms": ["메가 엘니뇨", "시베리아 고기압", "북극 해빙"], "connected": [], "connNone": false, "url": "https://www.youtube.com/watch?v=zVL2HCDEWWo", "time": "12/8 17:07", "series": ""}, {"num": 2, "channel": "크랩", "title": "30년 전 사라진 조선총독부, 여전히 살아 있었다고?!", "id": "LcmDn9AeKto", "dur": "1:15", "intro": "100년 전 경복궁 안에 세워진 일본제국주의의 상징 조선총독부. 30년 전 철거됐는데, 그 잔해를 아직도 볼 수 있는 곳이 있다.", "caveat": "", "points": ["조선총독부 청사는 1926년 서울 경복궁 안에 세워진 일본제국주의의 상징이자 심장부였다. 광복 이후 중앙청과 국립중앙박물관 등으로 쓰이다 30년 전, 역사를 바로 세우고 경복궁을 복원하겠다는 명분으로 1년에 걸쳐 철거됐다.", "철거된 잔해는 충남 천안 독립기념관의 '조선총독부 철거 부재 전시 공원'에 전시돼 있다. 최근 독립운동가들의 첩보 로맨스를 다룬 한 드라마에 조선총독부 철거 장면과 잔해가 나와 모처럼 큰 관심을 받았다.", "공원은 의도적으로 어둡고 음산하게 설계됐다. 독립기념관 안에서도 서편, 해가 지는 위치에 두어 일본 제국이 저물어감을 상징했고, 계속 응달이라 홀대하는 느낌도 뒀다.", "총독부 건물 맨 위에 있던 첨탑은 일부러 낮은 곳에 배치했다. 관람객이 위에서 아래로 내려다보는 시선을 만들려는 의도다."], "meaning": "철거한 잔해를 없애지 않고 남겨두는 것도 역사를 기억하는 방식이라는 것.", "oneline": "사라진 줄 알았던 조선총독부는 천안 독립기념관에 잔해로 남아 있다.", "terms": ["조선총독부", "부재", "첨탑"], "connected": [{"label": "2026-12-07 크랩 \"아직도 남아 있다는 조선총독부, 직접 가봤습니다\"", "url": "https://www.youtube.com/watch?v=9C3gSKrq1bs", "reason": "같은 독립기념관 부재 전시 공원을 다룬 본편(5:40)으로, 잔해를 남긴 이유와 배치의 뜻을 자세히 푼다."}], "connNone": false, "url": "https://www.youtube.com/watch?v=LcmDn9AeKto", "time": "12/8 07:00", "series": ""}, {"num": 3, "channel": "크랩", "title": "전시품이 낡아 사라지도록 놔두는 전시장이 있다?!", "id": "lm3OLV_EG8E", "dur": "1:16", "intro": "독립기념관 부재 전시 공원 정중앙에 낡고 방치된 듯 서 있는 첨탑. 그 모습에도 숨은 의도가 있었다.", "caveat": "", "points": ["첨탑 주변의 석재들은 불안하게 붙어 있고 조금씩 해지는 부분이 있으며, 풀도 내부에서 자라고 있다. 점차 망가져 천천히 소멸되어 가는 과정 자체가 조선총독부에 대한 의미를 담는 것이라는 설명이다.", "훼손되지 않을 정도면 만져봐도 무방하다. 전시품을 유리관 안에 가두는 대신, 관람객이 직접 만질 수 있게 둔 것이다.", "첨탑 주변에는 시간이 흐르면서 떨어져 나온 조각들도 있었다. 그중 커다란 글씨가 눈에 띄었는데, 바로 건물의 기초를 세운 것을 기념하기 위해 설치하는 정초석이다. 한국은행이나 서울역 등 일제강점기에 지어진 주요 건축물에서도 볼 수 있다.", "보통 정초석 한쪽에는 당시 연호와 조선 총독의 이름 등이 남아 있어야 하지만, 조선총독부의 정초석은 텅 비어 있었다. 해방 이후에 다 지워진 상태다. 일본 왕의 호를 쓰는 식으로 돼 있어, 예를 들어 일본 왕이 다이쇼였다면 '다이쇼 몇 년'이라고 써 있었기 때문에 이를 싫어한 훼손 행위들이 있었다는 설명이다.", "공원 곳곳에서는 거대한 기둥이나 벽장식 등 각종 부재가 눈길을 끌었다. 당시 최고의 품질을 자랑하는 서울 창신동 채석장 등지의 석재로 만든 부재는 철거 후 30년이 지난 지금도 상태가 양호했다."], "meaning": "잔해가 천천히 소멸되어 가는 과정 자체가 전시의 일부라는 것.", "oneline": "낡아가는 것 자체가 전시 — 정초석의 빈칸에는 해방 이후 지워진 연호가 있었다.", "terms": ["정초석", "부재"], "connected": [{"label": "2026-12-07 크랩 \"아직도 남아 있다는 조선총독부, 직접 가봤습니다\"", "url": "https://www.youtube.com/watch?v=9C3gSKrq1bs", "reason": "같은 공원의 본편."}, {"label": "2026-12-08 크랩 \"30년 전 사라진 조선총독부, 여전히 살아 있었다고?!\"", "url": "https://www.youtube.com/watch?v=LcmDn9AeKto", "reason": "같은 날 올라온 같은 공원 시리즈."}], "connNone": false, "url": "https://www.youtube.com/watch?v=lm3OLV_EG8E", "time": "12/8 07:00", "series": ""}, {"num": 4, "channel": "비디오머그", "title": "주민에겐 월 100달러, 1조 원 도시를 세우겠다는 남자", "id": "zIvgpX-vjzs", "dur": "1:39", "intro": "사람 한 명당 한 표가 아니라 땅 1㎡당 한 표. 카리브해의 작은 섬에 이런 규칙이 돌아가는 도시를 만들겠다는 남자가 있다.", "caveat": "", "points": ["주인공은 벨기에 출신 비트코인 부호 올리비에 얀선스다. 비트코인 초창기부터 투자했고, 10년 가까이 네비스섬에 살면서 투자 시민권으로 국적을 얻었다. 그가 추진하는 사업의 이름은 '데스티니'다.", "구상은 섬의 약 12%를 개발해 세금이 없고 자치 경비대가 지키는 그들만의 도시를 짓는 것이다. AP는 이 거래를 10억 달러, 우리 돈 1조 3,200억 원 규모로 보도했다.", "주민에게는 매달 100달러를 주겠다고 했다. 사업이 수익을 내기 전까지 네비스 주민 한 사람당 매달 100달러를 주는 것으로, 작년 11월 처음 제시한 1인당 약 11달러의 9배다. 주민 13,000여 명이 모두 받으면 1년에 1,580만 달러가 든다. 다만 이 돈은 정부와 맺는 협정에 적힌 의무 사항은 아니다.", "네비스 행정부와 사업자는 최근 큰 틀의 합의에 도달했다."], "meaning": "국가가 돈이 필요해지면 자본가에게 어디까지 권한을 넘겨줄 수 있는지를 묻는 거래다.", "oneline": "땅 1㎡당 한 표, 주민에겐 월 100달러 — 비트코인 부호가 카리브해에 세우겠다는 도시.", "terms": ["투자 시민권", "자치 도시", "거버넌스"], "connected": [{"label": "2026-12-07 비디오머그 \"비트코인으로 '내 도시'를 만들겠다는 남자/ 머그 딥 인사이트\"", "url": "https://www.youtube.com/watch?v=YRP0g2ObR8Y", "reason": "데스티니 구상의 전체 그림(자치권·거버넌스·세인트키츠 네비스의 사정)을 다룬 본편."}], "connNone": false, "url": "https://www.youtube.com/watch?v=zIvgpX-vjzs", "time": "12/8 22:00", "series": "#shorts"}, {"num": 5, "channel": "비디오머그", "title": "인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일", "id": "_e_prFAhXkg", "dur": "8:18", "intro": "20세기에만 약 290만 마리의 대형 고래를 잡아들인 인간. 그런데 고래 사냥을 멈추자 놀라운 일이 벌어졌다.", "caveat": "", "points": ["고래는 한때 거대한 자원이었다. 전기가 흔하지 않던 시절 고래 기름은 어둠을 밝히는 데 쓰였고, 비누와 윤활류, 심지어 마가린까지 만들었다. 증기선으로 빠른 고래를 쫓고 바다 위에서 고래를 직접 가공하는 대형 공장선까지 등장하며 포경은 산업이 됐다.", "사냥을 멈추자 고래가 돌아왔다. 한때 450마리까지 줄었던 흑등고래 개체군은 약 2만 5천 마리로, 무려 55배 늘었다. 몸길이 20m에 이를 수 있는 보리고래는 성숙 개체수가 50년 전 1만 5천 마리 수준에서 올해 4만 5천 마리로 늘었고, 세계자연보전연맹(IUCN)은 멸종 위기 등급을 '위기'에서 '취약'으로 한 단계 낮췄다.", "그런데 역설이 벌어졌다. 대왕고래는 하루 약 16톤의 크릴을 먹는데, 고래가 줄자 남극해 크릴도 오히려 줄었다. 먹는 동물이 사라졌는데 먹이도 줄어든 것이다.", "비밀은 고래 똥에 있었다. 미국 스탠퍼드 등을 중심으로 한 연구진은 고래 몸에 센서를 부착하고 드론으로 크기와 움직임을 살펴 고래가 기존 생각보다 훨씬 많이 먹고 있음을 확인했다. 고래 배설물의 철분 등 영양분은 식물성 플랑크톤의 성장을 돕고, 플랑크톤은 다시 크릴의 먹이가 된다. 대규모 포경 이전 남극해의 수염고래들은 연간 약 1만 2천 톤의 철분을 재순환시켰을 것으로 추정되는데, 이는 2021년 당시 연간 추정량의 10배다.", "고래가 돌아오는 바다에 새로운 경쟁자가 등장했다. 크릴 오일과 양식 어류 사료로 크릴을 잡는 산업이 커진 것이다. 크릴이 많이 모이는 곳에는 고래들이 몰리고 크릴 어선들도 그곳으로 향한다. 남극해 전체 크릴이 충분해 보여도, 정작 고래가 먹이를 구해야 하는 곳에선 크릴이 부족해질 수 있다. 2024년 네이처 커뮤니케이션즈에 실린 연구도 이 위험성을 제기했다. 반면 크릴 산업계는 해양 보호 구역을 설정하고 어획을 적절히 관리하면 고래 보호와 크릴 어업이 양립할 수 있다는 입장이다.", "돌아온 고래의 바다는 100년 전과 다르다. 기후 변화로 달라지는 먹이 환경, 선박과의 충돌, 어업용 그물에 걸리는 사고, 일본과 노르웨이 등 일부 국가의 상업 포경까지 이어지고 있다. 고래를 잡지 않는 것과 고래가 살아갈 바다를 지키는 것은 또 다른 문제다."], "meaning": "고래를 살린 건 사냥을 멈춘 것이지만, 이제 과제는 돌아온 고래들과 바다를 나눠 쓰는 일이다.", "oneline": "고래가 돌아왔는데 먹이가 줄었다 — 비밀은 고래 똥, 새 경쟁자는 크릴 어선이다.", "terms": ["크릴", "수염고래", "네이처 커뮤니케이션즈", "해양 보호 구역", "IUCN"], "connected": [], "connNone": false, "url": "https://www.youtube.com/watch?v=_e_prFAhXkg", "time": "12/8 21:00", "series": "머그 딥 인사이트"}, {"num": 6, "channel": "비디오머그", "title": "의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산", "id": "1wHIFRHJcv4", "dur": "5:50", "intro": "하루 만에 220조 원이 사라졌다. 12월 7일(현지 시간) 테슬라 주가가 10% 넘게 곤두박질쳤다. 원인은 개장 전 공개된 공시 서류였다.", "caveat": "", "points": ["테슬라와 스페이스X가 합병 협상을 끝내기로 했다. 12월 7일 테슬라 주가는 전 거래일보다 10.4% 내린 368달러로 마감했고, 합병 협상 공개 전 수준으로 돌아갔다. 스페이스X는 장 초반 3.9%까지 떨어졌다가 낙폭을 줄여 2.9% 내린 128달러로 마감했다.", "성사됐다면 역사상 최대 규모였을 합병이다. 지난 금요일 12월 4일 종가 기준 스페이스X의 시가총액은 약 1조 8천억 달러, 테슬라는 약 1조 6천억 달러로, 단순 합산하면 3조 4천억 달러에 이른다. 애플·엔비디아·알파벳·마이크로소프트와 어깨를 나란히 하는 규모다.", "공식화에서 무산까지 48일이었다. 10월 20일 머스크가 양사의 독립 이사들로 꾸린 특별위원회를 공개하면서 협상이 공식화됐고, 머스크는 자신이 두 회사 모두의 이해 당사자라며 논의에 참여하지 않겠다고 밝혔다. 그로부터 48일 만에 협상이 무산됐다.", "핵심 쟁점은 테슬라의 몸값이었다. 테슬라 주주들에게 주식을 내놓으라고 하려면 시장에서 거래되는 가격보다 더 매력적인 조건을 제시해야 했다. 투자자와 자문단 사이에서는 스페이스X가 당시 테슬라 주가보다 20% 이상 높은 가격을 제시해야 할 거란 관측도 나왔다. 그런데 역설적인 일이 벌어졌다. 합병 기대감에 테슬라 주가가 불과 2주 만에 19%나 오른 것이다. 기대가 커질수록 스페이스X가 치러야 할 대가도 커졌고, 블룸버그는 이 때문에 가격 협상이 더 복잡해졌다고 분석했다.", "머스크도 마음대로 합칠 수는 없었다. 두 회사의 최고경영자는 모두 머스크지만 권한은 전혀 다르다. 스페이스X 의결권의 80% 이상을 머스크가 쥐고 있는 반면, 테슬라 주식 보유 비중은 약 20%다. 테슬라의 다른 주주들도 납득할 만한 가격이 필요했다.", "가격 외에도 넘어야 할 산이 있었다. 중국 상하이에 대규모 공장을 둔 테슬라와 미국 국가안보 관련 사업을 하는 스페이스X라 합병 과정에서 각국 규제 당국의 까다로운 심사가 예상됐다. 미국 정치권에서도 스페이스X의 군사 위성통신 사업에 대한 감시를 강화하려는 움직임이 이어졌다. 엔비디아를 둘러싼 위기로 AI 산업 전반의 투자 심리가 악화된 것도 부담 요인으로 꼽혔다.", "월가의 시선은 냉정하다. 투자회사 타이그리스 파이낸셜 파트너스의 아이번 파인세스 최고투자책임자는 단기간 내 합병 가능성은 작아졌지만 합병의 전략적 타당성은 여전히 유효하다고 봤다. 반면 베어드는 테슬라 투자 의견을 중립으로 바꾸고 목표 주가를 475달러에서 375달러로 내렸고, JP모건도 목표 주가를 430달러에서 380달러로 내렸다. 합병 기대가 빠진 만큼 이제는 기업의 기초 체력이 다시 중요해질 때라는 것이다.", "합병은 접혔지만 구상은 계속된다. 두 회사는 전기차와 로봇택시, 휴머노이드 로봇, 우주 AI 위성에 쓰일 반도체를 만드는 테라팹 프로젝트를 이미 함께 추진하고 있다. 합병 여부보다 테슬라가 본업으로 몸값을 증명할 수 있느냐가 다음 쟁점이 됐다."], "meaning": "아무리 머스크라도 자신의 회사들을 마음대로 합칠 수는 없다는 사실이 확인됐다.", "oneline": "의결권 80% 대 지분 20% — 머스크도 못 합친 합병, 쟁점은 테슬라의 몸값이었다.", "terms": ["시가총액", "특별위원회", "목표 주가", "스타실드", "테라팹"], "connected": [], "connNone": true, "url": "https://www.youtube.com/watch?v=1wHIFRHJcv4", "time": "12/8 18:11", "series": "머그 인사이트"}, {"num": 7, "channel": "비디오머그", "title": "세상 떠난 ‘연극계 거목’… 첫 무대에서 마지막까지", "id": "fexNtLD1u6w", "dur": "1:09", "intro": "12월 4일 저녁 서울 명동예술극장. 공연을 마치고 무대에서 내려온 이호재 배우는 평소처럼 힘차게 외쳤다. \"좋았어.\"", "caveat": "", "points": ["이튿날에도 공연이 예정돼 있었지만 그는 다시 무대에 오르지 못했다. 갑자기 건강이 나빠져 병원으로 옮겨졌고, 지난 5일 오후 7시 39분쯤 세상을 떠났다. 향년 85세, 사인은 급성 심근경색이었다.", "마지막 무대는 지난 2일 개막한 국립극단 연극 '안티고네/에필로그'에서 눈먼 예언자 테이레시아스 역이었다. 별세 전날 저녁까지 무대에 올랐다.", "명동예술극장은 63년 전 그가 처음 관객을 만난 무대이기도 하다. 배우 인생의 처음과 끝이 같은 자리에서 맞닿았다. 150여 편의 무대에서 깊이 있는 연기를 펼쳤다(설명란)."], "meaning": "배우 인생의 처음과 끝이 같은 무대에서 맞닿았다는 것.", "oneline": "별세 전날까지 무대에 섰다 — 63년 연기 인생의 처음과 끝이 같은 자리였다.", "terms": ["급성 심근경색", "테이레시아스"], "connected": [{"label": "2026-12-07 비디오머그 \"별세 하루 전까지 무대에 섰다..원로배우 이호재 별세 / 머그인사이트\"", "url": "https://www.youtube.com/watch?v=A-JRCQ6K08Y", "reason": "63년 연기 인생을 정리한 본편."}], "connNone": false, "url": "https://www.youtube.com/watch?v=fexNtLD1u6w", "time": "12/8 18:00", "series": "#shorts"}, {"num": 8, "channel": "비디오머그", "title": "음악에 꿈을 걸었던 백건우, '한국인'으로 살아남기까지", "id": "uwlwJxJuxJU", "dur": "1:39", "intro": "1960년대 초, 불과 열다섯 살의 나이에 미국으로 건너가 홀로 유학 생활을 시작했다.", "caveat": "", "points": ["여의도에서 프로펠러 비행기를 타고 부산에 가서 부산에서 도쿄, 도쿄에서 하와이, 하와이에서 LA, LA에서 뉴욕 — 이틀이 걸리는 길이었다. 유학생이 많지도 않을 때였고, 앞이 깜깜한 상태였다.", "한국인이라는 이유로 겪어야 했던 어려움도 있었다. 뉴욕에서 유럽 연주를 가려면 계약이 다 돼 있어도 한국 여권을 내면 비자를 안 줬다. 한국을 인정하지 않았던 것이다. 미국 영주권 소유자라는 증명서를 들고 가면 그곳에 도장을 찍어줬다.", "\"음악회 하나하나가 정말 힘들었죠. 내가 살아남을 수 있었다는 것만으로도 기적이야.\"", "지금의 대한민국에 대해 그는 이렇게 말했다. 세계가 대한민국을 인정한다는 것, 자유롭게 생활할 수 있다는 게 얼마나 귀한지를 알아야 한다고."], "meaning": "살아남는 것 자체가 기적이었던 시대에서, 지금의 자유가 얼마나 귀한지를 돌아보게 한다.", "oneline": "열다섯 살에 떠난 유학길, 비자도 안 주던 시절 — \"살아남은 것만으로도 기적\"이라던 피아니스트.", "terms": ["영주권"], "connected": [{"label": "2026-12-07 비디오머그 \"'나라를 지키겠다는 다짐' 인사말 읽다 울컥한 백건우 / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=IQIfsDipta8", "reason": "같은 백건우 인터뷰 시리즈의 전날 편."}], "connNone": false, "url": "https://www.youtube.com/watch?v=uwlwJxJuxJU", "time": "12/8 18:00", "series": "#shorts"}, {"num": 9, "channel": "비디오머그", "title": "연주 인생 70년, 후배들과 함께 완성한 행진곡", "id": "dzBUBCk6VZY", "dur": "", "intro": "넉 대의 피아노 앞에 백건우와 후배 피아니스트들이 앉았다.", "caveat": "", "points": ["여덟 명이 한마음으로 연주하는 엘가의 '위풍당당 행진곡'이 울려 퍼진다.", "10대 이주원·강동휘·홍석경부터 80대 백건우까지, 세대를 넘어 음악가들이 함께한 이 곡은 거장의 70주년 기념 공연을 더욱 특별하게 만든 앙코르였다."], "meaning": "연주 인생 70년을 후배들과 함께 완성한 앙코르.", "oneline": "10대부터 80대까지, 넉 대의 피아노로 완성한 70주년 앙코르.", "terms": ["위풍당당 행진곡"], "connected": [{"label": "2026-12-07 비디오머그 \"'나라를 지키겠다는 다짐' 인사말 읽다 울컥한 백건우 / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=IQIfsDipta8", "reason": "같은 백건우 인터뷰·공연 시리즈의 전날 편."}, {"label": "2026-12-08 비디오머그 \"음악에 꿈을 걸었던 백건우, '한국인'으로 살아남기까지 / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=uwlwJxJuxJU", "reason": "같은 날 올라온 백건우 유학 시절 인터뷰."}], "connNone": false, "url": "https://www.youtube.com/watch?v=dzBUBCk6VZY", "time": "12/8 14:00", "series": "#shorts"}, {"num": 10, "channel": "비디오머그", "title": "겨울이 제철이라며? 하필 겨울에, 하필 생굴을 조심해야 하는 이유", "id": "FNPj9gD9U6c", "dur": "4:06", "intro": "찬바람이 불면 생각나는 겨울 별미 생굴. 그런데 굴이 가장 맛있다는 이 계절, 함께 기승을 부리는 게 있다. 바로 노로바이러스다.", "caveat": "", "points": ["올해 노로바이러스 환자가 늘고 있다. 지난 4일 질병관리청 발표에 따르면 올해 11월 넷째 주 노로바이러스 감염증 환자는 지난해 같은 기간보다 38.6% 많았다. 최근 5년간 유행 규모도 커지는 양상을 보이고 있다.", "노로바이러스는 겨울에 강하다. 세균성 식중독은 주로 여름철에 발생하지만, 노로바이러스는 낮은 온도에서도 오랫동안 감염력을 유지할 수 있다. 냉장이나 냉동 보관으로도 안심할 수 없는 이유다.", "굴은 살아 있는 필터다. 굴은 바닷물을 빨아들인 뒤 그 안에 있는 플랑크톤과 유기물을 걸러 먹으며 살아간다. 바닷물에 바이러스가 섞여 있다면 노로바이러스 입자들이 굴의 필터에 걸려 중장선(내장)에 차곡차곡 쌓인다.", "바닷물 속 바이러스는 사람에게서 왔다. 감염된 사람의 분변에 있던 바이러스가 오염된 하수 등을 통해 바다로 유입되고 굴의 몸속에 축적되는 것이다. 굴 속에서 바이러스가 증식하는 건 아니고, 바닷물 속 입자가 필터에 걸려 차곡차곡 쌓이는 것이다. 결국 사람에게서 나온 바이러스가 바다와 굴을 거쳐 다시 사람에게 돌아오는 셈이다.", "적은 양으로도 발병한다. 통상 바이러스 입자 열 개에서 100개만 몸에 들어와도 병을 일으킬 수 있다고 알려져 있는데, 노로바이러스에 감염된 환자의 대변 1g에는 바이러스가 수십억 개 들어 있다. 문제는 바이러스가 축적된 굴도 맛이나 냄새, 겉모습만으로는 구별하기 어렵다는 것이다.", "소금물 세척도, 초장도, 소주도 소용없다. 굴을 소금물에 깨끗하게 씻거나 초장을 듬뿍 찍어 먹으면, 소주와 함께 먹으면 소독 효과가 있을 것 같지만, 노로바이러스는 알코올 같은 소독제로도 잘 죽지 않기 때문에 이런 방법으로는 확실하게 제거할 수 없다.", "감염되면 12시간에서 48시간 사이에 구토와 설사, 복통 등의 증상이 나타난다. 전염성이 강해 음식뿐만 아니라 감염된 사람을 통해서도 옮을 수 있다.", "생식용 굴도 안전하지 않다. 마트에서 판매하는 굴 포장지를 보면 '생식용'과 '가열조리용'으로 나뉜다. 가열조리용은 반드시 익혀 먹어야 하는데, 생식용 굴이 안전하다는 뜻은 아니다. 지난 2월에도 전북보건환경연구원 검사에서 생식용 굴에서 노로바이러스가 검출됐다.", "가장 확실한 예방법은 충분히 익혀 먹는 것이다. 식품의약품안전처가 권고하는 기준은 굴의 중심 온도가 85도 이상인 상태로 1분 이상 가열하는 것. 겉만 살짝 익혀서는 안 된다."], "meaning": "겨울이 제철인 건 굴뿐만이 아니었다 — 바이러스 걱정 없이 즐기고 싶다면 따뜻하게 익혀 먹는 쪽이다.", "oneline": "생굴은 살아 있는 필터 — 사람에게서 나온 바이러스가 바다와 굴을 거쳐 다시 사람에게 돌아온다.", "terms": ["노로바이러스", "중장선", "식약처"], "connected": [], "connNone": false, "url": "https://www.youtube.com/watch?v=FNPj9gD9U6c", "time": "12/8 12:00", "series": "머그인사이트"}, {"num": 11, "channel": "14F", "title": "606만 부도 모자란다… ‘은행 달력’은 왜 매년 부족할까?", "id": "pqf71c_8Jjw", "dur": "2:31", "intro": "\"제발 화내지 마세요\"라고 붙은 안내문. 대체 여기는 어딜까? 이곳은 인천의 한 은행이다. 달력이 정말 없다고 공지한 은행도 있다.", "caveat": "", "points": ["매년 연말이 되면 은행 달력을 찾는 사람들이 많다. 이맘때가 되면 일부 지점은 달력 문의가 빗발쳐서 다른 일을 보기 힘들 정도라고 한다. 지점별로 새해 달력 재고도 조금씩 다르다 보니 은행에 오픈런을 하는가 하면, 쇼핑백을 들고 인근 영업점 여러 곳을 순회하는 '달력 투어족'도 등장했다.", "공짜로 받은 달력은 중고 거래 플랫폼에서 낮게 3,000원부터, 세트는 만 원 초반에 올라오기도 한다.", "이렇게 인기 있는 이유는 은행 벽걸이 달력을 집에 걸어두면 재물운이 트인다는 속설이 있기 때문이다.", "5대 은행은 새해를 앞두고 총 606만 부를 찍어내면서 지난해보다 27,000부 가량 물량을 늘렸다고 한다. 그런데도 물량이 부족한 데는 다른 이유들도 있었다.", "먼저 은행들은 변화된 주거 형태와 라이프스타일에 맞춰 벽걸이 달력보다 탁상용 달력을 더 많이 찍어냈다. 그리고 2000년대 초반만 해도 거의 모든 기업들이 달력을 배부했고, 은행별로 300만 부에서 500만 부 정도씩 찍어냈다고 한다. 하지만 스마트폰으로 일정 관리를 하는 시대가 되자 달력을 배부하는 기업이 줄면서 은행에 몰리는 경향도 무시할 수 없다.", "은행권은 넘치는 달력 수요를 은행 앱 마케팅에 적극 이용하고 있다. KB국민은행은 추첨 경품으로 출판사 믿음사와 협업해 제작한 탁상용 달력과 다이어리를 포함한 한정판 패키지를 선보였고, 우리은행은 추첨을 통해 광고 모델이 담긴 새해 달력을 제공한다. NH농협은행 역시 응모 고객 중 2만 명을 추첨해 달력을 무료로 배송할 예정이다.", "한편 달력 품귀 현상에 눈살 찌푸려지는 일들도 등장했다. 달력 배부 문제로 은행원에게 항의하는가 하면 경찰이 출동했다는 글이 올라오기도 했고, 달력을 못 받게 되자 영업점 벽에 걸린 달력을 떼어갔다는 목격담도 올라왔다."], "meaning": "재물운도 좋지만, 달력을 두고 기분 상하는 일 없이 모두가 기분 좋은 새해를 맞으면 좋겠다는 것.", "oneline": "606만 부를 찍어도 모자란다 — 벽걸이 달력에 재물운이 트인다는 속설 때문이다.", "terms": ["오픈런", "탁상용 달력"], "connected": [], "connNone": false, "url": "https://www.youtube.com/watch?v=pqf71c_8Jjw", "time": "12/8 19:09", "series": ""}, {"num": 12, "channel": "비디오머그", "title": "\"당장 위협은 아니다\"라면서 암호 전환을 서두르는 이유", "id": "_nQfOAFof7k", "dur": "1:53", "intro": "영국 노동연금부가 11월 27일 사이버 공격을 받았다. 연금과 복지 수당을 다루는 온라인 시스템에 차질이 빚어졌다.", "caveat": "", "points": ["영국 총리는 현지 시간 11월 30일 의회 연락위원회에 나와 이 사안을 언급했다. 다만 이를 뒷받침할 기술적 근거는 아직 공개되지 않았고, 배후가 국가 조직인지도 조사가 끝나야 알 수 있다는 게 영국 정부 입장이다.", "비트코인이 먼저 흔들린 이유는 암호다. 비트코인은 암호 기술로 거래가 맞는지 검증하는데, 그 기술이 무력화되면 주인 동의 없이 자산이 옮겨질 수 있다는 우려가 나온 것이다. 다만 미국 정부 발표 어디에도 비트코인은 언급되지 않았다.", "시장 일각에서는 최근 한 달 동안 이어진 비트코인 현물 ETF 자금 유출이 하락의 더 큰 원인이라는 분석도 나왔다.", "현지 시간 12월 3일 마감을 기준으로 비트코인을 대량 보유한 기업 스트래티지는 15% 넘게 급락했고, 보안 기업들에는 보안 시스템에 투자가 늘 거라는 기대가 몰렸다.", "그렇다면 AI가 정말 암호를 풀어 버린 걸까? 아직은 아니다. RSA 암호가 풀렸다는 증거는 나오지 않았다.", "다만 움직임은 빨라지고 있다. 클라우드플레어 CEO는 중대한 사안이라고 했고, 클라우드플레어는 미국 정부의 경고가 나온 다음 날 당초 2029년까지 마치기로 했던 양자내성암호 전환 작업을 2027년까지 끝내겠다고 발표했다. 기존 일정을 2년이나 앞당긴 것이다.", "암호를 바꾸는 것은 하루이틀에 끝나는 일이 아니다. 영국은 2035년까지 양자내성암호로 전환하라고 권고해 왔고, 확인된 건 암호가 뚫렸다는 사실이 아니라 서두르라는 공식 경고가 나왔다는 사실이다."], "meaning": "확인된 건 암호가 뚫렸다는 사실이 아니라 서두르라는 공식 경고가 나왔다는 사실이다.", "oneline": "RSA가 풀렸다는 증거는 없다 — 확인된 건 \"서두르라\"는 공식 경고뿐이다.", "terms": ["RSA 암호", "양자내성암호", "현물 ETF", "스트래티지"], "connected": [{"label": "2026-12-07 비디오머그 \"수십 년 묵은 난제 풀어낸 AI...암호도 안전하지 않다? / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=IxYISBHsEU4", "reason": "AI와 암호 안전성을 다룬 같은 시리즈."}, {"label": "2026-12-07 비디오머그 \"\"암호 서둘러 바꿔라\" 정부의 경고에 움직인 빅테크 / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=7mdbJQSHPsY", "reason": "정부의 암호 전환 경고와 빅테크의 움직임을 다룬 같은 시리즈."}, {"label": "2026-12-07 비디오머그 \"설계만 5개월 걸린 해킹 시험, AI는 5시간 만에 성공 / 비디오머그 #shorts\"", "url": "https://www.youtube.com/watch?v=oUUOcS5cqBw", "reason": "AI의 해킹 능력을 다룬 같은 시리즈."}], "connNone": false, "url": "https://www.youtube.com/watch?v=_nQfOAFof7k", "time": "12/8 16:00", "series": "#shorts"}, {"num": 13, "channel": "14F", "title": "최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론", "id": "BaZttnC11cs", "dur": "36:55", "intro": "흔히 최초의 인류라고 알려진 오스트랄로피테쿠스. 그런데 그보다 더 이전으로 가면 아르디피테쿠스 등이 있고, 최초의 인류가 무엇인지는 아직 논쟁 중이다. 출연: 김준홍(한림대 인류학), 윤신영(과학 기자).", "caveat": "", "points": ["인간은 원숭이에서 진화한 것이 아니라 공통 조상에서 갈라졌다. 영장류 안에서 원원류, 신세계 원숭이, 구세계 원숭이, 유인원, 인간 순으로 하나씩 먼저 분기했다. 인류의 정의는 보통 침팬지와의 공통 조상 이후의 모든 인류 조상을 포함하는 것이다.", "침팬지와 인간이 갈라진 시기는 분자 시계로 추정한다. DNA의 돌연변이 수를 비교해 공통 조상이 언제 존재했는지를 계산하는데, 최근 이해로는 대략 600만 년 전후(±50만 년)로 본다.", "화석은 그 시기의 지층이 드러나는 곳에서 나온다. 대표적인 곳이 동아프리카의 리프트 밸리다. 아프리카 판과 소말리아 판이 계속 멀어지면서 옛 지층이 노출되고, 그곳에서 인류 화석이 자꾸 나온다.", "갈라진 이유는 기후였다. 숲이 점점 없어지고 기후가 건조해지고 추워지면서, 숲에 남은 존재들은 침팬지나 고릴라로 남고, 초원·사바나에서 적응한 존재들이 인류가 됐다. 황량한 사바나 환경에 맞는 적응을 할 수밖에 없었다는 것이다.", "그렇다면 침팬지와 분리된 최초의 인류가 오스트랄로피테쿠스일까? 그보다 더 이전의 존재들이 있다. 침팬지와 인간의 공통 조상 이후의 모든 인류 조상을 호미닌이라 부르는데, 그중 최초가 무엇인지는 논쟁 중이다.", "인간이냐 아니냐의 기준은 두 발 걷기다. 지능은 화석으로 알 수 없고, 뇌 용량으로 판단하면 200만 년까지 가야 한다. 가장 먼저 등장하는 형질이 두 발 걷기다. 대퇴골처럼 두 발로 걸었다는 것을 직접 입증할 수 있는 뼈가 발견되면 확실한데, 그걸 온전하게 알 수 있는 데까지가 오스트랄로피테쿠스다. 그 이전은 증거가 불완전해 논쟁 중이다.", "사헬란트로푸스 차덴시스는 머리뼈와 대퇴골만 발견됐다. 머리뼈에서 척수가 빠져나가는 구멍(대후두공)의 위치로 두 발 걷기를 추정하지만 대퇴골은 애매하고, 화석 자체가 찌그러져 있다. 발견자인 미셸 브루네가 3D 복원을 했지만 대후두공이 어디 있는지를 정확하게 밝히지 않아 논란이 있다.", "오로린 투게넨시스 화석은 지금 지하실에 있어 소유권이 애매하고 학자들이 접근하기 어렵다. 가장 많이 알려진 루시도 도널드 요한슨 교수가 발견했을 당시에는 여행 가방에 넣어 미국을 다녔지만, 지금은 국가나 박물관 소속이 돼 학자들이 접근하기 불가능한 상태다.", "아르디피테쿠스는 최초 인류 후보 중 가장 유력한 후보로 꼽힌다. 김준홍 교수는 개인적으로 아르디피테쿠스는 인류 쪽에 속한다고 본다. 두 발 걷기를 하는 게 확실하지만 나무 타기 증거도 있다. 발바닥을 보면 엄지발가락이 벌어져 있어 잡기에 유리하다. 두 발 걷기가 600만 년 전 어느 순간에 진화된 것이 아니라 계속 실험을 하고 있었던 것이다.", "아르디피테쿠스는 2009년 사이언스지에 연구가 발표되면서 큰 주목을 받았다. 충격적이었던 건 공통 조상에 대한 선입견을 깼다는 점이다. 인류학자들은 알게 모르게 침팬지의 특징을 공통 조상의 특징으로 봐 왔는데, 아르디는 침팬지처럼 걷지 않았고 인류와 침팬지의 공통된 특징을 겹쳐 갖고 있었다.", "도구 사용도 오스트랄로피테쿠스 이후의 일이 아니다. 340만 년 전에는 석기가 없는데도 영양 뼈를 깨서 골수를 먹은 증거와 힘줄을 떼서 고기를 먹은 증거가 있고, 330만 년 된 석기가 발견됐다. 당시에는 호모가 없었다. 머리가 커야 석기를 만들 수 있다는 공식이 깨진 것이다.", "호모 하빌리스라는 이름 자체가 무색해졌다. '손 쓰는 인간'이라는 뜻으로, 도구를 잘 썼다는 초기 연구 결과 때문에 붙은 이름이다. 하지만 훨씬 이전부터 다양한 방식으로 도구를 사용했고, 심지어 까마귀 같은 다른 동물도 목적에 맞게 도구를 쓴다. 도구는 인류만의 전유물이 아니게 됐다.", "인간을 인간답게 만든 사건은 사냥이다. 160만~170만 년 전 화석들은 키가 무지하게 크다. 1980년대 발견된 투르카나 보이 화석은 키 163cm인데 성장판이 하나도 닫히지 않았고, 이빨 연구로 8~11세 정도로 추정된다. 성인이 됐다면 183~190cm까지 됐을 것으로 추정된다. 커진 이유는 고기를 많이 먹었기 때문이다.", "불의 사용도 추정된다. 산불이 지나간 뒤 타 죽은 동물들을 따라다니며 익히면 맛있다는 것을 알게 됐을 것이라는 추정이다. 100만 년쯤 되면 부싯돌 같은 것이 나오고, 30만 년쯤 되면 화덕이 나온다. 리처드 랭엄 교수의 책 『파이어』에 나오는 생식 다이어트 사례를 보면, 생식을 시작한 뒤 살이 찐 사람이 한 사람도 없었다. 같은 음식도 익힌 것과 익히지 않은 것은 칼로리 차이가 많이 난다.", "호모 에렉투스는 190만 년 이상 하나의 종으로 유지된, 굉장히 성공적인 종이다. 신체적으로 거의 우리와 비슷해 옷을 입혀 앉혀 놓으면 구별하기 쉽지 않았을 정도다. 뇌 용량은 오스트랄로피테쿠스(약 400)가 침팬지와 크게 차이가 없는데, 에렉투스는 약 900으로 우리 뇌의 3분의 2 정도까지 따라온다. 아프리카에 머무르지 않고 아시아·동남아시아·유라시아에 퍼졌고, 오늘 나온 논문에 따르면 중국 남부 열대우림 지역에서도 생존했던 것이 밝혀졌다. '선배 코스모폴리탄'이라 할 만하다.", "왜 사냥을 하게 됐을까? 침팬지가 먹는 것은 대부분 나무에서 나는 과일 같은 C3 식물인데, 인류 조상들이 의존하던 C4 식물(풀·사초 뿌리)이 기후 악화로 고갈되면서 먹을 게 없어졌다. 그래서 고기가 목표물이 됐다. 침팬지도 사냥하지만 전체 칼로리의 1~2%만 고기로 섭취하는데, 인류는 훨씬 많이 먹었다.", "인간은 힘도 속도도 부족했다. 초식동물은 시속 80km로 달리고 육식동물은 그보다 빠르지만, 인간은 100m 기록이 있어도 시속 40km를 넘기지 못한다. 대신 인간은 땀을 흘릴 수 있다. 털로 뒤덮인 동물은 10~15분 뛰고 나면 몸을 식혀야 하지만, 인간은 느리지만 계속 따라가 동물이 열 쇼크가 올 때까지 몰아가는 방식으로 사냥했다. 초창기에는 육식 동물이 먹고 남은 뼈와 골수, 두개골을 먹는 식으로 적응했을 것으로 본다. \"인류가 뇌를 먹고 뇌가 커졌다\"는 농담도 있다.", "식인의 증거도 있다. 하이델베르겐시스, 대략 80만 년 전부터 네안데르탈인까지 식인의 증거가 꽤 많이 있다. 현대에는 의례적인 경우(파푸아뉴기니의 한 부족이 죽은 자를 나눠 먹는 풍습 — 쿠루병의 원인이 돼 금지됨), 복수의 의미(대만 헤드헌팅족), 절박한 상황(19세기 북극 항로 탐험가들의 고립) 등이 있다. 다만 화석의 석기로 발라 먹은 흔적을 장례를 위한 뼈 다듬기로 해석하는 비판도 있어 해석의 문제다. 일상적으로 별다른 죄책감 없이 음식을 먹듯이 했다고 보기는 어렵다는 것이 토론자의 견해다.", "호모 사피엔스는 어떻게 등장했을까? 모른다고 답한다. 가장 유력한 이론은 고립된 집단에서 새로운 돌연변이가 생겨 등장했다는 것으로, 아프리카 전역 어딘가에서 등장했고 당시 인구가 작았다는 사실은 확실하다. 이후 네안데르탈인·데니소바인과 교배하며 유전자를 주고받았고, 지금의 대세를 이루는 종이 됐다.", "네안데르탈인과 사피엔스의 가장 큰 차이는 생김새와 유전자다. 네안데르탈인은 코가 크고 살짝 튀어나왔고, 눈두덩 뼈가 튀어나와 손가락이 걸릴 정도다. 광대뼈 등 일부 형질은 현대인에게도 남아 있다.", "네안데르탈인은 재평가되고 있다. 19세기부터 원시인·덜 떨어진 존재로 봤고 그 편견이 21세기까지 갔지만, 발굴 기술이 발전하면서 동굴 벽화·뛰어난 석기 등 30개 항목 중 25개는 네안데르탈인도 하고 있었음이 밝혀졌다.", "네안데르탈인이 멸종한 이유는 인구 구조 차이로 추정된다. 아무리 많았을 때도 전체 인구가 7만 명을 넘기지 않았을 것으로 추정된다. 사피엔스는 3분의 2가 번식기를 넘기는데 네안데르탈인은 3분의 1 정도밖에 못 미친다. 근친 교배 가능성이 높고, 40세를 넘기는 사람이 별로 없다(사피엔스는 60세를 넘기는 사람도 꽤 된다). 한 지역에서만 대를 이어 생존한 유적도 있어, 이동이나 개척 없이 고립을 거듭하다 사라졌을 것으로 본다.", "다만 '멸종했다'는 표현이 맞는지도 논쟁이다. 네안데르탈인과 현생 인류의 혼종을 처음 입증한 연구가 노벨상을 받았는데, 보도자료 제목은 \"우리 안에 네안데르탈인이 있다\"였다. 스반테 페보의 자서전에는 '호모 사피엔스 네안데르탈렌시스'라고 적혀 있다. 사라진 것이 아니라 우리 안에 흡수돼 살아 있다는 주장이다.", "인류의 미래는 예측하기 어렵다. 김준홍 교수는 공진화론자로, 인간이 사회적 학습을 통해 문화를 활용하면서 문화의 공진화 역학이 인간을 만들어 왔다고 본다. 최근 4만 년은 유전자 진화 속도가 이전보다 100배 더 빨랐다는 유전학자의 주장도 있다. 인간이 스스로 만들어 놓은 문화적 환경이 진화 압력이 된 것이다. AI도 더 빨라질 것이다.", "알파고 모먼트가 던진 질문이 있다. 인류는 한 번도 자기보다 지적으로 우월한 존재를 만난 적이 없다. 인류는 원래부터 힘이 없던 존재라 신체적으로 우월한 존재들을 지혜와 문화로 극복하는 데 익숙했지만, 지적으로 우월한 존재를 마주했을 때 어떻게 미래를 설계해 나갈지는 궁금하고도 두렵다고 토론자는 말한다.", "인간과 동물의 큰 차이 하나는 누적적인 문화다. 인간은 도구를 만들 때 세대를 거치면서 조금씩 나아진다. 침팬지나 고래도 도구를 쓰지만, 그 도구가 다음 단계로 나아가는 사례는 동물 행동학에서 찾아진 적이 없다. 인간만 누적적인 문화를 갖고 있다는 것이 토론자의 견해다."], "meaning": "최초의 인류가 누구인지는 아직 결정되지 않았다 — 두 발 걷기라는 기준으로 보면 오스트랄로피테쿠스보다 앞선 후보들이 있고, 그 논쟁 자체가 인류의 정의다.", "oneline": "최초의 인류는 아직 결정되지 않았다 — 두 발 걷기가 기준이라면 오스트랄로피테쿠스보다 앞선 아르디피테쿠스가 유력 후보다.", "terms": ["호미닌", "분자 시계", "리프트 밸리", "오스트랄로피테쿠스", "아르디피테쿠스", "사헬란트로푸스 차덴시스", "대후두공", "호모 하빌리스", "호모 에렉투스", "투르카나 보이", "네안데르탈인", "데니소바인", "누적적인 문화"], "connected": [], "connNone": true, "url": "https://www.youtube.com/watch?v=BaZttnC11cs", "time": "12/8 17:30", "series": ""}, {"num": 14, "channel": "지식인사이드", "title": "한국 반도체가 수십조 벌어도 불안한 이유ㅣ테크인사이드 EP.2", "id": "o6MEu1LbHB8", "dur": "23:29", "intro": "엔비디아의 독주 체제와 중국의 무서운 추격 속에서 한국 반도체가 나아가야 할 생존 전략을 듣는 영상이다. 수십조를 벌어도 불안한 이유가 무엇인지가 출발점이다.", "caveat": "이 영상은 자막 확인이 제한됐다(유튜브 자막 서버 429). 설명란의 챕터와 주제를 근거로 정리했고, 세부 수치와 인용은 대본 확인 후 보완이 필요하다. 출연: 권석준 성균관대 화학공학과 교수. 촬영일 11월 26일(설명란 표기).", "points": ["중국 반도체 현장에 직접 가보고 소름 돋은 이유를 다룬다(챕터 00:43). 교수가 직접 본 중국 반도체 현장의 모습이 이 영상의 출발점이다.", "한때 전 세계를 호령한 일본 반도체가 무너진 이유를 짚는다(챕터 05:29). 일본의 몰락은 한국 반도체가 피해야 할 전례로 제시된다.", "\"수십 조 벌어도 불안하다\" — 앞으로 한국 반도체에 닥칠 위기를 다룬다(챕터 07:06). 돈을 벌고 있어도 불안한 이유가 이 영상의 중심 질문이다.", "젠슨 황 한 명에 전 세계가 흔들리는 이유를 다룬다(챕터 11:38). 이어서 젠슨 황 없는 엔비디아는 가능한지를 묻는다(챕터 14:31).", "더 좋은 칩으로도 엔비디아를 못 이기는 이유를 다룬다(챕터 16:44). 성능만으로는 엔비디아를 넘지 못한다는 것이 이 챕터의 전제다.", "구글은 엔비디아를 넘을 수 있을까를 다룬다(챕터 18:53). 엔비디아의 대항마로 구글을 놓고 묻는 마무리다."], "meaning": "수십조를 벌어도 불안한 이유는, 성능 경쟁이 아니라 엔비디아 중심의 질서와 중국의 추격이라는 구조에 있다는 것 — 이것이 영상이 던지는 질문이다.", "oneline": "수십조를 벌어도 불안하다 — 엔비디아 독주와 중국 추격 사이에서 한국 반도체의 생존 전략을 묻는 영상.", "terms": ["엔비디아", "HBM", "테크인사이드"], "connected": [{"label": "2026-12-01 지식인사이드 \"테슬라 신기술 전격 해부, V15를 본 공학 교수가 감탄한 이유 ㅣ테크인사이드 EP.1\"", "url": "https://www.youtube.com/watch?v=FDOzpw2LNPA", "reason": "같은 테크인사이드 시리즈의 EP.1."}, {"label": "2026-12-04 지식인사이드 \"“삼전닉스만 보면 놓칩니다\" 내년 AI 시장에서 진짜 돈 버는 기업ㅣ지식인초대석 EP.194 (강정수 박사)\"", "url": "https://www.youtube.com/watch?v=acEpQxqp484", "reason": "같은 채널에서 AI 반도체 시장과 내년 돈 버는 기업을 다룬 편."}], "connNone": false, "url": "https://www.youtube.com/watch?v=o6MEu1LbHB8", "time": "12/8 19:30", "series": ""}], "terms": [{"name": "메가 엘니뇨", "def": "영상에서 슈퍼 엘니뇨를 넘어선 강한 엘니뇨를 가리키는 말. 열대 태평양 해수면 온도가 오르면서 전 지구 기상 패턴이 바뀌는 현상이다.", "videos": ["나 진짜 예쁜 패딩 샀는데…"]}, {"name": "시베리아 고기압", "def": "시베리아 상공에 자리 잡는 거대한 고기압으로, 한파의 원천이다.", "videos": ["나 진짜 예쁜 패딩 샀는데…"]}, {"name": "북극 해빙", "def": "북극해의 얼음. 많이 녹으면 찬 공기의 흐름이 달라진다.", "videos": ["나 진짜 예쁜 패딩 샀는데…"]}, {"name": "조선총독부", "def": "일제강점기 조선을 통치한 일본 식민 통치 기구와 그 청사 건물.", "videos": ["30년 전 사라진 조선총독부, 여전히 살아 있었다고?!"]}, {"name": "부재", "def": "건물을 해체한 뒤 남은 부재와 자재.", "videos": ["30년 전 사라진 조선총독부, 여전히 살아 있었다고?!", "전시품이 낡아 사라지도록 놔두는 전시장이 있다?!"]}, {"name": "첨탑", "def": "건물 꼭대기의 뾰족한 탑 장식.", "videos": ["30년 전 사라진 조선총독부, 여전히 살아 있었다고?!"]}, {"name": "정초석", "def": "건물의 기초를 세운 것을 기념하기 위해 설치하는 돌.", "videos": ["전시품이 낡아 사라지도록 놔두는 전시장이 있다?!"]}, {"name": "투자 시민권", "def": "일정 금액을 투자하면 시민권을 주는 제도.", "videos": ["주민에겐 월 100달러, 1조 원 도시를 세우겠다는 남자 #shorts"]}, {"name": "자치 도시", "def": "자체 규칙과 경비대를 갖춘 도시.", "videos": ["주민에겐 월 100달러, 1조 원 도시를 세우겠다는 남자 #shorts"]}, {"name": "거버넌스", "def": "의사결정과 운영의 구조.", "videos": ["주민에겐 월 100달러, 1조 원 도시를 세우겠다는 남자 #shorts"]}, {"name": "크릴", "def": "남극해의 작은 갑각류로, 고래의 주식.", "videos": ["인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일"]}, {"name": "수염고래", "def": "이빨 대신 수염판으로 먹이를 거르는 고래.", "videos": ["인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일"]}, {"name": "네이처 커뮤니케이션즈", "def": "과학 학술지.", "videos": ["인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일"]}, {"name": "해양 보호 구역", "def": "어업 등을 제한해 바다 생태계를 보호하는 구역.", "videos": ["인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일"]}, {"name": "IUCN", "def": "세계자연보전연맹.", "videos": ["인간이 고래 사냥을 멈추자 바다에서 벌어진 놀라운 일"]}, {"name": "시가총액", "def": "회사의 전체 주식 가치.", "videos": ["의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산"]}, {"name": "특별위원회", "def": "이해충돌을 피해 독립 이사들로 꾸린 위원회.", "videos": ["의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산"]}, {"name": "목표 주가", "def": "증권사가 제시하는 적정 주가.", "videos": ["의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산"]}, {"name": "스타실드", "def": "스페이스X의 군사·안보 위성통신 사업.", "videos": ["의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산"]}, {"name": "테라팹", "def": "테슬라·스페이스X가 함께 추진하는 반도체 프로젝트(영상 표현 기준).", "videos": ["의결권 80% 쥔 머스크도 못 합친 이유… 테슬라·스페이스X 합병 무산"]}, {"name": "급성 심근경색", "def": "심장 혈관이 갑자기 막혀 심장 근육이 손상되는 질환.", "videos": ["세상 떠난 ‘연극계 거목’… 첫 무대에서 마지막까지 #shorts"]}, {"name": "테이레시아스", "def": "그리스 비극에 등장하는 눈먼 예언자.", "videos": ["세상 떠난 ‘연극계 거목’… 첫 무대에서 마지막까지 #shorts"]}, {"name": "영주권", "def": "외국에 영구히 거주할 수 있는 권리.", "videos": ["음악에 꿈을 걸었던 백건우, '한국인'으로 살아남기까지 #shorts"]}, {"name": "위풍당당 행진곡", "def": "엘가가 작곡한 행진곡(‘위풍당당’은 Pomp and Circumstance의 한국어 제목).", "videos": ["연주 인생 70년, 후배들과 함께 완성한 행진곡 #shorts"]}, {"name": "노로바이러스", "def": "겨울철 식중독의 주원인인 바이러스. 낮은 온도에서도 감염력을 오래 유지한다.", "videos": ["겨울이 제철이라며? 하필 겨울에, 하필 생굴을 조심해야 하는 이유"]}, {"name": "중장선", "def": "굴의 내장(소화기관).", "videos": ["겨울이 제철이라며? 하필 겨울에, 하필 생굴을 조심해야 하는 이유"]}, {"name": "식약처", "def": "식품의약품안전처.", "videos": ["겨울이 제철이라며? 하필 겨울에, 하필 생굴을 조심해야 하는 이유"]}, {"name": "오픈런", "def": "문이 열리자마자 달려가 물건을 사는 행위.", "videos": ["606만 부도 모자란다… ‘은행 달력’은 왜 매년 부족할까?"]}, {"name": "탁상용 달력", "def": "책상 위에 세워두는 달력.", "videos": ["606만 부도 모자란다… ‘은행 달력’은 왜 매년 부족할까?"]}, {"name": "RSA 암호", "def": "공개키 암호 방식의 하나로, 인터넷 보안의 기반 기술.", "videos": ["\"당장 위협은 아니다\"라면서 암호 전환을 서두르는 이유 #shorts"]}, {"name": "양자내성암호", "def": "양자컴퓨터로도 풀기 어렵도록 설계한 차세대 암호.", "videos": ["\"당장 위협은 아니다\"라면서 암호 전환을 서두르는 이유 #shorts"]}, {"name": "현물 ETF", "def": "실제 자산을 직접 보유하는 상장지수펀드.", "videos": ["\"당장 위협은 아니다\"라면서 암호 전환을 서두르는 이유 #shorts"]}, {"name": "스트래티지", "def": "비트코인을 대량 보유한 기업(구 마이크로스트래티지).", "videos": ["\"당장 위협은 아니다\"라면서 암호 전환을 서두르는 이유 #shorts"]}, {"name": "호미닌", "def": "침팬지와 인간의 공통 조상 이후의 모든 인류 조상.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "분자 시계", "def": "DNA 돌연변이 수를 비교해 분기 시기를 추정하는 방법.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "리프트 밸리", "def": "동아프리카의 대지구대로, 오래된 지층이 드러나 인류 화석이 많이 나오는 곳.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "오스트랄로피테쿠스", "def": "흔히 최초의 인류로 알려진 초기 인류. '루시'가 대표 화석.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "아르디피테쿠스", "def": "오스트랄로피테쿠스보다 앞선 시기의 인류 후보로, 두 발 걷기와 나무 타기를 함께 했다.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "사헬란트로푸스 차덴시스", "def": "머리뼈와 대퇴골만 발견된 초기 인류 후보.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "대후두공", "def": "머리뼈에서 척수가 빠져나가는 구멍. 위치로 두 발 걷기를 추정한다.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "호모 하빌리스", "def": "'손 쓰는 인간'이라는 뜻의 초기 인류.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "호모 에렉투스", "def": "190만 년 이상 생존한 인류로, 전 세계로 퍼진 '선배 코스모폴리탄'.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "투르카나 보이", "def": "1980년대 발견된 호모 에렉투스 소년 화석.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "네안데르탈인", "def": "유럽에서 번성했던 고인류로, 현생 인류와 교배했다.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "데니소바인", "def": "유라시아에서 유전자가 광범위하게 발견되는 고인류.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "누적적인 문화", "def": "도구가 세대를 거치며 조금씩 나아지는, 인간만의 특징.", "videos": ["최초의 인류는 오스트랄로피테쿠스가 아니다? (김준홍X윤신영) ㅣ10분 토론"]}, {"name": "엔비디아", "def": "AI 가속기(GPU) 시장의 독주 기업.", "videos": ["한국 반도체가 수십조 벌어도 불안한 이유ㅣ테크인사이드 EP.2"]}, {"name": "HBM", "def": "고대역폭메모리. AI 가속기에 쓰이는 고성능 메모리.", "videos": ["한국 반도체가 수십조 벌어도 불안한 이유ㅣ테크인사이드 EP.2"]}, {"name": "테크인사이드", "def": "지식인사이드의 기술 인터뷰 시리즈(EP.1 테슬라 V15에 이은 EP.2).", "videos": ["한국 반도체가 수십조 벌어도 불안한 이유ㅣ테크인사이드 EP.2"]}], "topics": [{"name": "조선총독부 부재 전시공원", "channel": "크랩", "points": ["100년 전 경복궁 안에 세워진 조선총독부 청사는 광복 후 중앙청·국립중앙박물관으로 쓰이다 30년 전 철거됐다.", "철거된 잔해는 충남 천안 독립기념관의 '조선총독부 철거 부재 전시 공원'에 전시돼 있다. 드라마 '100일의 거짓말'에 철거 장면이 나오며 관심이 커졌다.", "공원은 서편 해 지는 위치에 두어 일본 제국의 저물어감을 상징하고, 첨탑을 아래에 배치해 내려다보는 시선을 만든다."], "sources": [{"label": "크랩 \"아직도 남아 있다는 조선총독부, 직접 가봤습니다\" (12/7 18:26, 5:40)", "url": "https://www.youtube.com/watch?v=9C3gSKrq1bs"}]}, {"name": "AI 비서 피클", "channel": "크랩", "points": ["AI 비서 '피클'이 국내 애플 앱스토어 1위에 오르며 폭발적인 인기를 끌고 있다. 식당 예약부터 쇼핑, 고객센터 문의까지 이용자가 해야 할 일을 직접 처리해 주는 것이 특징이다.", "뜨거운 반응과 달리 상담사들의 업무 부담 증가, 기존 플랫폼의 수익 구조 변화, 개인정보 유출 가능성 등을 둘러싼 우려도 나온다.", "화제의 AI 비서 피클은 대체 어떤 AI 에이전트인지, 크랩이 자세히 알아봤다."], "sources": [{"label": "크랩 \"하다하다 이것까지 해준다고?\" (12/7 07:00)", "url": "https://www.youtube.com/watch?v=TXSYLjr4Bhk"}, {"label": "크랩 \"이게 사람이야 AI야?\" (12/7 07:00)", "url": "https://www.youtube.com/watch?v=9y6_ix6jpyE"}]}, {"name": "비트코인 도시 데스티니", "channel": "비디오머그", "points": ["비트코인 부호 올리비에 얀선스가 카리브해 네비스섬에 10억 달러 규모의 자치형 도시 '데스티니'를 추진하고 있다.", "섬 전체의 약 12%를 개발해 세금 면제와 자체 규칙, 민간 경비대를 갖추고, 땅 1㎡당 한 표를 행사하는 거버넌스를 구상한다.", "세인트키츠 네비스는 투자 시민권 판매에 의존해왔지만 유럽의 무비자 혜택 제한 움직임과 심사 강화로 수입이 급감하면서 새로운 외자 유치 수단이 절실해졌다."], "sources": [{"label": "비디오머그 \"비트코인으로 '내 도시'를 만들겠다는 남자/ 머그 딥 인사이트\" (12/7 21:00)", "url": "https://www.youtube.com/watch?v=YRP0g2ObR8Y"}]}, {"name": "암호와 AI", "channel": "비디오머그", "points": ["설계만 5개월 걸린 해킹 시험을 AI가 5시간 만에 성공했다 — AI의 해킹 능력을 다룬 쇼츠.", "수십 년 묵은 난제를 풀어낸 AI, 암호도 안전하지 않다는 우려가 나온다.", "\"암호 서둘러 바꿔라\"는 정부의 경고에 빅테크가 움직이기 시작했다."], "sources": [{"label": "비디오머그 \"설계만 5개월 걸린 해킹 시험, AI는 5시간 만에 성공\" (12/7 21:00)", "url": "https://www.youtube.com/watch?v=oUUOcS5cqBw"}, {"label": "\"수십 년 묵은 난제 풀어낸 AI...암호도 안전하지 않다?\" (12/7 18:00)", "url": "https://www.youtube.com/watch?v=IxYISBHsEU4"}, {"label": "\"\"암호 서둘러 바꿔라\" 정부의 경고에 움직인 빅테크\" (12/7 17:00)", "url": "https://www.youtube.com/watch?v=7mdbJQSHPsY"}]}, {"name": "이호재 별세와 백건우", "channel": "비디오머그", "points": ["150여 편의 무대에서 깊이 있는 연기를 펼친 이호재 배우가 지난 5일, 향년 85세로 세상을 떠났다.", "고인은 국립극단 연극 '안티고네/에필로그'에서 예언자 테이레시아스를 연기하며 별세 전날 저녁까지 무대에 올랐다. 그 무대인 명동예술극장은 63년 전 고인이 처음 관객을 만난 곳이다.", "백건우 피아니스트는 '나라를 지키겠다는 다짐'이라는 인사말을 읽다 울컥했다 — 같은 날 올라온 백건우 쇼츠."], "sources": [{"label": "비디오머그 \"별세 하루 전까지 무대에 섰다..원로배우 이호재 별세\" (12/7 18:20)", "url": "https://www.youtube.com/watch?v=A-JRCQ6K08Y"}, {"label": "\"'나라를 지키겠다는 다짐' 인사말 읽다 울컥한 백건우\" (12/7 18:00)", "url": "https://www.youtube.com/watch?v=IQIfsDipta8"}]}, {"name": "인생 격차와 재테크", "channel": "지식인사이드", "points": ["김현우 소장과 함께 돈이 모이지 않는 소비 습관부터 자산을 꾸준히 불려나가는 재테크 방법까지 알아봤다.", "나이대별로 절대 아끼지 말아야 할 돈 3가지, 부자들이 돈을 쓸 때 가격보다 먼저 보는 것, 나도 모르게 돈이 새는 가장 위험한 습관을 다룬다.", "1억 예금과 S&P500, 30년 뒤 얼마 차이 나는지, 나이 들수록 돈 모이는 투자법까지 — 32:58 분량의 1부."], "sources": [{"label": "지식인사이드 \"연령대별 인생격차 확 벌어지는 결정적 순간ㅣ지식인 클래스 EP.42 (김현우 소장 1부)\" (12/7 19:25)", "url": "https://www.youtube.com/watch?v=EW2olfgjrQM"}]}, {"name": "가성비 맛집 돈슐랭", "channel": "14F", "points": ["서울 최고의 가성비 맛집을 찾는 돈슐랭 편으로, 송원섭 기자와 함께했다.", "노포 맛집에는 아저씨들이 마중 나온다는 얘기가 있다 — 영상은 그 얘기를 무척 좋아한다고 시작한다.", "금돼지식당, 서울 노포, 평양냉면이 키워드로 등장한다."], "sources": [{"label": "14F \"서울 최고의 가성비 맛집은? (w.송원섭 기자)🥄ㅣ돈슐랭\" (12/7 18:02)   ---", "url": "https://www.youtube.com/watch?v=7RZnY7OruG0"}]}]};
+var state = {tab:'deep', channel:'전체', open:{}, query:'', calDay:8};
+
+var ICONS = {
+ deep:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
+ yesterday:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/><path d="M12 7v5l3 3"/></svg>',
+ archive:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
+ learn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V16c0 1.7 2.7 3 6 3s6-1.3 6-3v-3.5"/></svg>',
+ plus:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>',
+ chev:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>',
+ play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>',
+ ext:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>',
+ search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>'
+};
+var TABS = [
+ {id:'deep',label:'깊게 읽기'},{id:'yesterday',label:'어제 영상'},
+ {id:'archive',label:'아카이브'},{id:'learn',label:'내 학습'}
+];
+
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;')
+ .replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+
+var termNames = DATA.terms.map(function(t){return t.name;})
+ .sort(function(a,b){return b.length-a.length;});
+var termRe = new RegExp('(' + termNames.map(function(n){
+ return n.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}).join('|') + ')','g');
+function rich(text){
+ return esc(text).replace(termRe,function(m){
+  return '<button type="button" class="term" data-term="'+esc(m)+'">'+m+'</button>';});
+}
+function findTerm(name){
+ for(var i=0;i<DATA.terms.length;i++) if(DATA.terms[i].name===name) return DATA.terms[i];
+ return null;
+}
+function openSheet(name){
+ var t = findTerm(name); if(!t) return;
+ document.getElementById('sheet-root').innerHTML =
+  '<div class="sheet-wrap"><button type="button" class="sheet-bg" data-close aria-label="닫기"></button>'
+  +'<div class="sheet" role="dialog" aria-label="'+esc(t.name)+' 정의"><div class="grab"></div><p class="eyebrow">Term</p>'
+  +'<h2>'+esc(t.name)+'</h2><p class="def">'+esc(t.def)+'</p>'
+  +'<p class="from">등장 영상 · '+esc(t.videos.join(' / '))+'</p></div></div>';
+}
+function closeSheet(){document.getElementById('sheet-root').innerHTML='';}
+
+function videoCard(v){
+ var open = !!state.open[v.id];
+ var meta = v.time + ' 업로드' + (v.dur ? ' · ' + v.dur : '');
+ var h = '<article class="card'+(open?' open':'')+'" id="card-'+v.id+'">'
+  +'<button type="button" class="deep-head" data-toggle="'+v.id+'" aria-expanded="'+open+'">'
+  +'<span class="row"><span class="badge">'+esc(v.channel)+'</span>'
+  +(v.series?'<span class="badge series">'+esc(v.series)+'</span>':'')
+  +'<span class="meta">'+esc(meta)+'</span></span>'
+  +'<span class="deep-title" style="display:block">'+esc(v.title)+'</span>'
+  +'<span class="oneline" style="display:block">'+esc(v.oneline)+'</span>'
+  +'<span class="expand-hint"><span>'+(open?'접기':'번호로 풀어 읽기')+'</span><span class="plus">'+ICONS.plus+'</span></span></button>';
+ if(open){
+  h += '<div class="deep-body">';
+  if(v.caveat) h += '<p class="caveat">'+esc(v.caveat)+'</p>';
+  h += '<p class="intro">'+rich(v.intro)+'</p><ol class="points">';
+  v.points.forEach(function(p){h += '<li>'+rich(p)+'</li>';});
+  h += '</ol><div class="meaning"><h3>이 영상이 남기는 것</h3><p>'+rich(v.meaning)+'</p></div>';
+  h += '<a class="cta" href="'+esc(v.url)+'" target="_blank" rel="noopener">'+ICONS.play+'원문 보기 · 유튜브에서 영상 열기</a>';
+  h += '<div class="conn"><h3>직접 연결되는 이전 영상</h3>';
+  if(v.connected && v.connected.length){
+   v.connected.forEach(function(c){
+    h += '<a href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.label)
+      +(c.reason?'<small>'+esc(c.reason)+'</small>':'')+'</a>';});
+  } else {
+   h += '<p class="none">직접 연결되는 이전 영상은 확인되지 않았어요.</p>';
+  }
+  h += '</div></div>';
+ }
+ return h + '</article>';
+}
+
+function renderDeep(){
+ var channels = ['전체','비디오머그','크랩','지식인사이드','14F'];
+ var counts = {};
+ DATA.videos.forEach(function(v){counts[v.channel]=(counts[v.channel]||0)+1;});
+ var list = DATA.videos.filter(function(v){
+  return state.channel==='전체' || v.channel===state.channel;});
+ var h = '<p class="eyebrow">Deep Reading · Dec 8 Tue</p>'
+  +'<h1>오늘의 깊게 읽기</h1>'
+  +'<p class="sub">오늘 올라온 영상 '+DATA.videos.length+'편을 전부 번호로 풀어 읽어요. '
+  +'비디오머그 '+counts['비디오머그']+'편, 크랩 '+counts['크랩']+'편, 지식인사이드 '
+  +counts['지식인사이드']+'편, 14F '+counts['14F']+'편. 밑줄 친 용어를 누르면 정의가 아래에서 올라와요.</p>'
+  +'<div class="stats"><div class="stat"><b>'+DATA.videos.length+'<small>편</small></b><span>오늘 영상</span></div>'
+  +'<div class="stat"><b>4<small>개</small></b><span>채널</span></div>'
+  +'<div class="stat"><b>'+DATA.terms.length+'<small>개</small></b><span>핵심 용어</span></div></div>'
+  +'<div class="chips">';
+ channels.forEach(function(c){
+  h += '<button type="button" class="chip'+(state.channel===c?' sel':'')
+    +'" data-channel="'+esc(c)+'">'+esc(c)
+    +'<span class="chip-cnt">'+(c==='전체'?DATA.videos.length:(counts[c]||0))+'</span></button>';});
+ h += '</div><div class="stack">';
+ list.forEach(function(v){h += videoCard(v);});
+ h += '</div><p class="foot-note">12월 8일 23:00(KST) 기준으로 확인한 영상만 담았어요. '
+  +'그 뒤에 올라온 영상은 이 판본에 없어요. 메인에는 최근 7일치 판본만 두고, 지난 판본은 아카이브에서 날짜별로 볼 수 있어요.</p>';
+ return h;
+}
+
+function renderYesterday(){
+ var h = '<p class="eyebrow">Yesterday · Dec 7 Mon</p><h1>어제 영상</h1>'
+  +'<p class="sub">어제 네 채널에 올라온 영상 11편을 주제별로 짧게 정리했어요.</p>'
+  +'<div class="stats"><div class="stat"><b>11<small>편</small></b><span>어제 영상</span></div>'
+  +'<div class="stat"><b>'+DATA.topics.length+'<small>개</small></b><span>주제</span></div>'
+  +'<div class="stat"><b>4<small>개</small></b><span>채널</span></div></div><div class="stack">';
+ DATA.topics.forEach(function(t){
+  h += '<article class="card"><div class="row"><span class="badge">'+esc(t.channel)+'</span></div>'
+   +'<h2 style="margin-top:11px">'+esc(t.name)+'</h2><ol class="summary-num">';
+  t.points.forEach(function(p){h += '<li>'+rich(p)+'</li>';});
+  h += '</ol><div class="src-links">';
+  t.sources.forEach(function(s){
+   h += '<a href="'+esc(s.url)+'" target="_blank" rel="noopener">'+ICONS.ext+esc(s.label)+'</a>';});
+  h += '</div></article>';});
+ return h + '</div>';
+}
+
+function renderArchive(){
+ var h = '<p class="eyebrow">Archive</p><h1>아카이브</h1>'
+  +'<p class="sub">메인에는 최근 7일치만 두고, 하루가 지날 때마다 7일 전 판본은 여기로 옮겨요. '
+  +'날짜를 누르면 그날 판본을 볼 수 있어요.</p>'
+  +'<div class="stats"><div class="stat"><b>7<small>일</small></b><span>메인 보관</span></div>'
+  +'<div class="stat"><b>1<small>개</small></b><span>지난 판본</span></div>'
+  +'<div class="stat"><b>'+DATA.videos.length+'<small>편</small></b><span>12월 8일 판본</span></div></div>'
+  +'<div class="calendar"><h2>2026년 12월</h2><div class="cal-grid">';
+ ['일','월','화','수','목','금','토'].forEach(function(d){
+  h += '<div class="cal-dow">'+d+'</div>';});
+ for(var i=0;i<2;i++) h += '<div></div>';
+ for(var d=1;d<=31;d++){
+  if(d===8){
+   h += '<button type="button" class="cal-day has'+(state.calDay===8?' sel':'')
+     +'" data-cal="8">8<span class="cnt">'+DATA.videos.length+'편</span></button>';
+  } else {
+   h += '<button type="button" class="cal-day" disabled>'+d+'</button>';
+  }
+ }
+ h += '</div></div>';
+ if(state.calDay===8){
+  h += '<div class="card" style="margin-top:13px"><h2>12월 8일 화요일 판본</h2>'
+   +'<p class="sub" style="margin-top:6px">깊게 읽기 '+DATA.videos.length+'편</p><div style="margin-top:8px">';
+  DATA.videos.forEach(function(v){
+   h += '<button type="button" class="arch-item" data-goto="'+v.id+'">'
+     +'<span class="badge">'+esc(v.channel)+'</span><span class="t">'+esc(v.title)+'</span></button>';});
+  h += '</div></div>';
+ }
+ return h;
+}
+
+function renderLearn(){
+ var q = state.query.trim();
+ var list = DATA.terms.filter(function(t){
+  return !q || t.name.indexOf(q)>-1 || t.def.indexOf(q)>-1;});
+ var h = '<p class="eyebrow">My Learning · Glossary</p><h1>내 학습</h1>'
+  +'<p class="sub">핵심 용어 '+DATA.terms.length+'개를 모았어요. 카드를 누르면 정의가 아래에서 올라와요.</p>'
+  +'<div class="search">'+ICONS.search
+  +'<input id="q" type="search" placeholder="용어 검색" value="'+esc(state.query)+'" aria-label="용어 검색"></div>'
+  +'<div class="stack">';
+ if(!list.length) h += '<div class="card empty">찾는 용어가 없어요.</div>';
+ list.forEach(function(t){
+  h += '<button type="button" class="card term-card" data-term="'+esc(t.name)+'">'
+   +'<span class="term-name">'+esc(t.name)+'</span>'
+   +'<span class="term-def" style="display:block">'+esc(t.def)+'</span></button>';});
+ return h + '</div>';
+}
+
+function render(){
+ var app = document.getElementById('app');
+ if(state.tab==='deep') app.innerHTML = renderDeep();
+ else if(state.tab==='yesterday') app.innerHTML = renderYesterday();
+ else if(state.tab==='archive') app.innerHTML = renderArchive();
+ else app.innerHTML = renderLearn();
+ document.getElementById('tabbar').innerHTML = TABS.map(function(t){
+  return '<button type="button" class="tab'+(state.tab===t.id?' sel':'')
+   +'" data-tab="'+t.id+'">'+ICONS[t.id]+esc(t.label)+'</button>';}).join('');
+ var q = document.getElementById('q');
+ if(q){
+  q.addEventListener('input',function(){
+   state.query = q.value;
+   var pos = q.selectionStart;
+   render();
+   var nq = document.getElementById('q');
+   nq.focus(); try{nq.setSelectionRange(pos,pos);}catch(e){}
+  });
+ }
+}
+
+document.addEventListener('click',function(e){
+ var el = e.target.closest('[data-term],[data-toggle],[data-channel],[data-tab],[data-cal],[data-goto],[data-close]');
+ if(!el) return;
+ if(el.hasAttribute('data-close')){closeSheet();return;}
+ if(el.hasAttribute('data-term')){openSheet(el.getAttribute('data-term'));return;}
+ if(el.hasAttribute('data-toggle')){
+  var id = el.getAttribute('data-toggle');
+  state.open[id] = !state.open[id]; render(); return;}
+ if(el.hasAttribute('data-channel')){state.channel = el.getAttribute('data-channel'); render(); return;}
+ if(el.hasAttribute('data-tab')){state.tab = el.getAttribute('data-tab'); render(); window.scrollTo(0,0); return;}
+ if(el.hasAttribute('data-cal')){state.calDay = Number(el.getAttribute('data-cal')); render(); return;}
+ if(el.hasAttribute('data-goto')){
+  var gid = el.getAttribute('data-goto');
+  state.tab = 'deep'; state.channel = '전체'; state.open[gid] = true; render();
+  var card = document.getElementById('card-'+gid);
+  if(card) card.scrollIntoView({behavior:'smooth',block:'start'});
+  return;}
+});
+render();
+</script>
+</body>
+</html>
