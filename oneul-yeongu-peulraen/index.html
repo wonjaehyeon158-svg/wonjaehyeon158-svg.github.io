@@ -251,30 +251,6 @@
   .video b{display:block;font-size:15px;line-height:1.45;margin-top:2px;word-break:keep-all}
   .video p{margin:3px 0 0;font-size:13px;line-height:1.55;color:var(--sub);word-break:keep-all}
 
-  /* ---------- idea notes ---------- */
-  .idea-day{margin-bottom:18px}
-  .idea-day:last-child{margin-bottom:0}
-  .idea-date{
-    display:flex;align-items:baseline;gap:8px;font-size:13.5px;font-weight:800;color:var(--teal);
-    margin:0 2px 6px;
-  }
-  .idea-date span{font-size:12px;font-weight:600;color:var(--sub)}
-  .idea-list{list-style:none;margin:0;padding:0}
-  .idea-list li{border-top:1px solid var(--line)}
-  .idea-list li:first-child{border-top:0}
-  .idea{
-    display:flex;align-items:flex-start;gap:11px;padding:12px 2px;text-decoration:none;color:var(--ink);
-  }
-  .idea:active{opacity:.65}
-  .idea .bulb{
-    flex:none;width:34px;height:34px;border-radius:11px;background:var(--yellow-bg);color:var(--yellow-ink);
-    display:grid;place-items:center;margin-top:1px;
-  }
-  .idea .body{flex:1;min-width:0}
-  .idea b{display:block;font-size:15px;line-height:1.5;font-weight:600;word-break:keep-all}
-  .idea .author{display:block;font-size:12.5px;color:var(--sub);margin-top:3px}
-  .idea .ext{flex:none;color:#C4BCA6;margin-top:4px}
-
   /* loading / error */
   .skeleton{padding:4px 0}
   .skeleton i{display:block;height:15px;border-radius:7px;background:var(--bg2);margin:11px 0;animation:pulse 1.3s ease-in-out infinite}
@@ -338,6 +314,103 @@
     h1{font-size:31px}
   }
 
+
+  /* ---------- threads 정리 ---------- */
+  .threads-entry{
+    display:flex;align-items:center;gap:14px;width:100%;text-align:left;margin-bottom:22px;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:8px 12px;box-shadow:var(--shadow);color:var(--ink);
+  }
+  .threads-entry:active{transform:scale(.99)}
+  .threads-entry .link-ico{margin-bottom:0;flex:none}
+  .threads-entry .entry-main{flex:1;min-width:0}
+  .threads-entry b{display:block;font-size:16.5px;line-height:1.35}
+  .threads-entry span.desc{display:block;font-size:13px;color:var(--sub);line-height:1.45;margin-top:2px}
+  .threads-entry .ext{flex:none;color:#C4BCA6}
+
+  .threads-top{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+  .back-btn{
+    display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);background:var(--card);
+    color:var(--teal);border-radius:999px;padding:1px 14px 1px 9px;min-height:42px;
+    font-size:14px;font-weight:800;box-shadow:var(--shadow);
+  }
+  .back-btn:active{transform:scale(.98)}
+  .threads-eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);font-weight:700}
+  .threads-title{font-size:26px;line-height:1.3;font-weight:800;margin:6px 0 0;letter-spacing:-.02em;word-break:keep-all}
+  .threads-sub{color:var(--sub);font-size:13.5px;line-height:1.5;margin:4px 0 2px}
+  .threads-sec-title{font-size:15px;font-weight:800;margin:16px 2px 1.5px}
+  .cat-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .cat-chip{
+    border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;
+    padding:1px 13px;min-height:38px;font-size:13.5px;font-weight:700;line-height:1.4;
+  }
+  .cat-chip .cnt{color:var(--sub);font-weight:600;margin-left:4px}
+  .cat-chip[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  .cat-chip[aria-pressed="true"] .cnt{color:rgba(255,255,255,.8)}
+  .status-tabs{
+    display:flex;gap:4px;margin-top:12px;background:var(--bg2);border:1px solid var(--line);
+    border-radius:999px;padding:4px;
+  }
+  .status-tabs button{
+    flex:1;border:0;background:transparent;border-radius:999px;min-height:42px;padding:1px 4px;
+    font-size:14.5px;font-weight:700;color:var(--sub);transition:background .18s,color .18s;
+  }
+  .status-tabs button .cnt{font-size:12.5px;font-weight:600;margin-left:3px}
+  .status-tabs button[aria-pressed="true"]{background:var(--teal);color:#fff}
+  .threads-count{color:var(--sub);font-size:12.5px;margin:10px 2px 2px}
+  .thread-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
+  .thread-card{
+    display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);padding:8px 12px;margin-bottom:1.5px;min-width:0;
+  }
+  .thread-card.done{background:var(--teal-tint);border-color:#CBE0DC}
+  .thread-card .t-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .thread-card .t-cat{
+    font-size:11px;font-weight:800;color:var(--teal);background:var(--teal-tint);
+    border-radius:999px;padding:1px 8px;line-height:1.6;
+  }
+  .thread-card.done .t-cat{background:#fff}
+  .thread-card .t-type{font-size:11px;font-weight:700;color:var(--sub)}
+  .thread-card .t-done-badge{
+    margin-left:auto;font-size:11px;font-weight:800;color:#fff;background:var(--teal);
+    border-radius:999px;padding:1px 8px;line-height:1.6;
+  }
+  .thread-card h3{
+    font-size:15px;line-height:1.45;font-weight:800;margin:7px 0 0;word-break:keep-all;
+    display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .thread-card.done h3{color:#3D5A56}
+  .thread-card .t-meta{font-size:12px;color:var(--sub);line-height:1.5;margin-top:5px;word-break:break-all}
+  .thread-card .t-actions{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:6px}
+  .thread-card .t-src{
+    display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;
+    color:var(--teal);text-decoration:none;padding:1px 0;min-height:28px;
+  }
+  .impl-btn{
+    width:100%;border:0;background:var(--teal);color:#fff;border-radius:999px;min-height:42px;
+    padding:1px 8px;font-size:13.5px;font-weight:800;line-height:1.35;word-break:keep-all;
+  }
+  .impl-btn:active{transform:scale(.98)}
+  .done-btn{
+    width:100%;border:1px solid var(--line);background:var(--card);color:var(--sub);
+    border-radius:999px;min-height:38px;padding:1px 8px;font-size:13px;font-weight:800;line-height:1.35;
+  }
+  .done-btn[aria-pressed="true"]{background:var(--teal);border-color:var(--teal);color:#fff}
+  .threads-empty,.threads-error{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:8px 12px;margin-bottom:1.5px;margin-top:10px;
+  }
+  .threads-empty p,.threads-error p{margin:8px 0;font-size:15px;line-height:1.6;word-break:keep-all}
+  .threads-error .sub{color:var(--sub);font-size:13px}
+  .toast{
+    position:fixed;left:50%;transform:translate(-50%,16px);z-index:60;max-width:calc(100vw - 36px);
+    bottom:calc(max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)) + 18px);
+    background:#111;color:#fff;border-radius:999px;padding:11px 18px;font-size:14px;font-weight:700;
+    line-height:1.45;text-align:center;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;
+    box-shadow:0 8px 24px rgba(0,0,0,.22);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
   /* ---------- widget ---------- */
   .widget{display:none}
   html[data-hatch-view="widget"] body{padding:0;background:transparent}
@@ -375,13 +448,13 @@
 <!-- ===================== APP ===================== -->
 <div class="app">
 <main class="wrap">
-  <header>
+  <header id="appHeader">
     <div class="eyebrow">LIFE BUTLER · BRIEFING</div>
     <h1 id="dateTitle">오늘</h1>
     <p class="subtitle" id="dateSub"></p>
   </header>
 
-  <a class="room-hero" href="https://jaehyun-lab-cloud-hq.vercel.app/room" target="_blank" rel="noopener noreferrer">
+  <a class="room-hero" id="topRoomHero" href="https://jaehyun-lab-cloud-hq.vercel.app/room" target="_blank" rel="noopener noreferrer">
     <span class="room-ico" aria-hidden="true">
       <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M10 21v-6h4v6"/></svg>
     </span>
@@ -392,7 +465,7 @@
     <svg class="room-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
   </a>
 
-  <div class="tabs" role="tablist" aria-label="탭">
+  <div class="tabs" id="appTabs" role="tablist" aria-label="탭">
     <button type="button" role="tab" id="tab-brief" aria-selected="true" aria-controls="panel-brief">아침 브리핑</button>
     <button type="button" role="tab" id="tab-links" aria-selected="false" aria-controls="panel-links">바로가기</button>
   </div>
@@ -464,15 +537,6 @@
     </div>
     <div class="card" id="ytCard" aria-live="polite"></div>
 
-    <div class="sec-head">
-      <h2>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg>
-        아이디어 노트
-      </h2>
-      <span class="meta" id="ideaMeta">스레드 좋아요</span>
-    </div>
-    <div class="card" id="ideaCard"></div>
-
     <p class="foot-note" id="fetchNote">열 때마다 반도체 뉴스와 유튜브 깊게 읽기 공개 주소에서<br>최신 내용을 직접 가져와요.</p>
 
     <div id="installGuide">
@@ -528,6 +592,18 @@
       </a>
     </div>
 
+
+    <button type="button" class="threads-entry" id="threadsEntry">
+      <span class="link-ico" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      </span>
+      <span class="entry-main">
+        <b>쓰레드 정리</b>
+        <span class="desc" id="threadsEntryDesc">좋아요·저장한 글 카테고리별로 보기</span>
+      </span>
+      <svg class="ext" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+    </button>
+
     <div id="linkGroups"></div>
 
     <div class="card add-link-card">
@@ -546,6 +622,20 @@
         <button type="submit" class="black-cta">＋ 바로가기에 추가</button>
       </form>
     </div>
+  </section>
+
+  <!-- ========== 쓰레드 정리 화면 ========== -->
+  <section id="panel-threads" aria-labelledby="threadsTitle" hidden>
+    <div class="threads-top">
+      <button type="button" class="back-btn" id="threadsBack">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+        바로가기
+      </button>
+      <span class="threads-eyebrow">THREADS</span>
+    </div>
+    <h2 class="threads-title" id="threadsTitle">쓰레드 정리</h2>
+    <p class="threads-sub" id="threadsSub">좋아요·저장한 글을 불러오는 중이에요.</p>
+    <div id="threadsBody" aria-live="polite"></div>
   </section>
 </main>
 </div>
@@ -586,26 +676,6 @@
     { date:"2026-12-17", title:"PSK-이녹스 웨비나", note:"웨비나 참석" },
     { date:"2026-12-18", title:"BK21 대학원 만족도 조사", note:"조사 응답 마감" },
     { date:"2026-12-20", title:"BK21 핵심역량 진단", note:"진단 응답 마감" }
-  ];
-
-  /* 아이디어 노트: 스레드에서 좋아요 누른 글, 날짜별로 쌓임 (한 줄 요약 + 원문 링크만) */
-  var IDEA_NOTES = [
-    { date:"2026-12-10", items:[
-      { summary:"AI 에이전트에게 하루를 맡겨본 후기, Pickle로 메일 정리부터 뉴스 요약까지",
-        author:"@jadelion88", url:"https://www.threads.com/@jadelion88/post/DgxRJhiHxHQ" },
-      { summary:"Muse 두 달 사용 후기, 토큰 아끼며 쓰는 10가지 방법",
-        author:"@chanpio", url:"https://www.threads.com/@chanpio/post/DgxCzwrGj6I" },
-      { summary:"Meta Muse 한국 출시, QR 로그인으로 한국 서비스를 연결하는 muse-korea",
-        author:"@oswarld.oz", url:"https://www.threads.com/@oswarld.oz/post/DgwtYOpIGPZ" },
-      { summary:"피클+뮤즈를 노션에 같이 연결해 회의시키는 방법",
-        author:"@babyf0rce", url:"https://www.threads.com/@babyf0rce/post/DgwnubfEzUd" },
-      { summary:"Muse 꿀팁: Antigravity SSH 연결",
-        author:"@choischoice2", url:"https://www.threads.com/@choischoice2/post/Dgv8yk7I7Fn" },
-      { summary:"Muse 꿀팁: Tailscale로 PC 제어",
-        author:"@choischoice2", url:"https://www.threads.com/@choischoice2/post/Dgv5xCGE3QH" },
-      { summary:"AI 시대엔 답보다 제대로 된 질문이 중요하다는 머스크의 교양 교육론",
-        author:"@choi.openai", url:"https://www.threads.com/@choi.openai/post/DgvVWd_gXBF" }
-    ]}
   ];
 
   /* ---------- built-in shortcuts (user's own services) ---------- */
@@ -936,47 +1006,6 @@
     });
   }
 
-  /* ---------- idea notes ---------- */
-  function renderIdeas(){
-    var card = $("ideaCard"); card.innerHTML = "";
-    var total = 0;
-    var days = IDEA_NOTES.slice().sort(function(a,b){
-      return a.date < b.date ? 1 : a.date > b.date ? -1 : 0;
-    });
-    days.forEach(function(day){
-      total += day.items.length;
-      var sec = el("div", "idea-day");
-      var d = parseDate(day.date);
-      var head = el("h3", "idea-date");
-      head.appendChild(document.createTextNode(d
-        ? (d.getMonth()+1) + "월 " + d.getDate() + "일 " + WEEK[d.getDay()] + "요일"
-        : day.date));
-      head.appendChild(el("span", null, day.items.length + "개"));
-      sec.appendChild(head);
-      var list = el("ul", "idea-list");
-      day.items.forEach(function(item){
-        var li = document.createElement("li");
-        var a = el("a", "idea");
-        a.href = item.url; a.target = "_blank"; a.rel = "noopener noreferrer";
-        var bulb = el("span", "bulb");
-        bulb.innerHTML = '<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.4 1 2.3h6c0-.9.4-1.8 1-2.3A7 7 0 0 0 12 2Z"/></svg>';
-        a.appendChild(bulb);
-        var body = el("span", "body");
-        body.appendChild(el("b", null, item.summary));
-        body.appendChild(el("span", "author", item.author + " · 스레드 원문 보기"));
-        a.appendChild(body);
-        var ext = el("span", "ext");
-        ext.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>';
-        a.appendChild(ext);
-        li.appendChild(a);
-        list.appendChild(li);
-      });
-      sec.appendChild(list);
-      card.appendChild(sec);
-    });
-    $("ideaMeta").textContent = "스레드 좋아요 · 총 " + total + "개";
-  }
-
   /* ---------- fetch + parse the two public pages ---------- */
   function extractData(html){
     var marker = "var DATA =";
@@ -1255,6 +1284,309 @@
     }
   }
 
+
+  /* ---------- 쓰레드 정리 (threads.json) ---------- */
+  var THREADS_DONE_KEY = "threads-done-v1";
+  var threadsData = null;      /* { updated_at, total, items } */
+  var threadsLoading = false;
+  var threadsCategory = "전체";
+  var threadsStatus = "all";   /* all | todo | done */
+
+  function loadDoneMap(){
+    try{
+      var raw = localStorage.getItem(THREADS_DONE_KEY);
+      if(!raw) return {};
+      var d = JSON.parse(raw);
+      if(Array.isArray(d)){
+        var m = {};
+        d.forEach(function(id){ m[String(id)] = true; });
+        return m;
+      }
+      if(d && typeof d === "object") return d;
+    }catch(e){}
+    return {};
+  }
+  var doneMap = loadDoneMap();
+  function saveDoneMap(){
+    try{ localStorage.setItem(THREADS_DONE_KEY, JSON.stringify(doneMap)); }catch(e){}
+  }
+  function isDone(item){ return !!doneMap[String(item.id)]; }
+
+  var toastTimer = null;
+  function showToast(msg){
+    var t = $("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 2400);
+  }
+
+  function fmtThreadsDate(v){
+    if(!v) return "";
+    var str = String(v);
+    var d = parseDate(str.slice(0, 10));
+    if(d && /^\d{4}-\d{2}-\d{2}/.test(str)){
+      return d.getFullYear() + ". " + (d.getMonth()+1) + ". " + d.getDate() + ".";
+    }
+    var dt = new Date(str);
+    if(!isNaN(dt)) return dt.getFullYear() + ". " + (dt.getMonth()+1) + ". " + dt.getDate() + ".";
+    return str;
+  }
+  function cleanAuthor(a){ return String(a || "").replace(/^@+/, ""); }
+  function typeLabel(t){
+    if(t === "saved") return "저장";
+    if(t === "both") return "좋아요·저장";
+    return "좋아요";
+  }
+  function safeUrl(u){
+    try{
+      var parsed = new URL(String(u || ""));
+      if(parsed.protocol === "https:" || parsed.protocol === "http:") return parsed.href;
+    }catch(e){}
+    return null;
+  }
+
+  function openThreads(){
+    $("appHeader").hidden = true;
+    $("topRoomHero").hidden = true;
+    $("appTabs").hidden = true;
+    $("panel-brief").hidden = true;
+    $("panel-links").hidden = true;
+    $("panel-threads").hidden = false;
+    window.scrollTo({ top:0 });
+    if(!threadsData && !threadsLoading) loadThreads();
+    else if(threadsData) renderThreads();
+  }
+  function closeThreads(){
+    $("panel-threads").hidden = true;
+    $("appHeader").hidden = false;
+    $("topRoomHero").hidden = false;
+    $("appTabs").hidden = false;
+    switchTab("links");
+  }
+
+  function loadThreads(){
+    if(threadsLoading) return;
+    threadsLoading = true;
+    $("threadsTitle").textContent = "쓰레드 정리";
+    $("threadsSub").textContent = "좋아요·저장한 글을 불러오는 중이에요.";
+    var body = $("threadsBody"); body.innerHTML = "";
+    var box = el("div", "skeleton");
+    box.setAttribute("aria-label", "쓰레드 정리 불러오는 중");
+    ["w85","w60","w85","w45"].forEach(function(w){ box.appendChild(el("i", w)); });
+    body.appendChild(box);
+
+    var ctrl = ("AbortController" in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 15000) : null;
+    fetch("threads.json", { cache:"no-store", signal: ctrl ? ctrl.signal : undefined })
+      .then(function(res){
+        if(timer) clearTimeout(timer);
+        if(!res.ok) throw new Error("http " + res.status);
+        return res.json();
+      })
+      .then(function(data){
+        threadsLoading = false;
+        var items = (data && Array.isArray(data.items) ? data.items : [])
+          .filter(function(i){ return i && i.id != null && i.title; });
+        threadsData = {
+          updated_at: data ? data.updated_at : null,
+          total: (data && typeof data.total === "number") ? data.total : items.length,
+          items: items
+        };
+        $("threadsEntryDesc").textContent =
+          "좋아요 " + threadsData.total + "개 · 카테고리별로 보기";
+        renderThreads();
+      })
+      .catch(function(){
+        threadsLoading = false;
+        threadsData = null;
+        $("threadsTitle").textContent = "쓰레드 정리";
+        $("threadsSub").textContent = "아직 정리된 목록을 불러오지 못했어요.";
+        body.innerHTML = "";
+        var err = el("div", "threads-error");
+        err.appendChild(el("p", null, "쓰레드 정리 목록(threads.json)을 가져오지 못했어요."));
+        err.appendChild(el("p", "sub",
+          "목록이 아직 올라오지 않았거나 연결이 불안정할 수 있어요. 잠시 뒤 다시 시도해 줘."));
+        var retry = el("button", "retry-btn", "다시 불러오기");
+        retry.type = "button";
+        retry.addEventListener("click", loadThreads);
+        err.appendChild(retry);
+        body.appendChild(err);
+      });
+  }
+
+  function copyImplPrompt(item, btn){
+    var text = "이 쓰레드 글을 내 시스템에 구현하는 방법을 제안해줘. 기존 시스템 개선이든 새 시스템 도입이든 좋아.\n" +
+      "제목: " + item.title + "\n" +
+      "작성자: @" + cleanAuthor(item.author) + "\n" +
+      "링크: " + (item.url || "");
+    function done(){
+      showToast("복사됐어, 채팅에 붙여넣어줘");
+      var old = btn.textContent;
+      btn.textContent = "복사됐어 ✓";
+      setTimeout(function(){ btn.textContent = old; }, 2000);
+    }
+    function fallback(){
+      try{
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        if(ok) done();
+        else showToast("복사에 실패했어, 다시 눌러줘");
+      }catch(e){
+        showToast("복사에 실패했어, 다시 눌러줘");
+      }
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function threadCard(item){
+    var done = isDone(item);
+    var card = el("article", "thread-card" + (done ? " done" : ""));
+
+    var head = el("div", "t-head");
+    head.appendChild(el("span", "t-cat", item.category || "기타"));
+    head.appendChild(el("span", "t-type", typeLabel(item.type)));
+    if(done) head.appendChild(el("span", "t-done-badge", "완료 ✓"));
+    card.appendChild(head);
+
+    card.appendChild(el("h3", null, item.title));
+
+    var metaParts = [];
+    if(item.author) metaParts.push("@" + cleanAuthor(item.author));
+    var dateText = fmtThreadsDate(item.date);
+    if(dateText) metaParts.push(dateText);
+    if(metaParts.length) card.appendChild(el("p", "t-meta", metaParts.join(" · ")));
+
+    var actions = el("div", "t-actions");
+    var url = safeUrl(item.url);
+    if(url){
+      var src = el("a", "t-src", "원문 보기 ↗");
+      src.href = url; src.target = "_blank"; src.rel = "noopener noreferrer";
+      actions.appendChild(src);
+    }
+    var impl = el("button", "impl-btn", "뮤즈에게 구현시키기");
+    impl.type = "button";
+    impl.addEventListener("click", function(){ copyImplPrompt(item, impl); });
+    actions.appendChild(impl);
+
+    var toggle = el("button", "done-btn", done ? "완료됨 ✓ · 되돌리기" : "완료로 표시");
+    toggle.type = "button";
+    toggle.setAttribute("aria-pressed", done ? "true" : "false");
+    toggle.setAttribute("aria-label", item.title + (done ? " 완료 되돌리기" : " 완료로 표시"));
+    toggle.addEventListener("click", function(){
+      var key = String(item.id);
+      if(doneMap[key]) delete doneMap[key];
+      else doneMap[key] = true;
+      saveDoneMap();
+      renderThreads();
+    });
+    actions.appendChild(toggle);
+    card.appendChild(actions);
+    return card;
+  }
+
+  function renderThreads(){
+    if(!threadsData) return;
+    var items = threadsData.items;
+    var doneCount = items.filter(isDone).length;
+    $("threadsTitle").textContent = "좋아요 " + threadsData.total + "개 정리됨";
+    var subParts = [];
+    if(threadsData.updated_at) subParts.push(fmtThreadsDate(threadsData.updated_at) + " 업데이트");
+    subParts.push("완료 " + doneCount + "개 · 아직 안 함 " + (items.length - doneCount) + "개");
+    $("threadsSub").textContent = subParts.join(" · ");
+
+    var body = $("threadsBody"); body.innerHTML = "";
+
+    /* 카테고리 칩: 개수 많은 순, 기타는 맨 뒤 */
+    var counts = {}, order = [];
+    items.forEach(function(i){
+      var c = i.category || "기타";
+      if(!counts[c]){ counts[c] = 0; order.push(c); }
+      counts[c]++;
+    });
+    order.sort(function(a, b){
+      if(a === "기타") return 1;
+      if(b === "기타") return -1;
+      return counts[b] - counts[a];
+    });
+    if(threadsCategory !== "전체" && !counts[threadsCategory]) threadsCategory = "전체";
+
+    body.appendChild(el("h3", "threads-sec-title", "카테고리"));
+    var chips = el("div", "cat-chips");
+    ["전체"].concat(order).forEach(function(cat){
+      var chip = el("button", "cat-chip");
+      chip.type = "button";
+      chip.setAttribute("aria-pressed", threadsCategory === cat ? "true" : "false");
+      chip.appendChild(document.createTextNode(cat));
+      chip.appendChild(el("span", "cnt mono",
+        String(cat === "전체" ? items.length : counts[cat])));
+      chip.addEventListener("click", function(){
+        threadsCategory = cat;
+        renderThreads();
+      });
+      chips.appendChild(chip);
+    });
+    body.appendChild(chips);
+
+    var inCategory = threadsCategory === "전체" ? items
+      : items.filter(function(i){ return (i.category || "기타") === threadsCategory; });
+    var catDone = inCategory.filter(isDone).length;
+
+    var tabs = el("div", "status-tabs");
+    tabs.setAttribute("role", "group");
+    tabs.setAttribute("aria-label", "완료 상태 필터");
+    [
+      { key:"all", label:"전부", n:inCategory.length },
+      { key:"todo", label:"아직 안 함", n:inCategory.length - catDone },
+      { key:"done", label:"완료", n:catDone }
+    ].forEach(function(t){
+      var b = el("button");
+      b.type = "button";
+      b.setAttribute("aria-pressed", threadsStatus === t.key ? "true" : "false");
+      b.appendChild(document.createTextNode(t.label));
+      b.appendChild(el("span", "cnt mono", String(t.n)));
+      b.addEventListener("click", function(){
+        threadsStatus = t.key;
+        renderThreads();
+      });
+      tabs.appendChild(b);
+    });
+    body.appendChild(tabs);
+
+    var visible = inCategory.filter(function(i){
+      if(threadsStatus === "done") return isDone(i);
+      if(threadsStatus === "todo") return !isDone(i);
+      return true;
+    });
+    body.appendChild(el("p", "threads-count",
+      visible.length + "개 표시 · 최신순"));
+
+    if(!visible.length){
+      var empty = el("div", "threads-empty");
+      empty.appendChild(el("p", null,
+        threadsStatus === "done" ? "아직 완료로 표시한 글이 없어요."
+        : threadsStatus === "todo" ? "이 카테고리는 전부 완료했어요 🎉"
+        : "표시할 글이 없어요."));
+      body.appendChild(empty);
+      return;
+    }
+    var grid = el("div", "thread-grid");
+    visible.forEach(function(item){ grid.appendChild(threadCard(item)); });
+    body.appendChild(grid);
+  }
+
   /* ---------- events ---------- */
   function switchTab(which){
     var brief = which === "brief";
@@ -1264,6 +1596,8 @@
     $("panel-links").hidden = brief;
     window.scrollTo({ top:0, behavior:"smooth" });
   }
+  $("threadsEntry").addEventListener("click", openThreads);
+  $("threadsBack").addEventListener("click", closeThreads);
   $("tab-brief").addEventListener("click", function(){ switchTab("brief"); });
   $("tab-links").addEventListener("click", function(){ switchTab("links"); });
   $("refreshBtn").addEventListener("click", loadBriefing);
@@ -1299,10 +1633,10 @@
   loadWeather();
   renderDeadlines();
   renderWidget();
-  renderIdeas();
   renderLinks();
   loadBriefing();
 })();
 </script>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

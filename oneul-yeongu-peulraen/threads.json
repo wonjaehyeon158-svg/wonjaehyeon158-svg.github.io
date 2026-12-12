@@ -1,0 +1,4182 @@
+{
+ "updated_at": "2026-12-12",
+ "total": 464,
+ "items": [
+  {
+   "id": "17965557432260220",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "GPT에 시간 제약을 알려주는 사용 팁",
+   "author": "k_dangerously_skip_permissions",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@k_dangerously_skip_permissions/post/Dg1poYVEkYl"
+  },
+  {
+   "id": "18118227887270844",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "에이전트끼리 대화하게 세팅하기",
+   "author": "etiria",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@etiria/post/Dg1eS-anZ8o"
+  },
+  {
+   "id": "18142062208638350",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "과제마다 최적의 AI 모델 고르는 능력",
+   "author": "koreaaiacademy",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@koreaaiacademy/post/Dg1dWkCHyoa"
+  },
+  {
+   "id": "17994778770086223",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "대화를 이어가는 AI 비서 DS Bot 소개",
+   "author": "eddy0217",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@eddy0217/post/Dg1clx4G5SW"
+  },
+  {
+   "id": "18225922312342741",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드·피클로 만든 주간업무 칸반보드",
+   "author": "nature9th",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@nature9th/post/Dg1Xkl8kX1T"
+  },
+  {
+   "id": "18662956411063910",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "GPT·클로드·제미나이 역할 나눠 쓰기",
+   "author": "extsvforest",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@extsvforest/post/Dg1WQ-LkWWu"
+  },
+  {
+   "id": "18107939825567161",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "이동 중 피클 비서로 개발 지시하기",
+   "author": "visionventory.ai",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@visionventory.ai/post/Dg1UcnKER2n"
+  },
+  {
+   "id": "18118575620153966",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈로 릴스 레퍼런스 분석하기",
+   "author": "cindy_travelus",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@cindy_travelus/post/Dg1Q8W_kudU"
+  },
+  {
+   "id": "18214920682318816",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "깃허브로 피클·뮤즈 인수인계하기",
+   "author": "shin_md1",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@shin_md1/post/Dg0qsRsn6GM"
+  },
+  {
+   "id": "18293648554293841",
+   "type": "like",
+   "category": "기타",
+   "title": "@metaphoet의 사진 글",
+   "author": "metaphoet",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@metaphoet/post/DgzpbgREV3A"
+  },
+  {
+   "id": "18009927524794586",
+   "type": "like",
+   "category": "기타",
+   "title": "투자 공부 핵심을 담은 영상 추천",
+   "author": "eebarum",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@eebarum/post/DgzjSJwoUPe"
+  },
+  {
+   "id": "18121912573814388",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "드라이브 상태 파일로 AI 셔틀 없애기",
+   "author": "holasuji",
+   "date": "2026-12-11",
+   "url": "https://www.threads.com/@holasuji/post/DgzU3V1k253"
+  },
+  {
+   "id": "17880998787651037",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "허브 하나로 줄인 에이전트 워크플로우",
+   "author": "soo_sang_han",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@soo_sang_han/post/DgzMoE5FlEr"
+  },
+  {
+   "id": "17920523712519687",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈에서 AI 사무실 만들어보기",
+   "author": "room_in_green",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@room_in_green/post/DgzKzKEn2EQ"
+  },
+  {
+   "id": "18122980624972151",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Muse를 서브 에이전트로 통합한 환경",
+   "author": "tk_mafiaboy",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@tk_mafiaboy/post/DgzC7H3o612"
+  },
+  {
+   "id": "18177959764392618",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "폴더 정리로 푸는 icm-architect 소개",
+   "author": "masterkeyai",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@masterkeyai/post/Dgy0jUTkSWl"
+  },
+  {
+   "id": "18104857967542502",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "밤새 써본 뮤즈 활용법 카드뉴스 정리",
+   "author": "_ho_yaa_",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@_ho_yaa_/post/DgynmniiJLd"
+  },
+  {
+   "id": "18438630874146370",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈로 출퇴근 학습용 팟캐스트 앱 만들기",
+   "author": "snuglab_dev",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@snuglab_dev/post/DgyhGlUCMIr"
+  },
+  {
+   "id": "18123481327959044",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Agentlas 기술 카피 논란에 대한 아쉬움",
+   "author": "boraborabinus",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@boraborabinus/post/DgySJ6NAa1u"
+  },
+  {
+   "id": "18159063751485441",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "에이전트 개발 참고용 Pi-durable 저장소",
+   "author": "refine_gyun",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@refine_gyun/post/Dgx1YzPk6q4"
+  },
+  {
+   "id": "17900873430418621",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 활용의 핵심은 기록과 지식베이스",
+   "author": "hwarang.silla",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@hwarang.silla/post/DgxiikBGZal"
+  },
+  {
+   "id": "17916915042589918",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Pickle 에이전트에 하루 맡겨본 후기",
+   "author": "jadelion88",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@jadelion88/post/DgxRJhiHxHQ"
+  },
+  {
+   "id": "18029944979946632",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈 두 달 사용 후기와 활용법 모음",
+   "author": "chanpio",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@chanpio/post/DgxCzwrGj6I"
+  },
+  {
+   "id": "17884715412632994",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "창업과 직장인 사이 커리어 성찰",
+   "author": "lucascheon",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@lucascheon/post/Dgw-lf_E-D6"
+  },
+  {
+   "id": "17922873714467350",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "QR 로그인으로 Muse 연동 쉽게 하기",
+   "author": "oswarld.oz",
+   "date": "2026-12-10",
+   "url": "https://www.threads.com/@oswarld.oz/post/DgwtYOpIGPZ"
+  },
+  {
+   "id": "18118154234029972",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클·뮤즈를 노션에 연결해 회의시키기",
+   "author": "babyf0rce",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@babyf0rce/post/DgwnubfEzUd"
+  },
+  {
+   "id": "18095954864302575",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈 글쓰기와 미니맵 활용법",
+   "author": "plz_no_rain",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@plz_no_rain/post/DgwnVr-vPiK"
+  },
+  {
+   "id": "18111440099355160",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "기존 AI 기억을 Muse로 옮기는 법",
+   "author": "jong_bob1",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@jong_bob1/post/DgweikSIwF5"
+  },
+  {
+   "id": "18055975475819266",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈를 팀처럼 나눠 블로그 굴리기",
+   "author": "dojin_seo",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@dojin_seo/post/Dgwb4sIj9BJ"
+  },
+  {
+   "id": "18124888696950001",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "공식 API 자동화라 뮤즈를 써야 하는 이유",
+   "author": "private.haey",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@private.haey/post/DgwUrxIow81"
+  },
+  {
+   "id": "17971847646204407",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 투자 리서치 봇에 제미나이 추가",
+   "author": "vibe.potato",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@vibe.potato/post/DgwMJQJE3Ga"
+  },
+  {
+   "id": "18134862805745495",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Muse에서 Gemini Agy 코딩 쓰기",
+   "author": "choischoice2",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@choischoice2/post/Dgv8yk7I7Fn"
+  },
+  {
+   "id": "17972371605217071",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Tailscale로 Muse가 내 PC 제어하기",
+   "author": "choischoice2",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@choischoice2/post/Dgv5xCGE3QH"
+  },
+  {
+   "id": "18101139815405703",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "자기개선형 Hermes Agent 소개",
+   "author": "ai.mogoo",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@ai.mogoo/post/Dgv2aXnDoJJ"
+  },
+  {
+   "id": "18105119585067587",
+   "type": "like",
+   "category": "자기계발",
+   "title": "생각을 단순화한 빠른 회복 루틴",
+   "author": "jjihhhyy000",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@jjihhhyy000/post/Dgv1_lcEtOp"
+  },
+  {
+   "id": "18422152030085577",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 Explore 핸들 먼저 선점하기",
+   "author": "gangjoon__",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@gangjoon__/post/Dgv0WHxkgxx"
+  },
+  {
+   "id": "17983361886168031",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Muse 출시 소식 알림",
+   "author": "jong_bob1",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@jong_bob1/post/DgvpnBfk3JM"
+  },
+  {
+   "id": "17923886967462635",
+   "type": "like",
+   "category": "기타",
+   "title": "@kuil09의 사진 글",
+   "author": "kuil09",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@kuil09/post/DgvpAaNk9MX"
+  },
+  {
+   "id": "18130487107687381",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클 미니앱과 뮤즈 설치 후기",
+   "author": "raejo0128",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@raejo0128/post/Dgvn2RNkxIS"
+  },
+  {
+   "id": "18132957928862538",
+   "type": "like",
+   "category": "자기계발",
+   "title": "머스크가 말한 광범위한 교양 교육",
+   "author": "choi.openai",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@choi.openai/post/DgvVWd_gXBF"
+  },
+  {
+   "id": "18022073186978529",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "연구 맥락을 기억하는 AutoSci 에이전트",
+   "author": "aaron_place_h",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@aaron_place_h/post/Dgu8xZ9Em6u"
+  },
+  {
+   "id": "18394975537228034",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "여러 에이전트 협업 시 토큰 아끼는 팁",
+   "author": "netsmendev",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@netsmendev/post/DgupSLrkkst"
+  },
+  {
+   "id": "17959650033302383",
+   "type": "like",
+   "category": "기타",
+   "title": "대학 교양 수업에서 시작된 낭만 영상",
+   "author": "blackcat_saju",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@blackcat_saju/post/DgudZUZI0NU"
+  },
+  {
+   "id": "18120542021597482",
+   "type": "like",
+   "category": "기타",
+   "title": "@maehwahong1의 사진 글",
+   "author": "maehwahong1",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@maehwahong1/post/Dgubap0k--1"
+  },
+  {
+   "id": "18068429204527670",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드로 데이터 시각화 제대로 하기",
+   "author": "gangjoon__",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@gangjoon__/post/DguWr5-oBkg"
+  },
+  {
+   "id": "17997984003051788",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Slack 연동 AI 현황판 제작기",
+   "author": "tofukyung",
+   "date": "2026-12-09",
+   "url": "https://www.threads.com/@tofukyung/post/DguKaMfgop7"
+  },
+  {
+   "id": "17934969270431810",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "나노바나나3는 Flow에서 쓰는 법",
+   "author": "reality404studio",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@reality404studio/post/DgtrQUWEoMr"
+  },
+  {
+   "id": "18116899043462121",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "GPT Dot 활용 꿀팁 공유 요청",
+   "author": "by.isom",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@by.isom/post/DgtORuBk8za"
+  },
+  {
+   "id": "18476462518189554",
+   "type": "like",
+   "category": "여행",
+   "title": "해외 숙소는 ZARA 근처로 잡는 치트키",
+   "author": "hahaahaaa18",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@hahaahaaa18/post/DgsSjr5kaoR"
+  },
+  {
+   "id": "18651748027018413",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "앤트로픽 공식 AI 에이전트 설계 8가지",
+   "author": "makefamily_",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@makefamily_/post/Dgtet5Dk07c"
+  },
+  {
+   "id": "18077618630764135",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 비용만 늘리는 지시 안티패턴",
+   "author": "choi.openai",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@choi.openai/post/Dgta7-jjjsq"
+  },
+  {
+   "id": "18109743212328218",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 집 PC를 원격으로 굴리는 법",
+   "author": "misik.log_ee",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@misik.log_ee/post/DgtKNrMk0nx"
+  },
+  {
+   "id": "17980431540152566",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 서비스별 파일 업로드 용량 한도",
+   "author": "jong_bob1",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@jong_bob1/post/DgtIZAuEwpB"
+  },
+  {
+   "id": "18136460362747783",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT dot 전용 이메일 주소 등장",
+   "author": "appcast",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@appcast/post/DgtF-83Ewnp"
+  },
+  {
+   "id": "18119114615028532",
+   "type": "like",
+   "category": "기타",
+   "title": "소프트뱅크 채권 이슈 확인 글",
+   "author": "a_mangoplus",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@a_mangoplus/post/Dgsh1VymNac"
+  },
+  {
+   "id": "18477962599190053",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "일반 공개된 Claude Science 연구 기능",
+   "author": "always.lynnpapa_pavy",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@always.lynnpapa_pavy/post/DgsShuIk89A"
+  },
+  {
+   "id": "18137045905686580",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "수년간의 할 일 목록을 앱으로 만들기",
+   "author": "rich_jpapa",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@rich_jpapa/post/DgsQe_WHdcw"
+  },
+  {
+   "id": "18133728403828332",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 만든 한국경제 제목 읽기 앱",
+   "author": "_dearro_",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@_dearro_/post/DgsCtcLE02W"
+  },
+  {
+   "id": "18067026611638484",
+   "type": "like",
+   "category": "자기계발",
+   "title": "학습을 가로막는 굳어진 사고방식",
+   "author": "maehwahong1",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@maehwahong1/post/DgrzEs3k0Bs"
+  },
+  {
+   "id": "18459753778121548",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Antigravity에서 Gemini API로 과금하기",
+   "author": "jeong._hs",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@jeong._hs/post/Dgrrt62iRPV"
+  },
+  {
+   "id": "18083796881754259",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "폰 Slack으로 에이전트 제어하는 aside-kit",
+   "author": "shinnamu.fyi",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@shinnamu.fyi/post/Dgrl4H0iLlo"
+  },
+  {
+   "id": "18114954494100223",
+   "type": "like",
+   "category": "자기계발",
+   "title": "자기 자신 사용설명서가 필요한 이유",
+   "author": "kaime.love",
+   "date": "2026-12-08",
+   "url": "https://www.threads.com/@kaime.love/post/Dgria_9kwva"
+  },
+  {
+   "id": "18125069341963717",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "과차장 직장인들의 회사와 삶 고민",
+   "author": "ceo.stella.lee",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@ceo.stella.lee/post/DgpaC5amia9"
+  },
+  {
+   "id": "18102385532404229",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Muse가 깃허브에서 스스로 배우는 스킬",
+   "author": "vibe.itji",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@vibe.itji/post/DgrheN8k_xY"
+  },
+  {
+   "id": "17904798273612265",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "로컬 PC에서 쓰는 AI 참모 프로그램 장점",
+   "author": "lee_coder26",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@lee_coder26/post/Dgra9BWtQ2z"
+  },
+  {
+   "id": "18130783285931522",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "적대적 검토와 클로드 코딩 최강 조합",
+   "author": "miniminim71",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@miniminim71/post/DgrTN5CGOig"
+  },
+  {
+   "id": "18198456751401058",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "무료 그록 유니버시티 강의 공개",
+   "author": "zdellta",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@zdellta/post/DgrRxbvoF3T"
+  },
+  {
+   "id": "18138902830764963",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "코덱스·클로드·그록을 팀으로 굴리는 openbot 소개",
+   "author": "dopaminecryptokr",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@dopaminecryptokr/post/DgrQsd4Fv_e"
+  },
+  {
+   "id": "18346420252272654",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Paseo에서 AI 셋에게 역할 나눠 맡기는 법 질문",
+   "author": "p12zero",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@p12zero/post/Dgq7nifmpzl"
+  },
+  {
+   "id": "18003032553029002",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "고민과 검증은 사람 몫, 구현만 AI에 맡기라는 조언",
+   "author": "hellooo.coffee",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@hellooo.coffee/post/Dgqy7i5gNx7"
+  },
+  {
+   "id": "18429349198154289",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클의 빈틈을 병렬 세션으로 메우는 상상",
+   "author": "minpeterx",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@minpeterx/post/Dgqy2P-GJ0_"
+  },
+  {
+   "id": "18137993449765328",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "대학 교수는 AI 에이전트를 직접 만들어 써야 한다",
+   "author": "taehyeong_lim",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@taehyeong_lim/post/DgqyT55E_FH"
+  },
+  {
+   "id": "17920864167504583",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Aside 2.0 윈도우 오류 수정 버전 배포 안내",
+   "author": "hiddenest",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@hiddenest/post/DgqX5V-mNdY"
+  },
+  {
+   "id": "17917122753473795",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "MCP 서버를 파일시스템처럼 쓰는 mcpfs 공개",
+   "author": "lucas_flatwhite",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@lucas_flatwhite/post/DgpgibQkXgs"
+  },
+  {
+   "id": "18131111383921916",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "강릉 가면 들러야 할 크레마코스타 본점 추천",
+   "author": "crew4209",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@crew4209/post/Dgpf2geE--c"
+  },
+  {
+   "id": "18135887242809537",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "앤드류 응이 무료로 푼 AI 비서 openworker",
+   "author": "mylastmath",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@mylastmath/post/DgpfO5qkY0Q"
+  },
+  {
+   "id": "18119865962129357",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "직장인 필수 역량 데이터 시각화 1,000종 자료 공유",
+   "author": "gangjoon__",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@gangjoon__/post/DgpWhaqEWX9"
+  },
+  {
+   "id": "18077476394490423",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "무료 에이전트 봇 앱 3종 회사 업무용 비교",
+   "author": "codepair.ai",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@codepair.ai/post/DgpX9s0E1II"
+  },
+  {
+   "id": "18143605654729953",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클과 클로드코드로 아이디어만 던지는 AI 활용법",
+   "author": "paulinmalaysia",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@paulinmalaysia/post/DgpXF8lI6ak"
+  },
+  {
+   "id": "17909347575352260",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI가 MCP로 작업을 관리하는 TaskView 도구",
+   "author": "pytorch.kr",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@pytorch.kr/post/DgpSFU6AkJC"
+  },
+  {
+   "id": "18134232742862246",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "이번 주 깃허브 트렌딩 1위 오르카 등 도구 정리",
+   "author": "aiscene.kr",
+   "date": "2026-12-07",
+   "url": "https://www.threads.com/@aiscene.kr/post/DgpRejzkbXk"
+  },
+  {
+   "id": "18096882872195780",
+   "type": "like",
+   "category": "자기계발",
+   "title": "새해 목표를 AI에게 점검받는 다섯 가지 질문",
+   "author": "deverapper",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@deverapper/post/DgocczKEnz-"
+  },
+  {
+   "id": "18136353610809117",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Opus 한도 아끼는 Sonnet 실무·Opus 조언 조합",
+   "author": "hi.claude0",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@hi.claude0/post/DgoWT0QgbkE"
+  },
+  {
+   "id": "18133984153839056",
+   "type": "like",
+   "category": "건강",
+   "title": "신경계 회복 뒤 코르티솔 낮은 평온한 삶 만들기",
+   "author": "emotion_lab_bium",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@emotion_lab_bium/post/DgoU2PkId5c"
+  },
+  {
+   "id": "18239470117324587",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 팀원들과 일하려고 만든 업무 대시보드",
+   "author": "xxmby",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@xxmby/post/DgoQfS9mQpH"
+  },
+  {
+   "id": "18005772354046105",
+   "type": "like",
+   "category": "자기계발",
+   "title": "한 번뿐인 인생, 아끼지 말고 누리며 살자는 글",
+   "author": "million.library",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@million.library/post/Dgn5ly7kpf7"
+  },
+  {
+   "id": "17921361975468691",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 에이전트용 지식 위키 구축 방식 정리",
+   "author": "aaron_place_h",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@aaron_place_h/post/DgnQFKCkpC3"
+  },
+  {
+   "id": "17882573808564105",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT Dot 음성 통화 화면 유지 업데이트",
+   "author": "choi.openai",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@choi.openai/post/DgnBQjjgeMf"
+  },
+  {
+   "id": "18101575574654150",
+   "type": "like",
+   "category": "자기계발",
+   "title": "혼자 모험하기보다 결혼해 가정을 꾸리라는 조언",
+   "author": "sw.change",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@sw.change/post/Dgm_8_bkhpl"
+  },
+  {
+   "id": "18223553569351074",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드를 상시 돌릴 서버나 컴퓨터가 필요하다",
+   "author": "buildnwrite",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@buildnwrite/post/Dgm7XnIEaZg"
+  },
+  {
+   "id": "18383338825243911",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "필요한 스킬을 깃허브에서 찾아 설치시키는 요령",
+   "author": "leehyoyoul",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@leehyoyoul/post/Dgm4o58E3wM"
+  },
+  {
+   "id": "18137748778679110",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "지난 AI 대화를 규칙과 스킬로 바꾸는 루틴",
+   "author": "naminsoo__ai",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@naminsoo__ai/post/DgmzkX8FIHW"
+  },
+  {
+   "id": "17932468746425449",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드가 여행 계획·예약·앱까지 만들어준 사례",
+   "author": "qjc.ai",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@qjc.ai/post/DgmsP1mk8HT"
+  },
+  {
+   "id": "18121441385052835",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "여러 사업 CEO가 업무 시스템을 자동화한 비결",
+   "author": "chrisskkim_",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@chrisskkim_/post/DgmhfnAgCM-"
+  },
+  {
+   "id": "18122168138469870",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "슬랙에서 함께 쓰는 팀용 에이전트 QM 소개",
+   "author": "s.ha_min",
+   "date": "2026-12-06",
+   "url": "https://www.threads.com/@s.ha_min/post/DgmZsGcgYAw"
+  },
+  {
+   "id": "18141555958629352",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "멀티 에이전트 논쟁, 매장 1년 운영 결론",
+   "author": "guga.builder",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@guga.builder/post/DgmHZg9k-zK"
+  },
+  {
+   "id": "18127929850907202",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 매일 AI·로봇 뉴스 배달받는 미니앱 자랑",
+   "author": "day_end__",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@day_end__/post/Dgl4EVNEUg3"
+  },
+  {
+   "id": "17923965612463821",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "레퍼런스에서 디자인 스타일을 뽑는 AI 스킬",
+   "author": "choi.openai",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@choi.openai/post/DgmNsCgESZk"
+  },
+  {
+   "id": "18112584920629344",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "코드 구조를 그림으로 펼쳐주는 Archify 스킬",
+   "author": "hyunsoo.it",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@hyunsoo.it/post/DglqqTvEk68"
+  },
+  {
+   "id": "18099128480689977",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "구글 논문 사전 검토 도구 Deep Review 업데이트",
+   "author": "always.lynnpapa_pavy",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@always.lynnpapa_pavy/post/DglolYJCI83"
+  },
+  {
+   "id": "18110573555262854",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "애플워치로 건강까지 챙기는 오픈소스 AI 에이전트",
+   "author": "rlarjsdnxx",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@rlarjsdnxx/post/Dgln66rgTXe"
+  },
+  {
+   "id": "18020726111961546",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "디자이너처럼 판단하도록 학습된 AI 모델 Juice-1",
+   "author": "choi.openai",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@choi.openai/post/Dglkf-Rjpem"
+  },
+  {
+   "id": "18506101147110927",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "대학 교수에게 가장 필요한 AI 에이전트 개발 기술",
+   "author": "taehyeong_lim",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@taehyeong_lim/post/DgkcY7akbfj"
+  },
+  {
+   "id": "18102561257652480",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "무료 GPT 자동화를 만들다 하루를 쓴 후기",
+   "author": "e.seojun",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@e.seojun/post/DgkGDFDkj94"
+  },
+  {
+   "id": "18002836890046592",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Muse가 지휘하는 여러 AI의 협업 구조 정리",
+   "author": "andrea.gpln",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@andrea.gpln/post/DgkEdqMkR6C"
+  },
+  {
+   "id": "18138418240757896",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI에 PC를 여는 SSH 연결의 위험과 안전한 대안",
+   "author": "misik.log_ee",
+   "date": "2026-12-05",
+   "url": "https://www.threads.com/@misik.log_ee/post/Dgj2xzHE2Mq"
+  },
+  {
+   "id": "18065347643798541",
+   "type": "like",
+   "category": "자기계발",
+   "title": "예민한 사람일수록 자신을 좋은 곳에 데려가야 한다",
+   "author": "into.mmee",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@into.mmee/post/DgjUFRQEvQk"
+  },
+  {
+   "id": "18184356868429573",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "장전동 몽레브 빵집 크림치즈빵 극찬 후기",
+   "author": "hongcare_official",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@hongcare_official/post/DgjAxtUE6oH"
+  },
+  {
+   "id": "18355057009266527",
+   "type": "like",
+   "category": "여행",
+   "title": "부산·경남 프라이빗 사우나·스파 네 곳 추천",
+   "author": "my.own.journeys",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@my.own.journeys/post/Dgiz5tLk2ln"
+  },
+  {
+   "id": "18152337667569758",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "슬랙에서 여러 AI 봇을 9개월 운영한 노하우",
+   "author": "tofukyung",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@tofukyung/post/DghpuKrk3N9"
+  },
+  {
+   "id": "18083684528447978",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "봇끼리 대화하며 일을 이어가는 협업 모습",
+   "author": "cyeks_1101",
+   "date": "2026-12-04",
+   "url": "https://www.threads.com/@cyeks_1101/post/DghgF65GKQ9"
+  },
+  {
+   "id": "18081133088764591",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "구글 AI 디자인 도구 Stitch에 댓글 기능 추가",
+   "author": "choi.openai",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@choi.openai/post/DghLC2okoXF"
+  },
+  {
+   "id": "17901066105682853",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클 입문 가이드 피클 바이블 V1 무료 공개",
+   "author": "paulinmalaysia",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@paulinmalaysia/post/DghBBXfIzrg"
+  },
+  {
+   "id": "18657423556050983",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "카카오톡까지 연결되는 로컬 에이전트 소개",
+   "author": "rlarjsdnxx",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@rlarjsdnxx/post/Dgg5ck0kqxe"
+  },
+  {
+   "id": "18237773545325959",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "닷 자동화 레포 닷동화 공개",
+   "author": "re._.volar",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@re._.volar/post/Dgg4awgkhI3"
+  },
+  {
+   "id": "18172771426510398",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "구글 아이디로 피클 사무실 쉽게 만드는 법",
+   "author": "maroxixi",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@maroxixi/post/Dggw51DkXWO"
+  },
+  {
+   "id": "18222151708348154",
+   "type": "like",
+   "category": "기타",
+   "title": "AI 시대에 타인의 숙련 붕괴를 반기는 태도 비판",
+   "author": "steampunkavocado",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@steampunkavocado/post/DggkvUBmFxb"
+  },
+  {
+   "id": "17899341081618329",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "스페이스X Poteto의 프롬프트 공유 글",
+   "author": "appcast",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@appcast/post/Dggj4vJkkAG"
+  },
+  {
+   "id": "18009749444793686",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT Dot이 뭔지 쉽게 설명하는 AI 강의",
+   "author": "framework.by.heeyeon",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@framework.by.heeyeon/post/Dggca8Hkklv"
+  },
+  {
+   "id": "17876168046644838",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "업무를 MD 파일로 쌓아 AI를 똑똑하게 만든 경험",
+   "author": "ryankbh",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@ryankbh/post/DggcJf-E17t"
+  },
+  {
+   "id": "18027446780706757",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클을 컴퓨터에서도 쓰는 피클 데스크 연결법",
+   "author": "todayagain.zip",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@todayagain.zip/post/DggY8pAH5Jd"
+  },
+  {
+   "id": "18122314666960518",
+   "type": "like",
+   "category": "자기계발",
+   "title": "몸의 리듬에 맞춘 나만의 갓생 생활 방식",
+   "author": "million.library",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@million.library/post/DggMpNUk6Vo"
+  },
+  {
+   "id": "18649875919031370",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 캘린더 만들어 업무 관리하는 프롬프트",
+   "author": "santamom_insta",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@santamom_insta/post/DgfRuyREi60"
+  },
+  {
+   "id": "17942026551122778",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "베타 버전 에이전트 허브 아트리움 소개",
+   "author": "cyeks_1101",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@cyeks_1101/post/DgfPV-dmK0l"
+  },
+  {
+   "id": "18201864259388792",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클 사용량을 부족하지 않게 쓰는 방법",
+   "author": "the_vision_driven",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@the_vision_driven/post/Dge4jQ-nz__"
+  },
+  {
+   "id": "18396078445232068",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "직접 온톨로지를 구축하는 오픈소스 Utopia 소개",
+   "author": "tmoon79",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@tmoon79/post/Dgev6NJGe8b"
+  },
+  {
+   "id": "18098505845170494",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "작업 환경을 개선해 AI 성능을 높인 구글 Harness²",
+   "author": "miniminim71",
+   "date": "2026-12-03",
+   "url": "https://www.threads.com/@miniminim71/post/DgeqmlmGDjm"
+  },
+  {
+   "id": "18122195854777922",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "채팅창에 입력했더니 앱이 생긴 사례",
+   "author": "moji_moya",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@moji_moya/post/DgdyfjFkm-A"
+  },
+  {
+   "id": "18111944174218421",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산 온천장 테라스 카페 롱블랙커피 후기",
+   "author": "my_cozy_archive",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@my_cozy_archive/post/DgdxwrKE7bF"
+  },
+  {
+   "id": "18397802878226298",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 AI 셋이 토론하는 단톡방 미니앱 만들기",
+   "author": "ssaengcho",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@ssaengcho/post/Dgdr0eaDXc7"
+  },
+  {
+   "id": "18102788330410921",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "강의 대신 클로드로 쇼츠 강의 만들어 배우기",
+   "author": "odb_oddball",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@odb_oddball/post/DgcxLXAnzMS"
+  },
+  {
+   "id": "18517235308096360",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "제미나이 논문 데이터 추출·인용 검증 기능",
+   "author": "matthewdechang",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@matthewdechang/post/DgcwMn1DhLw"
+  },
+  {
+   "id": "17946412968382870",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클 미니앱 데이터베이스는 JSON으로 하라는 팁",
+   "author": "curator.danbi",
+   "date": "2026-12-02",
+   "url": "https://www.threads.com/@curator.danbi/post/DgcefY0IOKP"
+  },
+  {
+   "id": "17950396035360701",
+   "type": "like",
+   "category": "기타",
+   "title": "꼭 보라는 좋은 자료 공유 글",
+   "author": "taehyeong_lim",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@taehyeong_lim/post/Dgb7OHpE5JX"
+  },
+  {
+   "id": "18113804237237450",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "오늘의 GitHub 트렌딩 Top 10 정리",
+   "author": "netmaru",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@netmaru/post/DgbpDvkktSY"
+  },
+  {
+   "id": "18117652622157790",
+   "type": "like",
+   "category": "자기계발",
+   "title": "일 시작 전에 일주일 시간 시스템 만들기",
+   "author": "2tnnd",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@2tnnd/post/DgbdHa3AfmL"
+  },
+  {
+   "id": "18121749290069634",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "유니클로 메리노 블렌드 가디건 추천",
+   "author": "fashion_jomusa",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@fashion_jomusa/post/DgZ8N_EmTRc"
+  },
+  {
+   "id": "17869673613676763",
+   "type": "like",
+   "category": "자기계발",
+   "title": "명랑하게 살라는 짧은 응원 사진",
+   "author": "kimhenana",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@kimhenana/post/DgZjF9fkpKJ"
+  },
+  {
+   "id": "18167403610496892",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "논문을 한 장씩 넘기는 PaperScroll 앱",
+   "author": "vibe.itji",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@vibe.itji/post/DgZ7lKRD5L5"
+  },
+  {
+   "id": "17924145459242772",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "PC에서 스마트폰을 조작하는 scrcpy 소개",
+   "author": "vibe.itji",
+   "date": "2026-12-01",
+   "url": "https://www.threads.com/@vibe.itji/post/DgZo-50j7LW"
+  },
+  {
+   "id": "17971966500192487",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "데이터 100GB 알뜰폰 요금제 정보",
+   "author": "exe_txt",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@exe_txt/post/DgZGmOSkqYw"
+  },
+  {
+   "id": "18178071877454537",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드코드로 논문 서론 초안 빚기",
+   "author": "jun_h520",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@jun_h520/post/DgZAJoACa67"
+  },
+  {
+   "id": "18115993759887272",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "아이폰에서 하루를 남기는 일기 앱 추천",
+   "author": "intpstagram",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@intpstagram/post/DgXYkrREQVB"
+  },
+  {
+   "id": "18117268925136531",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "구글의 제미나이 프런트엔드 디자인 스킬",
+   "author": "yoonkwon_ai",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@yoonkwon_ai/post/DgXNht1maMi"
+  },
+  {
+   "id": "18183560455446417",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "검증된 사이트 UI를 모은 DESIGN.md 사이트",
+   "author": "ai.profitwise",
+   "date": "2026-11-30",
+   "url": "https://www.threads.com/@ai.profitwise/post/DgXA8DUmXLK"
+  },
+  {
+   "id": "18109109225330577",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클로 휴대폰에 AI 비서실 대시보드 띄우기",
+   "author": "by.isom",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@by.isom/post/DgWpBe3mU21"
+  },
+  {
+   "id": "18149962408582781",
+   "type": "like",
+   "category": "여행",
+   "title": "부산 광안리 윤슬을 담은 영상",
+   "author": "jebi_style",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@jebi_style/post/DgWnSXOE5h1"
+  },
+  {
+   "id": "18486008971113695",
+   "type": "like",
+   "category": "자기계발",
+   "title": "취향을 구체화해 행복의 역치 낮추기",
+   "author": "reindeer.log",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@reindeer.log/post/DgWI5wrjAZq"
+  },
+  {
+   "id": "18117368831612933",
+   "type": "like",
+   "category": "기타",
+   "title": "@appcast의 스페이스X 팁 카드 글",
+   "author": "appcast",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@appcast/post/DgWIISoEmWQ"
+  },
+  {
+   "id": "17901211158612284",
+   "type": "like",
+   "category": "건강",
+   "title": "신경계가 건강해지면 생기는 심리적 경계",
+   "author": "dr.parksuhyun",
+   "date": "2026-11-29",
+   "url": "https://www.threads.com/@dr.parksuhyun/post/DgWE7v5EoHD"
+  },
+  {
+   "id": "18601501657070016",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "AI 시대에 돈 벌 시간이 짧다는 전망",
+   "author": "binlee_english",
+   "date": "2026-11-27",
+   "url": "https://www.threads.com/@binlee_english/post/DgRlZhVk9xM"
+  },
+  {
+   "id": "18038115629899555",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "대학원생 자아가 양극화되는 이유",
+   "author": "vitamin_like_",
+   "date": "2026-11-26",
+   "url": "https://www.threads.com/@vitamin_like_/post/DgNtxNzF63r"
+  },
+  {
+   "id": "17962529436016721",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "Looped Transformer가 HBM 수요에 주는 위협",
+   "author": "crystalball_kr",
+   "date": "2026-11-26",
+   "url": "https://www.threads.com/@crystalball_kr/post/DgMp-MgH-8Z"
+  },
+  {
+   "id": "18131565358856452",
+   "type": "like",
+   "category": "기타",
+   "title": "@catningenchanyuk의 잘 쓴 글 인용 사진",
+   "author": "catningenchanyuk",
+   "date": "2026-11-25",
+   "url": "https://www.threads.com/@catningenchanyuk/post/DgMYN5rktvU"
+  },
+  {
+   "id": "18013075061779481",
+   "type": "like",
+   "category": "자기계발",
+   "title": "하고 싶은 것을 다 하며 살라는 조언",
+   "author": "moon_chul____",
+   "date": "2026-11-24",
+   "url": "https://www.threads.com/@moon_chul____/post/DgHxisgmCw-"
+  },
+  {
+   "id": "18354827107269283",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "무탠다드 발마칸코트 가성비 추천",
+   "author": "style_11th",
+   "date": "2026-11-23",
+   "url": "https://www.threads.com/@style_11th/post/DgFdAdhEbiF"
+  },
+  {
+   "id": "18111373934193431",
+   "type": "like",
+   "category": "자기계발",
+   "title": "위대해지려 하지 말고 즐겁게 살자는 글",
+   "author": "celeritascaesaris",
+   "date": "2026-11-22",
+   "url": "https://www.threads.com/@celeritascaesaris/post/DgE2UeIFLaC"
+  },
+  {
+   "id": "18119116304036948",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "논문 쓸 때 ChatGPT와 클로드의 차이",
+   "author": "acebtif",
+   "date": "2026-11-22",
+   "url": "https://www.threads.com/@acebtif/post/DgEaLZnkj5B"
+  },
+  {
+   "id": "18123103331321217",
+   "type": "like",
+   "category": "건강",
+   "title": "우울증을 이해하는 데 돕는 책 추천",
+   "author": "coach_daham_dahaeng",
+   "date": "2026-11-22",
+   "url": "https://www.threads.com/@coach_daham_dahaeng/post/DgC-ymcmXo5"
+  },
+  {
+   "id": "18105483542548805",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "저녁 한 끼가 오래 기억에 남는 이유 영상",
+   "author": "kimsu8911",
+   "date": "2026-11-21",
+   "url": "https://www.threads.com/@kimsu8911/post/DgAlNF0m0ek"
+  },
+  {
+   "id": "17971521594206306",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "코어비스 UI 업그레이드 작업 소식",
+   "author": "jay.ai.daily",
+   "date": "2026-11-19",
+   "url": "https://www.threads.com/@jay.ai.daily/post/Df6pNMXChAi"
+  },
+  {
+   "id": "18104093012564563",
+   "type": "like",
+   "category": "자기계발",
+   "title": "남에게 친절하기 전에 나부터 챙기기",
+   "author": "tmxnfodtm",
+   "date": "2026-11-19",
+   "url": "https://www.threads.com/@tmxnfodtm/post/Df9KGc9kSU1"
+  },
+  {
+   "id": "18145085710626026",
+   "type": "like",
+   "category": "자기계발",
+   "title": "정리하는 습관으로 똑똑해지는 법",
+   "author": "maehwahong1",
+   "date": "2026-11-19",
+   "url": "https://www.threads.com/@maehwahong1/post/Df8psXyk-fJ"
+  },
+  {
+   "id": "18167705368426572",
+   "type": "like",
+   "category": "기타",
+   "title": "한국식 경쟁 교육에 대한 비판 글",
+   "author": "outsidewonjae",
+   "date": "2026-11-19",
+   "url": "https://www.threads.com/@outsidewonjae/post/Df7hPRfn608"
+  },
+  {
+   "id": "18126591176292508",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "엔비디아 3분기 실적과 어닝콜 요약",
+   "author": "btc_cosun",
+   "date": "2026-11-17",
+   "url": "https://www.threads.com/@btc_cosun/post/Df386hMH-jD"
+  },
+  {
+   "id": "18181811785451567",
+   "type": "like",
+   "category": "자기계발",
+   "title": "의욕을 만드는 아침 습관 이야기",
+   "author": "maehwahong1",
+   "date": "2026-11-17",
+   "url": "https://www.threads.com/@maehwahong1/post/Df3D4kWE-v1"
+  },
+  {
+   "id": "18234751096328894",
+   "type": "like",
+   "category": "자기계발",
+   "title": "비열하지 않은 주류가 되자는 말의 기억",
+   "author": "per_2spera",
+   "date": "2026-11-17",
+   "url": "https://www.threads.com/@per_2spera/post/Df1dCSsGE7j"
+  },
+  {
+   "id": "18192468013364354",
+   "type": "like",
+   "category": "자기계발",
+   "title": "불안은 자주 틀린다는 짧은 위로",
+   "author": "quente_egg",
+   "date": "2026-11-16",
+   "url": "https://www.threads.com/@quente_egg/post/Df0sjsOn96j"
+  },
+  {
+   "id": "18111151922190014",
+   "type": "like",
+   "category": "커피",
+   "title": "강릉에서 만난 바디감 강한 아메리카노",
+   "author": "o.0.archive",
+   "date": "2026-11-16",
+   "url": "https://www.threads.com/@o.0.archive/post/DfzZsJTiX84"
+  },
+  {
+   "id": "18012799890002410",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "세무사 시험 AI 커닝과 아이템전 논쟁",
+   "author": "nyj0408",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@nyj0408/post/DfyzJ3jkl8O"
+  },
+  {
+   "id": "18107910875568406",
+   "type": "like",
+   "category": "자기계발",
+   "title": "열심히 살기와 대충 살기 사이 균형 찾기",
+   "author": "u__daro",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@u__daro/post/DfyB87Tky8H"
+  },
+  {
+   "id": "17917448829506810",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "AI가 전문직을 대체한다는 주장",
+   "author": "since_1985_love",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@since_1985_love/post/Dfx5zzuDxaE"
+  },
+  {
+   "id": "18160244542523001",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "아시아 100대 커피숍 수상 축하 글",
+   "author": "jst6782",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@jst6782/post/Dfw82nSmWPN"
+  },
+  {
+   "id": "18224120659353567",
+   "type": "like",
+   "category": "자기계발",
+   "title": "한 달 따라 해보는 주간회고 기록법",
+   "author": "careernomad_",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@careernomad_/post/Dfw1qzjn-jf"
+  },
+  {
+   "id": "17930249565429167",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "연구교수의 AI 에이전트 7개 진화 기록",
+   "author": "mom_candoit_",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@mom_candoit_/post/DfwkINDmA_4"
+  },
+  {
+   "id": "18081271349417899",
+   "type": "like",
+   "category": "자기계발",
+   "title": "갈등이 두려워 할 말을 삼키지 말라는 말씀",
+   "author": "lazy.luna.log",
+   "date": "2026-11-15",
+   "url": "https://www.threads.com/@lazy.luna.log/post/DfwU4h5AaNv"
+  },
+  {
+   "id": "18144070975716731",
+   "type": "like",
+   "category": "자기계발",
+   "title": "마음에 걸리는 일을 넘기지 않는 기록법",
+   "author": "sasaek_archive",
+   "date": "2026-11-14",
+   "url": "https://www.threads.com/@sasaek_archive/post/DfwPp5Xk_y2"
+  },
+  {
+   "id": "17968068939217482",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "에이전트 5개가 나눠 쓰는 논문 초안 도구",
+   "author": "ehddudrlaa",
+   "date": "2026-11-14",
+   "url": "https://www.threads.com/@ehddudrlaa/post/DfwI-MFkzQm"
+  },
+  {
+   "id": "18359235202173520",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "제주에 1년 살며 느낀 카페 퀄리티",
+   "author": "nomad_anywhere_",
+   "date": "2026-11-14",
+   "url": "https://www.threads.com/@nomad_anywhere_/post/Dfua6x1EjM5"
+  },
+  {
+   "id": "17967531042218423",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "약국 결제 할인 조합으로 돌려받은 후기",
+   "author": "dan.scene_",
+   "date": "2026-11-14",
+   "url": "https://www.threads.com/@dan.scene_/post/DfuPJwzE5Lp"
+  },
+  {
+   "id": "18132755491859352",
+   "type": "like",
+   "category": "자기계발",
+   "title": "여유가 줄면 내면의 압박이 커진다는 비유",
+   "author": "lovershongway",
+   "date": "2026-11-14",
+   "url": "https://www.threads.com/@lovershongway/post/Dft5oLcEosm"
+  },
+  {
+   "id": "17895406389653999",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "대학원생이 무료로 쓰는 연구 도구 모음",
+   "author": "gloglow_1",
+   "date": "2026-11-13",
+   "url": "https://www.threads.com/@gloglow_1/post/DftZ_eAgACW"
+  },
+  {
+   "id": "18077050994768867",
+   "type": "like",
+   "category": "기타",
+   "title": "NOL 티켓팅 대기열 서버시간 맞추는 팁",
+   "author": "chojeonghwak",
+   "date": "2026-11-13",
+   "url": "https://www.threads.com/@chojeonghwak/post/DfrkPvgI-0y"
+  },
+  {
+   "id": "17929055271429608",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산 전포에서 커피 생각날 때 갈 카페",
+   "author": "travelassi_",
+   "date": "2026-11-13",
+   "url": "https://www.threads.com/@travelassi_/post/DfrkLqPmzti"
+  },
+  {
+   "id": "18000781763823567",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "집단 공개비판에 대응하는 12가지 원칙",
+   "author": "fulyton",
+   "date": "2026-11-12",
+   "url": "https://www.threads.com/@fulyton/post/DfoojqYEyfa"
+  },
+  {
+   "id": "18467452189138533",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "삼성전자·하이닉스를 보는 가치투자 인터뷰",
+   "author": "eebarum",
+   "date": "2026-11-11",
+   "url": "https://www.threads.com/@eebarum/post/Dfnl-j5AtAB"
+  },
+  {
+   "id": "18187367779420908",
+   "type": "like",
+   "category": "건강",
+   "title": "우울증 이후 브레인포그와 싸우는 이야기",
+   "author": "haeyeon.m",
+   "date": "2026-11-11",
+   "url": "https://www.threads.com/@haeyeon.m/post/DfmpUHMn40X"
+  },
+  {
+   "id": "18129096802807006",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "피클 보안이 걱정될 때 참고할 프롬프트",
+   "author": "vibe.itji",
+   "date": "2026-11-10",
+   "url": "https://www.threads.com/@vibe.itji/post/DflNmrVD4Rs"
+  },
+  {
+   "id": "17920368120531004",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "젠슨 황의 대중국 판매를 둘러싼 의문",
+   "author": "aethel.arcana",
+   "date": "2026-11-10",
+   "url": "https://www.threads.com/@aethel.arcana/post/Dfl6m3loCZP"
+  },
+  {
+   "id": "17997183429058812",
+   "type": "like",
+   "category": "기타",
+   "title": "준용의 마무리 도전 이야기 영상",
+   "author": "xhsgur45",
+   "date": "2026-11-10",
+   "url": "https://www.threads.com/@xhsgur45/post/DflEMJ7kqbK"
+  },
+  {
+   "id": "18218846896360544",
+   "type": "like",
+   "category": "자기계발",
+   "title": "이별 뒤 더 좋은 인연을 만날 수 있다는 글",
+   "author": "yeonii994",
+   "date": "2026-11-10",
+   "url": "https://www.threads.com/@yeonii994/post/Dfk782KExB5"
+  },
+  {
+   "id": "17904578757373696",
+   "type": "like",
+   "category": "자기계발",
+   "title": "결혼 전에 나를 먼저 알아야 한다는 글",
+   "author": "jenny_m_kr",
+   "date": "2026-11-10",
+   "url": "https://www.threads.com/@jenny_m_kr/post/DfkGEtDjikm"
+  },
+  {
+   "id": "18111858845210712",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "에고를 내려놓고 배우는 팀 에이스 마인드셋",
+   "author": "knowing.dad",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@knowing.dad/post/DfjQdv0EubL"
+  },
+  {
+   "id": "18136921984736911",
+   "type": "like",
+   "category": "자기계발",
+   "title": "지금처럼 천천히 좋은 것으로 채우는 삶",
+   "author": "jingammmm",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@jingammmm/post/Dfh-X5kGbtN"
+  },
+  {
+   "id": "17918987157262530",
+   "type": "like",
+   "category": "자기계발",
+   "title": "좋은 것에 자주 노출되는 삶의 중요성",
+   "author": "seoulwithny",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@seoulwithny/post/DfhfU57EtzB"
+  },
+  {
+   "id": "18414284347094866",
+   "type": "like",
+   "category": "기타",
+   "title": "쉬지 못하고 진로 고민하는 한국사회 관찰",
+   "author": "loveyrooney",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@loveyrooney/post/DfhUvLImtjq"
+  },
+  {
+   "id": "18415920733085475",
+   "type": "like",
+   "category": "기타",
+   "title": "페이커의 영광 속에 담긴 패배와 극복",
+   "author": "am._.laura",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@am._.laura/post/DfhG_MkgYjP"
+  },
+  {
+   "id": "18148390822599302",
+   "type": "like",
+   "category": "기타",
+   "title": "페이커 재계약과 진정한 세대교체 이야기",
+   "author": "am._.laura",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@am._.laura/post/DfhGnEqgT6c"
+  },
+  {
+   "id": "18049261193819215",
+   "type": "like",
+   "category": "기타",
+   "title": "비 오기 전 구름 사이 빛나는 하늘 영상",
+   "author": "jebi_style",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@jebi_style/post/Dfg-fCvkw-a"
+  },
+  {
+   "id": "17981747328131634",
+   "type": "like",
+   "category": "자기계발",
+   "title": "기분 좋았던 일을 곱씹으며 마음 다잡기",
+   "author": "adhdkorean",
+   "date": "2026-11-09",
+   "url": "https://www.threads.com/@adhdkorean/post/Dfg6jk0Grte"
+  },
+  {
+   "id": "18110427011262861",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "직접 만든 React 차트 라이브러리 ztd charts",
+   "author": "gangjoon__",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@gangjoon__/post/Dfg1ailkSdX"
+  },
+  {
+   "id": "18025701458929407",
+   "type": "like",
+   "category": "자기계발",
+   "title": "평소 열심히 살아야 하는 이유에 대한 글",
+   "author": "mjk_writelog",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@mjk_writelog/post/DfgtiJ3ATKk"
+  },
+  {
+   "id": "17910255459330233",
+   "type": "like",
+   "category": "자기계발",
+   "title": "일만 하다 인생이 지나가는 건 아닌지",
+   "author": "youngcha_ant",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@youngcha_ant/post/DfgjCmNEs5A"
+  },
+  {
+   "id": "17895002526683578",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "스트레스 없이 회사 다니는 사람들의 특징",
+   "author": "loha.onhwa",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@loha.onhwa/post/Dffx8U3jeWm"
+  },
+  {
+   "id": "18026110859927399",
+   "type": "like",
+   "category": "자기계발",
+   "title": "남에게 증명할 필요 없는 삶의 사치",
+   "author": "demian_jinkang",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@demian_jinkang/post/DffqetOEz4c"
+  },
+  {
+   "id": "17943626376100843",
+   "type": "like",
+   "category": "자기계발",
+   "title": "당당하게 살라는 아빠의 인생 조언 열 가지",
+   "author": "eroun1008",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@eroun1008/post/DffHM_hD0JJ"
+  },
+  {
+   "id": "18054786935598524",
+   "type": "like",
+   "category": "자기계발",
+   "title": "별일 없고 심심한 일상이 행복의 증거",
+   "author": "moon_chul____",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@moon_chul____/post/DfexqucmBEx"
+  },
+  {
+   "id": "18122620681743775",
+   "type": "like",
+   "category": "자기계발",
+   "title": "자기비판 대신 마음 충전이 필요한 순간",
+   "author": "midoriii2000",
+   "date": "2026-11-08",
+   "url": "https://www.threads.com/@midoriii2000/post/DfeeWIrICAI"
+  },
+  {
+   "id": "17959914246261284",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "옆자리 동료가 먼저 승진하는 진짜 이유",
+   "author": "decadence_in_london",
+   "date": "2026-11-05",
+   "url": "https://www.threads.com/@decadence_in_london/post/DfWmOv0FtS7"
+  },
+  {
+   "id": "18214891822367895",
+   "type": "like",
+   "category": "자기계발",
+   "title": "인간관계에서 해방됐다는 정신과 의사의 말",
+   "author": "as.yours",
+   "date": "2026-11-03",
+   "url": "https://www.threads.com/@as.yours/post/DfTNjKqE4pB"
+  },
+  {
+   "id": "18414747907090832",
+   "type": "like",
+   "category": "자기계발",
+   "title": "다정하면서도 만만해 보이지 않는 법 찾기",
+   "author": "mimi_1617_",
+   "date": "2026-11-02",
+   "url": "https://www.threads.com/@mimi_1617_/post/DfP3mnMn9Dt"
+  },
+  {
+   "id": "17974497672171637",
+   "type": "like",
+   "category": "자기계발",
+   "title": "잘 사는 인생과 재밌게 사는 인생의 차이",
+   "author": "hanjaestory",
+   "date": "2026-11-01",
+   "url": "https://www.threads.com/@hanjaestory/post/DfMbBWzEw2l"
+  },
+  {
+   "id": "18167494591517280",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 초보가 토큰 아끼는 지속 가능한 구조",
+   "author": "jay.ai.daily",
+   "date": "2026-10-31",
+   "url": "https://www.threads.com/@jay.ai.daily/post/DfLhMWmih7M"
+  },
+  {
+   "id": "18136463677664384",
+   "type": "like",
+   "category": "기타",
+   "title": "엘지생활건강에 모두가 공감하는 이미지 글",
+   "author": "traveler_206",
+   "date": "2026-10-31",
+   "url": "https://www.threads.com/@traveler_206/post/DfMHEI8k--T"
+  },
+  {
+   "id": "17975994759160330",
+   "type": "like",
+   "category": "자기계발",
+   "title": "밝은 에너지를 아껴 써야 한다는 조언",
+   "author": "jinnypark_com",
+   "date": "2026-10-31",
+   "url": "https://www.threads.com/@jinnypark_com/post/DfLkvMCD5jj"
+  },
+  {
+   "id": "18014213495760730",
+   "type": "like",
+   "category": "커피",
+   "title": "20만원으로 시작하는 집 핸드드립 장비 구성",
+   "author": "dream9318",
+   "date": "2026-10-30",
+   "url": "https://www.threads.com/@dream9318/post/DfJTEZtE8HP"
+  },
+  {
+   "id": "18452712553122114",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "논문 검증을 돕는 과학 에이전트 스킬 소개",
+   "author": "hangyver",
+   "date": "2026-10-30",
+   "url": "https://www.threads.com/@hangyver/post/DfJERbSoyi0"
+  },
+  {
+   "id": "18030796058692573",
+   "type": "like",
+   "category": "건강",
+   "title": "뇌 에너지 부족이 회피와 저항을 키우는 이유",
+   "author": "bbittakhan",
+   "date": "2026-10-30",
+   "url": "https://www.threads.com/@bbittakhan/post/DfIOolMk0AS"
+  },
+  {
+   "id": "18126978100850475",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "조건 따지기보다 지금 취업해야 한다는 주장",
+   "author": "outsidewonjae",
+   "date": "2026-10-28",
+   "url": "https://www.threads.com/@outsidewonjae/post/DfCMrxVFM-c"
+  },
+  {
+   "id": "18339193714272336",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "여러 코딩 AI를 한 팀처럼 운영하는 OpenBot",
+   "author": "vibe.itji",
+   "date": "2026-10-27",
+   "url": "https://www.threads.com/@vibe.itji/post/De_pSc-Dw6f"
+  },
+  {
+   "id": "18031660769685866",
+   "type": "like",
+   "category": "자기계발",
+   "title": "눈치 보지 말고 좋아하는 것 하며 살기",
+   "author": "moon_chul____",
+   "date": "2026-10-27",
+   "url": "https://www.threads.com/@moon_chul____/post/De_6jqDmJg7"
+  },
+  {
+   "id": "18449819908122315",
+   "type": "like",
+   "category": "커피",
+   "title": "여름에 즐긴 산미 있는 원두 로스팅 회사들",
+   "author": "hoonhee0702",
+   "date": "2026-10-26",
+   "url": "https://www.threads.com/@hoonhee0702/post/De9Tqsikx19"
+  },
+  {
+   "id": "17898619860608757",
+   "type": "like",
+   "category": "자기계발",
+   "title": "현생은 직접 부딪혀 봐야 안다는 인생 조언",
+   "author": "maehwahong1",
+   "date": "2026-10-24",
+   "url": "https://www.threads.com/@maehwahong1/post/De4sOHdk2ze"
+  },
+  {
+   "id": "18003569763037916",
+   "type": "like",
+   "category": "자기계발",
+   "title": "내러티브와 단순화, 산책이 만드는 경쟁력",
+   "author": "bettercap_h",
+   "date": "2026-10-24",
+   "url": "https://www.threads.com/@bettercap_h/post/De4GtjBI8B7"
+  },
+  {
+   "id": "18092724002485829",
+   "type": "like",
+   "category": "기타",
+   "title": "법률 분쟁 때 GPT 대신 상담받는 방법",
+   "author": "kge_lab",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@kge_lab/post/De3LI3TFNlM"
+  },
+  {
+   "id": "18030521825908097",
+   "type": "like",
+   "category": "자기계발",
+   "title": "세상과 인생이 내 맘대로 안 되는 이유",
+   "author": "maehwahong1",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@maehwahong1/post/De214q6kycd"
+  },
+  {
+   "id": "17960198748253893",
+   "type": "like",
+   "category": "자기계발",
+   "title": "가족 갈등과 인간을 이해하는 법에 대하여",
+   "author": "maehwahong1",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@maehwahong1/post/De214nxk3jJ"
+  },
+  {
+   "id": "18135751486716400",
+   "type": "like",
+   "category": "건강",
+   "title": "하루 종일 몸에 힘이 들어가는 긴장 상태",
+   "author": "himnaeu",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@himnaeu/post/De2YRtXE_Wj"
+  },
+  {
+   "id": "18112422139890567",
+   "type": "like",
+   "category": "자기계발",
+   "title": "음악과 영화, 문장에서 찾는 행복한 순간들",
+   "author": "reindeer.log",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@reindeer.log/post/De1xoSDEpCC"
+  },
+  {
+   "id": "17962442256215906",
+   "type": "like",
+   "category": "자기계발",
+   "title": "무기력할 땐 5분짜리 작은 노력부터 시작하기",
+   "author": "writing_bot__",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@writing_bot__/post/De1i6f5lNh0"
+  },
+  {
+   "id": "17955916998277410",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "과학 연구용 AI 에이전트 스킬 오픈소스 소개",
+   "author": "vibe.itji",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@vibe.itji/post/De1ZmXfDTto"
+  },
+  {
+   "id": "18202586743377520",
+   "type": "like",
+   "category": "자기계발",
+   "title": "완벽주의를 깨는 첫 버전은 쓰레기라는 말",
+   "author": "tonyray_13",
+   "date": "2026-10-23",
+   "url": "https://www.threads.com/@tonyray_13/post/De1S2ELAl7H"
+  },
+  {
+   "id": "17974507512161753",
+   "type": "like",
+   "category": "자기계발",
+   "title": "AI 시대에 똑똑한 사람의 다섯 가지 조건",
+   "author": "slowspurt",
+   "date": "2026-10-22",
+   "url": "https://www.threads.com/@slowspurt/post/De0Ja3mgfIB"
+  },
+  {
+   "id": "18130524730817030",
+   "type": "like",
+   "category": "자기계발",
+   "title": "좋아하는 것을 찾으며 행복하게 사는 방법",
+   "author": "maehwahong1",
+   "date": "2026-10-22",
+   "url": "https://www.threads.com/@maehwahong1/post/De0EQ7Kk0aa"
+  },
+  {
+   "id": "18131975944825049",
+   "type": "like",
+   "category": "자기계발",
+   "title": "낮은 확률의 걱정에 미리 고통받지 않기",
+   "author": "watch.point_re",
+   "date": "2026-10-22",
+   "url": "https://www.threads.com/@watch.point_re/post/Deye3RKlCxA"
+  },
+  {
+   "id": "18181731835384398",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "강릉 숙소로 횟집처럼 보내주는 배달회",
+   "author": "thunder_rawfish",
+   "date": "2026-10-21",
+   "url": "https://www.threads.com/@thunder_rawfish/post/Dewoveyj_Mu"
+  },
+  {
+   "id": "17921793762449534",
+   "type": "like",
+   "category": "여행",
+   "title": "가을 뷰가 미친 높은 곳으로 걸어가는 길",
+   "author": "pistachiojjang",
+   "date": "2026-10-21",
+   "url": "https://www.threads.com/@pistachiojjang/post/DewIiwpE-XG"
+  },
+  {
+   "id": "18346675063266810",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "예상과 다른 실험 결과를 논문에 넣을지 고민",
+   "author": "gloglow_1",
+   "date": "2026-10-20",
+   "url": "https://www.threads.com/@gloglow_1/post/Detdfo1Afoe"
+  },
+  {
+   "id": "17941145571369998",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "양정 오공수산 배달회 퀄리티 추천",
+   "author": "wangraeh",
+   "date": "2026-10-19",
+   "url": "https://www.threads.com/@wangraeh/post/DesxvH0GK1B"
+  },
+  {
+   "id": "17943374325361874",
+   "type": "like",
+   "category": "자기계발",
+   "title": "일부러 놓치고 덜어내는 JOMO의 유행",
+   "author": "play2000m",
+   "date": "2026-10-19",
+   "url": "https://www.threads.com/@play2000m/post/DesZO5Fk6Pu"
+  },
+  {
+   "id": "18134059042675114",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "대학원생을 위한 효율적인 논문 읽기 방법",
+   "author": "brain_fficial_",
+   "date": "2026-10-19",
+   "url": "https://www.threads.com/@brain_fficial_/post/Derbbg9GPf2"
+  },
+  {
+   "id": "18113530585860317",
+   "type": "like",
+   "category": "자기계발",
+   "title": "20대 남자는 야수성 갖고 도전하라는 조언",
+   "author": "inveingan",
+   "date": "2026-10-19",
+   "url": "https://www.threads.com/@inveingan/post/Deq3i1XksZ8"
+  },
+  {
+   "id": "17997568811830835",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드코드 작업을 사무실로 시각화한 영상",
+   "author": "cowboy76",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@cowboy76/post/DeqgY7wiJYa"
+  },
+  {
+   "id": "18372241375240347",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "연구원 대상 구글 안티그래비티 무료 신청 안내",
+   "author": "dhdbtkd",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@dhdbtkd/post/DeqGk0FDabt"
+  },
+  {
+   "id": "17984523879064910",
+   "type": "like",
+   "category": "자기계발",
+   "title": "스스로 책임지는 어른의 정체성이 필요한 이유",
+   "author": "lovetalk_7",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@lovetalk_7/post/DepRLOxj1RT"
+  },
+  {
+   "id": "18137890876728729",
+   "type": "like",
+   "category": "자기계발",
+   "title": "힘든 상황에서 스스로 빠져나와야 한다는 말",
+   "author": "nagne_ss",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@nagne_ss/post/Deo8jnCkUB-"
+  },
+  {
+   "id": "18137820535713068",
+   "type": "like",
+   "category": "기타",
+   "title": "불안형 연애에서 안심이 의무가 될 때",
+   "author": "zzuneduck",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@zzuneduck/post/Deoy2wzmF1H"
+  },
+  {
+   "id": "18105947939459717",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "옵시디언으로 AI 품질을 높이는 지식 정리법",
+   "author": "it_by_sso",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@it_by_sso/post/DeoUw3_jxoK"
+  },
+  {
+   "id": "18133871969510715",
+   "type": "like",
+   "category": "자기계발",
+   "title": "인생이 망해도 상관없는 이유 캐러셀 글",
+   "author": "somewon_co",
+   "date": "2026-10-18",
+   "url": "https://www.threads.com/@somewon_co/post/DeoR5Fqk11t"
+  },
+  {
+   "id": "18635737840018532",
+   "type": "like",
+   "category": "기타",
+   "title": "요즘 낭만이 사라진 이유에 대한 질문",
+   "author": "yoonyongnyong",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@yoonyongnyong/post/DeoEiI_GCnB"
+  },
+  {
+   "id": "18448641232125573",
+   "type": "like",
+   "category": "자기계발",
+   "title": "눈치 보지 않고 내 방식대로 사는 곤조",
+   "author": "10x.dosi",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@10x.dosi/post/DeoD4L3D9RB"
+  },
+  {
+   "id": "18119542078986397",
+   "type": "like",
+   "category": "기타",
+   "title": "@mimsoo.im의 공감 캐러셀 글",
+   "author": "mimsoo.im",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@mimsoo.im/post/Den9cnolI2T"
+  },
+  {
+   "id": "18128770735852454",
+   "type": "like",
+   "category": "기타",
+   "title": "나이 들수록 연애에서 결 맞는 사람의 중요성",
+   "author": "ycp_yujin",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@ycp_yujin/post/DenuJCpDwLu"
+  },
+  {
+   "id": "18092886893667258",
+   "type": "like",
+   "category": "기타",
+   "title": "미국 주식 주봉 과매도 구간이 기회라는 주장",
+   "author": "dontstopinvest",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@dontstopinvest/post/Denq4Yxk_Rj"
+  },
+  {
+   "id": "18102305360651889",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "핏이 좋아 보이는 유니클로 바지 추천",
+   "author": "style_11th",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@style_11th/post/DemLjaamcyj"
+  },
+  {
+   "id": "18144713875588586",
+   "type": "like",
+   "category": "커피",
+   "title": "@sun_seongju의 커피 글",
+   "author": "sun_seongju",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@sun_seongju/post/DemKjJrkkAW"
+  },
+  {
+   "id": "18371459224246728",
+   "type": "like",
+   "category": "자기계발",
+   "title": "버려야 할 자기파괴적 습관 목록",
+   "author": "kwonsaykwon",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@kwonsaykwon/post/DelsNi1o77a"
+  },
+  {
+   "id": "18073674563495438",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "SK하이닉스 해커톤, AI 코테의 미래 후기",
+   "author": "do_signer",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@do_signer/post/DelpwuWk1uR"
+  },
+  {
+   "id": "17965456053206839",
+   "type": "like",
+   "category": "기타",
+   "title": "자연을 가두면 빛을 잃는다는 한마디",
+   "author": "aqou",
+   "date": "2026-10-17",
+   "url": "https://www.threads.com/@aqou/post/DeljA_vE1Y8"
+  },
+  {
+   "id": "17901404505670853",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "직장에서 분위기 메이커로 기억되는 사람",
+   "author": "taeatae_t",
+   "date": "2026-10-16",
+   "url": "https://www.threads.com/@taeatae_t/post/DelJFnZm1g-"
+  },
+  {
+   "id": "18156957994517951",
+   "type": "like",
+   "category": "자기계발",
+   "title": "떨림은 변화의 신호, 즐기라는 조언",
+   "author": "ciga.long",
+   "date": "2026-10-16",
+   "url": "https://www.threads.com/@ciga.long/post/DeksOjgE5Cj"
+  },
+  {
+   "id": "18102115676267792",
+   "type": "like",
+   "category": "기타",
+   "title": "온라인 철부지 문화의 반작용이 올 때",
+   "author": "jean.k.min",
+   "date": "2026-10-16",
+   "url": "https://www.threads.com/@jean.k.min/post/DejrilxHz1B"
+  },
+  {
+   "id": "18184363573422452",
+   "type": "like",
+   "category": "기타",
+   "title": "테슬라 로드스터 직관 영상",
+   "author": "jaebeom714",
+   "date": "2026-10-15",
+   "url": "https://www.threads.com/@jaebeom714/post/DeinoQpDqeM"
+  },
+  {
+   "id": "17910665307343962",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "미공개 원고 AI 점검 도구의 보관 조건",
+   "author": "hoddukzoa",
+   "date": "2026-10-15",
+   "url": "https://www.threads.com/@hoddukzoa/post/DehHnZ_FLTV"
+  },
+  {
+   "id": "17911208157476923",
+   "type": "like",
+   "category": "자기계발",
+   "title": "다정함은 나약함이 아닌 고도의 지성",
+   "author": "read.write.erase",
+   "date": "2026-10-14",
+   "url": "https://www.threads.com/@read.write.erase/post/DeeEowOk1tI"
+  },
+  {
+   "id": "18150202816493250",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "회사생활에서 본 미국인들의 특징",
+   "author": "jeesta.official",
+   "date": "2026-10-14",
+   "url": "https://www.threads.com/@jeesta.official/post/DeeBtiYnz_G"
+  },
+  {
+   "id": "18147022021604895",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 코드로 증권 리포트 자동 정리",
+   "author": "gangnam_father",
+   "date": "2026-10-14",
+   "url": "https://www.threads.com/@gangnam_father/post/DeeBOj4o-FO"
+  },
+  {
+   "id": "18642787210021418",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "2030, 일자리가 줄기 전에 능력을 키워라",
+   "author": "10x.dosi",
+   "date": "2026-10-12",
+   "url": "https://www.threads.com/@10x.dosi/post/DeY7PJGj01a"
+  },
+  {
+   "id": "18429187420148543",
+   "type": "like",
+   "category": "자기계발",
+   "title": "평생 써먹는 30대 남자 자기관리법",
+   "author": "million.library",
+   "date": "2026-10-12",
+   "url": "https://www.threads.com/@million.library/post/DeYz2GXEoz_"
+  },
+  {
+   "id": "18106824098572201",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "일 잘하는데 승진에서 밀리는 이유",
+   "author": "niveanian",
+   "date": "2026-10-11",
+   "url": "https://www.threads.com/@niveanian/post/DeWPTAxjNhO"
+  },
+  {
+   "id": "18034570985665975",
+   "type": "like",
+   "category": "자기계발",
+   "title": "애매한 재능은 조합으로 극복하기",
+   "author": "jasonyeop_318",
+   "date": "2026-10-10",
+   "url": "https://www.threads.com/@jasonyeop_318/post/DeVoQCXEd2P"
+  },
+  {
+   "id": "18208127794366205",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Devin이 하위 Devin을 만들어 병렬 작업",
+   "author": "choi.openai",
+   "date": "2026-10-10",
+   "url": "https://www.threads.com/@choi.openai/post/DeUP4xAjklS"
+  },
+  {
+   "id": "18100179614649927",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "반도체·빅테크 장기 투자 포트폴리오 조언",
+   "author": "east_sky1",
+   "date": "2026-10-09",
+   "url": "https://www.threads.com/@east_sky1/post/DeTdhzpGjqN"
+  },
+  {
+   "id": "18068942000752036",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산에서 라떼 맛있는 카페 추천 요청",
+   "author": "znu_choi",
+   "date": "2026-10-08",
+   "url": "https://www.threads.com/@znu_choi/post/DePIsX2lEf7"
+  },
+  {
+   "id": "18054574478801105",
+   "type": "like",
+   "category": "자기계발",
+   "title": "동화에서 나와 이해관계로 세상 보기",
+   "author": "hamin.jin17",
+   "date": "2026-10-07",
+   "url": "https://www.threads.com/@hamin.jin17/post/DeMB0MOGDcG"
+  },
+  {
+   "id": "18079480016381238",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "무료로 공개한 기초 AI 이론 자료",
+   "author": "larry.7xz",
+   "date": "2026-10-04",
+   "url": "https://www.threads.com/@larry.7xz/post/DeE5zC-CXn7"
+  },
+  {
+   "id": "18129091390692843",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "메타 뮤즈로 대신 처리할 수 있는 일들",
+   "author": "gomsam1",
+   "date": "2026-10-04",
+   "url": "https://www.threads.com/@gomsam1/post/DeEX6AGkhez"
+  },
+  {
+   "id": "17881918389680796",
+   "type": "like",
+   "category": "기타",
+   "title": "배우 취향을 찾기 쉬워졌다는 글",
+   "author": "yaho_tanuki",
+   "date": "2026-09-30",
+   "url": "https://www.threads.com/@yaho_tanuki/post/Dd7mBHnAQ3i"
+  },
+  {
+   "id": "18335211235259325",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈 사용 후기와 무료 컴퓨팅 활용",
+   "author": "dodo.hankim",
+   "date": "2026-09-28",
+   "url": "https://www.threads.com/@dodo.hankim/post/Dd1LcGEG0NE"
+  },
+  {
+   "id": "17975879028122828",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "호호바오일·샴푸·크림 스킨케어 점수 리뷰",
+   "author": "yurijung3001",
+   "date": "2026-09-25",
+   "url": "https://www.threads.com/@yurijung3001/post/Ddtkg79FPHm"
+  },
+  {
+   "id": "18100687316011847",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "챗GPT Pro를 Codex에 연결하는 오픈소스",
+   "author": "jisang0914",
+   "date": "2026-09-17",
+   "url": "https://www.threads.com/@jisang0914/post/DdZAou9mu62"
+  },
+  {
+   "id": "18118430453514600",
+   "type": "like",
+   "category": "기타",
+   "title": "@__dailycurator의 영상 글",
+   "author": "__dailycurator",
+   "date": "2026-09-15",
+   "url": "https://www.threads.com/@__dailycurator/post/DdTWHeTEhj3"
+  },
+  {
+   "id": "18117072826953667",
+   "type": "like",
+   "category": "기타",
+   "title": "돌 던지기부터 설명하는 30초 영상",
+   "author": "ai_quality_studio",
+   "date": "2026-09-13",
+   "url": "https://www.threads.com/@ai_quality_studio/post/DdOGXiPjs6j"
+  },
+  {
+   "id": "17877788163548387",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "OpenResearch, AI 연구원 에이전트 팀",
+   "author": "h2smusic",
+   "date": "2026-09-12",
+   "url": "https://www.threads.com/@h2smusic/post/DdL0hf0k0W_"
+  },
+  {
+   "id": "18122241739844057",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 직원마다 전용 컴퓨터를 주는 OpenBot 소개",
+   "author": "vibe.itji",
+   "date": "2026-09-11",
+   "url": "https://www.threads.com/@vibe.itji/post/DdKGXWRk4t7"
+  },
+  {
+   "id": "18077515280384626",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "AI 시대 급등주 찾기와 1998년 비유",
+   "author": "money_crazybird",
+   "date": "2026-09-10",
+   "url": "https://www.threads.com/@money_crazybird/post/DdG-3lwCUx0"
+  },
+  {
+   "id": "18112731749119881",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "집중력을 올려주는 스탑워치 추천",
+   "author": "dolphin_invest_",
+   "date": "2026-09-10",
+   "url": "https://www.threads.com/@dolphin_invest_/post/DdGqfWkiaM8"
+  },
+  {
+   "id": "18443331739124934",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Astra 토큰 가성비 모델 조합 실험",
+   "author": "sangyun_author",
+   "date": "2026-09-10",
+   "url": "https://www.threads.com/@sangyun_author/post/DdGXPCHEZ1N"
+  },
+  {
+   "id": "18114217877281502",
+   "type": "like",
+   "category": "기타",
+   "title": "하이닉스 한 주와 아이폰 가격 비교",
+   "author": "blacknightter",
+   "date": "2026-09-09",
+   "url": "https://www.threads.com/@blacknightter/post/DdFytuNoOVr"
+  },
+  {
+   "id": "17880701397522681",
+   "type": "like",
+   "category": "기타",
+   "title": "로켓랩의 24시간 위성 발사 이야기",
+   "author": "money_crazybird",
+   "date": "2026-09-09",
+   "url": "https://www.threads.com/@money_crazybird/post/DdEEQrviU-n"
+  },
+  {
+   "id": "18090419087170806",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "임원의 위로 메시지 대필 요청 고민",
+   "author": "ciga.long",
+   "date": "2026-09-09",
+   "url": "https://www.threads.com/@ciga.long/post/DdD0_WQE0J8"
+  },
+  {
+   "id": "18088946297669453",
+   "type": "like",
+   "category": "기타",
+   "title": "하늘색과 브라운 배색에 대한 찬사",
+   "author": "gus87333",
+   "date": "2026-09-09",
+   "url": "https://www.threads.com/@gus87333/post/DdDvYb6j606"
+  },
+  {
+   "id": "18226290760334518",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드에 Exa 붙여 논문 검색하기",
+   "author": "ai_insight.kr",
+   "date": "2026-09-08",
+   "url": "https://www.threads.com/@ai_insight.kr/post/DdB4FKdkm5J"
+  },
+  {
+   "id": "17887783296681903",
+   "type": "like",
+   "category": "기타",
+   "title": "뿌링클로 하는 30대 마인드 관리",
+   "author": "million.library",
+   "date": "2026-09-08",
+   "url": "https://www.threads.com/@million.library/post/DdBfO3rEpKo"
+  },
+  {
+   "id": "18071921333470432",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "아스트라로 세션 전체를 루프로 재현하기",
+   "author": "conanssam",
+   "date": "2026-09-06",
+   "url": "https://www.threads.com/@conanssam/post/Dc9ppb6k2xy"
+  },
+  {
+   "id": "18098426600093286",
+   "type": "like",
+   "category": "자기계발",
+   "title": "남 눈치 보는 건 통제욕이라는 지적",
+   "author": "haraleeist",
+   "date": "2026-09-06",
+   "url": "https://www.threads.com/@haraleeist/post/Dc9nMBKE3H5"
+  },
+  {
+   "id": "18026641379885687",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT Astra로 이탈리아 여행 계획 짜기",
+   "author": "simple.leeee",
+   "date": "2026-09-06",
+   "url": "https://www.threads.com/@simple.leeee/post/Dc8nmXkAAw9"
+  },
+  {
+   "id": "18124976290874722",
+   "type": "like",
+   "category": "자기계발",
+   "title": "도파민 중독·스트레스 해소법 6가지",
+   "author": "yurijung3001",
+   "date": "2026-09-05",
+   "url": "https://www.threads.com/@yurijung3001/post/Dc6T0dtFKSV"
+  },
+  {
+   "id": "18028348397849785",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "오픈AI ChatGPT Work·Codex 공식 교육",
+   "author": "choi.openai",
+   "date": "2026-09-02",
+   "url": "https://www.threads.com/@choi.openai/post/DczsF5wk_HL"
+  },
+  {
+   "id": "18110230661105549",
+   "type": "like",
+   "category": "기타",
+   "title": "맷 데이먼의 연애 조언 영상",
+   "author": "black__min_",
+   "date": "2026-09-01",
+   "url": "https://www.threads.com/@black__min_/post/DcvYMpokQ3M"
+  },
+  {
+   "id": "18225331363335115",
+   "type": "like",
+   "category": "여행",
+   "title": "여행에서 친구 인증샷 감각적으로 찍기",
+   "author": "travel_0photo",
+   "date": "2026-08-30",
+   "url": "https://www.threads.com/@travel_0photo/post/Dcp9qFdAUJg"
+  },
+  {
+   "id": "18113476648785270",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "제주에서 마신 얼음 없는 아이스라떼",
+   "author": "jang_yunmi",
+   "date": "2026-08-29",
+   "url": "https://www.threads.com/@jang_yunmi/post/Dcpfof-GbyE"
+  },
+  {
+   "id": "17980121400083573",
+   "type": "like",
+   "category": "자기계발",
+   "title": "지루한 삶을 바꾸는 사이드 퀘스트 22개",
+   "author": "lazyhouseguy",
+   "date": "2026-08-26",
+   "url": "https://www.threads.com/@lazyhouseguy/post/DchPIJQAtMf"
+  },
+  {
+   "id": "18092265566559737",
+   "type": "like",
+   "category": "자기계발",
+   "title": "종교와 죽음을 대하는 태도에 대한 조언",
+   "author": "maehwahong1",
+   "date": "2026-08-23",
+   "url": "https://www.threads.com/@maehwahong1/post/Dcaa6rqE-X6"
+  },
+  {
+   "id": "17943414825283759",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI에게 일을 잘 시키는 법 1편",
+   "author": "arena_park",
+   "date": "2026-08-20",
+   "url": "https://www.threads.com/@arena_park/post/DcSjKLaE057"
+  },
+  {
+   "id": "18137387344592171",
+   "type": "like",
+   "category": "기타",
+   "title": "구글 타임라인으로 지난 2년 영상 만들기",
+   "author": "sojutrip",
+   "date": "2026-08-19",
+   "url": "https://www.threads.com/@sojutrip/post/DcOLfswlEYv"
+  },
+  {
+   "id": "17883859716469106",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "강릉 현지인이 소개하는 편한 로컬 밥집",
+   "author": "gang.babzip",
+   "date": "2026-08-13",
+   "url": "https://www.threads.com/@gang.babzip/post/Db_D3TcDxen"
+  },
+  {
+   "id": "18574946482069717",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "휴대폰 보호필름 브랜드 추천 비교",
+   "author": "dkstorekr",
+   "date": "2026-08-13",
+   "url": "https://www.threads.com/@dkstorekr/post/Db-bLBTFBBe"
+  },
+  {
+   "id": "18188350834396218",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "신라호텔보다 맛있다는 애플망고빙수",
+   "author": "somicollection_",
+   "date": "2026-08-12",
+   "url": "https://www.threads.com/@somicollection_/post/Db-HNTFj4D-"
+  },
+  {
+   "id": "18362424232244968",
+   "type": "like",
+   "category": "자기계발",
+   "title": "어려운 책 1회독 후 남는 게 없는 이유",
+   "author": "saegim.ai",
+   "date": "2026-08-12",
+   "url": "https://www.threads.com/@saegim.ai/post/Db-DGbGD3HU"
+  },
+  {
+   "id": "17923171251410017",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "일 잘하는 과장님의 화이트보드 습관",
+   "author": "hidden.gemgem",
+   "date": "2026-08-12",
+   "url": "https://www.threads.com/@hidden.gemgem/post/Db8QnHPCao6"
+  },
+  {
+   "id": "18124882510750131",
+   "type": "like",
+   "category": "기타",
+   "title": "흠뻑쇼 준비로 붐빌 사직동 소식",
+   "author": "kimlotte87",
+   "date": "2026-08-10",
+   "url": "https://www.threads.com/@kimlotte87/post/Db4grUUj5Oq"
+  },
+  {
+   "id": "17925466236166128",
+   "type": "like",
+   "category": "기타",
+   "title": "윈도우 11 날씨 앱 삭제해 램 아끼기",
+   "author": "jaykoon__",
+   "date": "2026-08-09",
+   "url": "https://www.threads.com/@jaykoon__/post/Db2Y5umkTpM"
+  },
+  {
+   "id": "17969838054129760",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "대학원생 시절 가졌으면 좋을 마인드",
+   "author": "dosa.outsight",
+   "date": "2026-08-07",
+   "url": "https://www.threads.com/@dosa.outsight/post/DbwwKMqlJOX"
+  },
+  {
+   "id": "17937919182345354",
+   "type": "like",
+   "category": "자기계발",
+   "title": "김연아 선수의 멘탈 케어 방법",
+   "author": "worker_n_writer",
+   "date": "2026-08-07",
+   "url": "https://www.threads.com/@worker_n_writer/post/Dbwa3ysEzt6"
+  },
+  {
+   "id": "17906122605465963",
+   "type": "like",
+   "category": "기타",
+   "title": "버거킹 아침 캠페인 속 함바집 의도",
+   "author": "sikeumi_lab",
+   "date": "2026-08-07",
+   "url": "https://www.threads.com/@sikeumi_lab/post/DbvQJOXGPtu"
+  },
+  {
+   "id": "18045895436612594",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "책 한 권을 클로드 코드 스킬로 만들기",
+   "author": "junyoung.ai",
+   "date": "2026-08-07",
+   "url": "https://www.threads.com/@junyoung.ai/post/DbvMJt0AC6I"
+  },
+  {
+   "id": "18077960003339440",
+   "type": "like",
+   "category": "기타",
+   "title": "직장인 투자자의 증권 리포트 확인 습관",
+   "author": "br0be",
+   "date": "2026-08-06",
+   "url": "https://www.threads.com/@br0be/post/DbsQl7yE7TN"
+  },
+  {
+   "id": "18101662691244696",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "대학원에서는 열심보다 기록이 중요하다",
+   "author": "gloglow_1",
+   "date": "2026-08-05",
+   "url": "https://www.threads.com/@gloglow_1/post/Dbp4bd0Dl09"
+  },
+  {
+   "id": "18024352154686015",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "논문 잘 읽는 사람들의 습관 7가지",
+   "author": "gloglow_1",
+   "date": "2026-08-05",
+   "url": "https://www.threads.com/@gloglow_1/post/DbpqSZJkVQz"
+  },
+  {
+   "id": "17916577770224551",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "정부가 주는 AI 토큰, 모두의 AI 실험실",
+   "author": "naminsoo__ai",
+   "date": "2026-08-05",
+   "url": "https://www.threads.com/@naminsoo__ai/post/DbpmoNKj39O"
+  },
+  {
+   "id": "17971474974103212",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "강릉 현지인이 추천하는 맛집·카페 목록",
+   "author": "travel_yun_chef",
+   "date": "2026-08-04",
+   "url": "https://www.threads.com/@travel_yun_chef/post/DbnPfBEko1-"
+  },
+  {
+   "id": "17889771687669897",
+   "type": "like",
+   "category": "자기계발",
+   "title": "칭찬 없어도 대단하다는 증거 9가지",
+   "author": "writer_aoi",
+   "date": "2026-08-04",
+   "url": "https://www.threads.com/@writer_aoi/post/DbnQ1pzEyNX"
+  },
+  {
+   "id": "18195253768374391",
+   "type": "like",
+   "category": "여행",
+   "title": "제주도 실시간 관광객 수 지도",
+   "author": "nature.soul2025",
+   "date": "2026-08-03",
+   "url": "https://www.threads.com/@nature.soul2025/post/DblCr93D_tj"
+  },
+  {
+   "id": "17885468163609910",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "6만 원 이하 무신사 가성비 브랜드 추천",
+   "author": "marketer_onoff",
+   "date": "2026-08-03",
+   "url": "https://www.threads.com/@marketer_onoff/post/Dbk8F8rEZIj"
+  },
+  {
+   "id": "18104978570585325",
+   "type": "like",
+   "category": "자기계발",
+   "title": "정리와 문제 해결, 자랑 절제 조언",
+   "author": "maehwahong1",
+   "date": "2026-08-02",
+   "url": "https://www.threads.com/@maehwahong1/post/DbjM71ek3_C"
+  },
+  {
+   "id": "17869172643587541",
+   "type": "like",
+   "category": "기타",
+   "title": "케플러의 영광의 순간 영상",
+   "author": "lotte._.8492",
+   "date": "2026-08-02",
+   "url": "https://www.threads.com/@lotte._.8492/post/DbiWv3WiQk7"
+  },
+  {
+   "id": "18607067824030406",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "하고 싶은 일과 돈 사이 선택 고민",
+   "author": "edunalist",
+   "date": "2026-08-01",
+   "url": "https://www.threads.com/@edunalist/post/DbgmQpaE9XE"
+  },
+  {
+   "id": "18140313460514436",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "셰프 강레오와 피에르 코프만의 인연",
+   "author": "mu1282pen",
+   "date": "2026-07-24",
+   "url": "https://www.threads.com/@mu1282pen/post/DbM22quD-lR"
+  },
+  {
+   "id": "18081568034256187",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드코드 플러그인 다섯 가지 추천과 설치법",
+   "author": "native_jeong",
+   "date": "2026-07-16",
+   "url": "https://www.threads.com/@native_jeong/post/Da4ha3DAcSH"
+  },
+  {
+   "id": "18446900353190833",
+   "type": "like",
+   "category": "기타",
+   "title": "과천 흠뻑쇼 게스트 라인업 예상",
+   "author": "idea__dealer",
+   "date": "2026-07-16",
+   "url": "https://www.threads.com/@idea__dealer/post/Da4UR_BE-c9"
+  },
+  {
+   "id": "17897513535535920",
+   "type": "like",
+   "category": "기타",
+   "title": "이란 전쟁과 유가·금리 전망 분석",
+   "author": "d_ontuu",
+   "date": "2026-07-13",
+   "url": "https://www.threads.com/@d_ontuu/post/DavWPRGEr-t"
+  },
+  {
+   "id": "18156300760493513",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "제주 구좌 쪽 맛집 추천 요청",
+   "author": "young_soon0114",
+   "date": "2026-07-13",
+   "url": "https://www.threads.com/@young_soon0114/post/Dau87h8FCvd"
+  },
+  {
+   "id": "18113110100511902",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 코드 대신 가재코드 추천",
+   "author": "roach_log",
+   "date": "2026-07-12",
+   "url": "https://www.threads.com/@roach_log/post/DasD1YWICJy"
+  },
+  {
+   "id": "18075263231695978",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "접이식 아이템 사용 후기 사진",
+   "author": "jjigomm",
+   "date": "2026-07-11",
+   "url": "https://www.threads.com/@jjigomm/post/Darh4ohk1iw"
+  },
+  {
+   "id": "17883006276670223",
+   "type": "like",
+   "category": "기타",
+   "title": "달달한 인생 한마디",
+   "author": "seunghwan_bak",
+   "date": "2026-07-07",
+   "url": "https://www.threads.com/@seunghwan_bak/post/Dag1867j7R_"
+  },
+  {
+   "id": "18594544126026680",
+   "type": "like",
+   "category": "여행",
+   "title": "제주 2박 가성비 숙소 추천 요청",
+   "author": "hjjguh_rr",
+   "date": "2026-07-06",
+   "url": "https://www.threads.com/@hjjguh_rr/post/Dacr2qJFObk"
+  },
+  {
+   "id": "18121545772680699",
+   "type": "like",
+   "category": "자기계발",
+   "title": "죽도록 노력해 본 적 있는가",
+   "author": "sarahcho_sf",
+   "date": "2026-07-06",
+   "url": "https://www.threads.com/@sarahcho_sf/post/DacddJRFHp7"
+  },
+  {
+   "id": "18473894917107155",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "과학 연구용 AI 워크벤치 OpenScience",
+   "author": "_beancurd_",
+   "date": "2026-07-05",
+   "url": "https://www.threads.com/@_beancurd_/post/DabO3NKDH-t"
+  },
+  {
+   "id": "17888229021581365",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "논문 서론 작성 경험 공유",
+   "author": "kwc327",
+   "date": "2026-07-02",
+   "url": "https://www.threads.com/@kwc327/post/DaTa51fgTkx"
+  },
+  {
+   "id": "17911996311421821",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "박사 논문 주제의 연구 갭 찾기",
+   "author": "scribbly.scribbler",
+   "date": "2026-06-30",
+   "url": "https://www.threads.com/@scribbly.scribbler/post/DaNZf50Du4A"
+  },
+  {
+   "id": "18155867278466618",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT 비즈니스 1+1 프로모션 활용법",
+   "author": "jin___bro",
+   "date": "2026-06-22",
+   "url": "https://www.threads.com/@jin___bro/post/DZ5L67ekW61"
+  },
+  {
+   "id": "18417472390148181",
+   "type": "like",
+   "category": "기타",
+   "title": "최홍라 사진 글",
+   "author": "lazygramz",
+   "date": "2026-06-22",
+   "url": "https://www.threads.com/@lazygramz/post/DZ48rI9GX2Z"
+  },
+  {
+   "id": "18357714376243321",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "ChatGPT 비즈니스 무료 프로모션 소식",
+   "author": "claudebum",
+   "date": "2026-06-22",
+   "url": "https://www.threads.com/@claudebum/post/DZ43Cs4k3Sn"
+  },
+  {
+   "id": "18103130959845984",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "무인양품 빨대 없는 뚜껑 디자인 칭찬",
+   "author": "eatpizza96",
+   "date": "2026-06-20",
+   "url": "https://www.threads.com/@eatpizza96/post/DZzf7Ujk1-F"
+  },
+  {
+   "id": "18023723507665704",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "카파시의 LLM 위키 지식 정리법",
+   "author": "ur.future.ai",
+   "date": "2026-06-16",
+   "url": "https://www.threads.com/@ur.future.ai/post/DZrDbgrGa-0"
+  },
+  {
+   "id": "18428016280122211",
+   "type": "like",
+   "category": "기타",
+   "title": "전쟁 기업 CEO 카프의 철학 해부",
+   "author": "beyond.cho",
+   "date": "2026-06-15",
+   "url": "https://www.threads.com/@beyond.cho/post/DZmhAKjkW5q"
+  },
+  {
+   "id": "18118685989749522",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Codex로 Claude Code 세션 복원 팁",
+   "author": "hwoo_james",
+   "date": "2026-06-11",
+   "url": "https://www.threads.com/@hwoo_james/post/DZb8p-nlE4G"
+  },
+  {
+   "id": "17866812318567148",
+   "type": "like",
+   "category": "기타",
+   "title": "아이폰 원탭 촬영으로 추억 영상 만들기",
+   "author": "shardee_official",
+   "date": "2026-06-08",
+   "url": "https://www.threads.com/@shardee_official/post/DZUjQ9eDqh5"
+  },
+  {
+   "id": "18356325727240589",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "구글 가상 피팅 한국 정식 출시",
+   "author": "choi.openai",
+   "date": "2026-06-01",
+   "url": "https://www.threads.com/@choi.openai/post/DZEMU5oieZP"
+  },
+  {
+   "id": "18006638570868468",
+   "type": "like",
+   "category": "기타",
+   "title": "파일명 수정 도구 filenamefixer 소개",
+   "author": "yoonjang.2",
+   "date": "2026-05-30",
+   "url": "https://www.threads.com/@yoonjang.2/post/DY-3a04AZxZ"
+  },
+  {
+   "id": "17873185569611985",
+   "type": "like",
+   "category": "기타",
+   "title": "전자·하이닉스 등 국내 주식 전망",
+   "author": "freshk2023",
+   "date": "2026-05-29",
+   "url": "https://www.threads.com/@freshk2023/post/DY8h4jrEjB6"
+  },
+  {
+   "id": "17988702917988609",
+   "type": "like",
+   "category": "기타",
+   "title": "썬스틱 바를 면적 없다는 유머 영상",
+   "author": "woo_su_hh",
+   "date": "2026-05-27",
+   "url": "https://www.threads.com/@woo_su_hh/post/DY3peoZE8b1"
+  },
+  {
+   "id": "17927496318340360",
+   "type": "like",
+   "category": "기타",
+   "title": "연기금 매수 들어온 AI 광통신 ETF",
+   "author": "us_stock_info",
+   "date": "2026-05-27",
+   "url": "https://www.threads.com/@us_stock_info/post/DY258gMk_Y0"
+  },
+  {
+   "id": "18065777165400424",
+   "type": "like",
+   "category": "기타",
+   "title": "우주항공주 수익과 스페이스X IPO 얘기",
+   "author": "bangsukism",
+   "date": "2026-05-23",
+   "url": "https://www.threads.com/@bangsukism/post/DYtOLDOkngg"
+  },
+  {
+   "id": "18103606403486318",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "드디어 찾았다는 일기앱 후기",
+   "author": "family.diary.ad",
+   "date": "2026-05-22",
+   "url": "https://www.threads.com/@family.diary.ad/post/DYoizoIk_8G"
+  },
+  {
+   "id": "18086716457367390",
+   "type": "like",
+   "category": "기타",
+   "title": "경기 중 감독님 표정에 혼난 느낌",
+   "author": "essenti4_x",
+   "date": "2026-05-21",
+   "url": "https://www.threads.com/@essenti4_x/post/DYmUcQmivDV"
+  },
+  {
+   "id": "18163550494377223",
+   "type": "like",
+   "category": "기타",
+   "title": "스페이스X 상장과 6월 증시 폭락 우려",
+   "author": "kwangs_1978",
+   "date": "2026-05-13",
+   "url": "https://www.threads.com/@kwangs_1978/post/DYSMwN-GnM9"
+  },
+  {
+   "id": "17876154408605510",
+   "type": "like",
+   "category": "기타",
+   "title": "맥에서 HWP 파일 미리보기·편집",
+   "author": "postmelee",
+   "date": "2026-05-12",
+   "url": "https://www.threads.com/@postmelee/post/DYQ78vhj0w1"
+  },
+  {
+   "id": "18079128437561269",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "클로드 코드 Agent View 신기능",
+   "author": "water_bum_2",
+   "date": "2026-05-12",
+   "url": "https://www.threads.com/@water_bum_2/post/DYQaVUgkmlN"
+  },
+  {
+   "id": "18086875124458692",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "하네스로 만든 삼성·하이닉스 분석 자료",
+   "author": "revfactory1",
+   "date": "2026-05-12",
+   "url": "https://www.threads.com/@revfactory1/post/DYPQBLKmg0L"
+  },
+  {
+   "id": "17887079412515258",
+   "type": "like",
+   "category": "건강",
+   "title": "전용 트레이너와 헬스장 맞춤 운동 루틴",
+   "author": "youngchangjo",
+   "date": "2026-05-09",
+   "url": "https://www.threads.com/@youngchangjo/post/DYI4qfeD88L"
+  },
+  {
+   "id": "17893389636332055",
+   "type": "like",
+   "category": "기타",
+   "title": "TIGER 구글밸류체인 ETF 상장 소식",
+   "author": "vlog_for_serena",
+   "date": "2026-05-08",
+   "url": "https://www.threads.com/@vlog_for_serena/post/DYE_mVDGj81"
+  },
+  {
+   "id": "18361392790227452",
+   "type": "like",
+   "category": "자기계발",
+   "title": "여유를 만드는 방법 정리",
+   "author": "homme_labs",
+   "date": "2026-05-08",
+   "url": "https://www.threads.com/@homme_labs/post/DYE-PCegXzI"
+  },
+  {
+   "id": "18066690827340730",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "비싼 안경과 모스콧 램토쉬 착용 후기",
+   "author": "style_11th",
+   "date": "2026-05-07",
+   "url": "https://www.threads.com/@style_11th/post/DYCi6DSkQge"
+  },
+  {
+   "id": "18102728875981621",
+   "type": "like",
+   "category": "기타",
+   "title": "코스피 급등장 대응 분석",
+   "author": "pangyobulpae",
+   "date": "2026-05-04",
+   "url": "https://www.threads.com/@pangyobulpae/post/DX7Md_tgcsG"
+  },
+  {
+   "id": "18072589679278098",
+   "type": "like",
+   "category": "기타",
+   "title": "외모보다 성격과 능력을 보라는 연애 조언",
+   "author": "lemont_english",
+   "date": "2026-05-02",
+   "url": "https://www.threads.com/@lemont_english/post/DX27gGbgXBb"
+  },
+  {
+   "id": "18135016420532981",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI 프롬프트로 어울리는 헤어스타일 찾기",
+   "author": "strikeherwords",
+   "date": "2026-05-02",
+   "url": "https://www.threads.com/@strikeherwords/post/DX3gDiDCZXy"
+  },
+  {
+   "id": "17893030275333699",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "품격 있게 슈트 입는 5가지 규칙",
+   "author": "kimjinhan_jjin",
+   "date": "2026-05-01",
+   "url": "https://www.threads.com/@kimjinhan_jjin/post/DX0RMMmEoIq"
+  },
+  {
+   "id": "18108137656907748",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "바이브코딩의 미래는 에이전트 앱",
+   "author": "withbeno",
+   "date": "2026-04-30",
+   "url": "https://www.threads.com/@withbeno/post/DXwpXJyirnr"
+  },
+  {
+   "id": "18121259089654167",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Chomex로 프롬프트 얻는 방법",
+   "author": "choi.openai",
+   "date": "2026-04-29",
+   "url": "https://www.threads.com/@choi.openai/post/DXtljgcDPa-"
+  },
+  {
+   "id": "17898088401431195",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "직접 구현한 딥리서치 파이프라인",
+   "author": "bak.chanhee",
+   "date": "2026-04-28",
+   "url": "https://www.threads.com/@bak.chanhee/post/DXtFsRZDjzi"
+  },
+  {
+   "id": "17875033017596655",
+   "type": "like",
+   "category": "자기계발",
+   "title": "상상력을 자극하는 책 추천 요청",
+   "author": "2leg_yummy",
+   "date": "2026-04-26",
+   "url": "https://www.threads.com/@2leg_yummy/post/DXnkFFcgb-Y"
+  },
+  {
+   "id": "18063654473355422",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산대 상권을 이끄는 만석 업체들 소개",
+   "author": "bbuham_busan",
+   "date": "2026-04-09",
+   "url": "https://www.threads.com/@bbuham_busan/post/DW57StFEwoG"
+  },
+  {
+   "id": "18155863993399917",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Claude Code에 GPT-5.4 연결하는 법",
+   "author": "aychan3927",
+   "date": "2026-04-09",
+   "url": "https://www.threads.com/@aychan3927/post/DW7wRVUD82s"
+  },
+  {
+   "id": "17943129975159942",
+   "type": "like",
+   "category": "건강",
+   "title": "뇌척수액 배출 돕는 림프 루틴",
+   "author": "nyj0408",
+   "date": "2026-03-23",
+   "url": "https://www.threads.com/@nyj0408/post/DWO3o2mkltp"
+  },
+  {
+   "id": "18116503450649033",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "해시드 대표의 3년 내 AI 미래 예측",
+   "author": "ai_margin_",
+   "date": "2026-03-22",
+   "url": "https://www.threads.com/@ai_margin_/post/DWLXPqvimcj"
+  },
+  {
+   "id": "17879014986516674",
+   "type": "like",
+   "category": "건강",
+   "title": "직장인 가슴·어깨 운동 전 전거근 활성화",
+   "author": "kingyongko",
+   "date": "2026-03-19",
+   "url": "https://www.threads.com/@kingyongko/post/DWFzXiCgUxb"
+  },
+  {
+   "id": "18129221698550822",
+   "type": "like",
+   "category": "기타",
+   "title": "9년 카톡을 AI가 분석한 결혼 이유",
+   "author": "turtle_step_",
+   "date": "2026-03-18",
+   "url": "https://www.threads.com/@turtle_step_/post/DWBWMMgCZ00"
+  },
+  {
+   "id": "18395859082147921",
+   "type": "like",
+   "category": "건강",
+   "title": "고중량 부분 반복 등 운동 꿀팁",
+   "author": "daredant.kr",
+   "date": "2026-03-16",
+   "url": "https://www.threads.com/@daredant.kr/post/DV9ro5rE0Mt"
+  },
+  {
+   "id": "17998485311911374",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "교수님의 논문 작성 조언 정리 자료",
+   "author": "physio_pyo",
+   "date": "2026-03-14",
+   "url": "https://www.threads.com/@physio_pyo/post/DV3lMK4E7HH"
+  },
+  {
+   "id": "18016728650824274",
+   "type": "like",
+   "category": "자기계발",
+   "title": "유재석식 아이스브레이킹 질문 모음",
+   "author": "golden_homeward",
+   "date": "2026-03-14",
+   "url": "https://www.threads.com/@golden_homeward/post/DV3f5C4FC_R"
+  },
+  {
+   "id": "18105239488678164",
+   "type": "like",
+   "category": "여행",
+   "title": "국내 인생 여행지 추천 요청",
+   "author": "jjimtemlife",
+   "date": "2026-03-13",
+   "url": "https://www.threads.com/@jjimtemlife/post/DV0nmVpDCS3"
+  },
+  {
+   "id": "18097953689487320",
+   "type": "like",
+   "category": "건강",
+   "title": "벤치프레스 가슴 스트레칭 감각 팁",
+   "author": "pioneer_grp",
+   "date": "2026-03-13",
+   "url": "https://www.threads.com/@pioneer_grp/post/DV0VwqIEi7Y"
+  },
+  {
+   "id": "18085481239977753",
+   "type": "like",
+   "category": "기타",
+   "title": "여자랑 같이 하면 안 되는 것 top5",
+   "author": "blue1_estate",
+   "date": "2026-03-12",
+   "url": "https://www.threads.com/@blue1_estate/post/DVzlcYckohQ"
+  },
+  {
+   "id": "18072947912440240",
+   "type": "like",
+   "category": "건강",
+   "title": "카프레이즈 순위 언급한 운동 글",
+   "author": "jeremyoony",
+   "date": "2026-03-11",
+   "url": "https://www.threads.com/@jeremyoony/post/DVvslXyEluZ"
+  },
+  {
+   "id": "18096393338294198",
+   "type": "like",
+   "category": "기타",
+   "title": "선수 빼고 다 갔다는 한마디",
+   "author": "ssseung1206",
+   "date": "2026-03-09",
+   "url": "https://www.threads.com/@ssseung1206/post/DVqzyZakaHA"
+  },
+  {
+   "id": "18566629336030460",
+   "type": "like",
+   "category": "기타",
+   "title": "WBC 도미니카전 야구 글",
+   "author": "girls_comecome",
+   "date": "2026-03-09",
+   "url": "https://www.threads.com/@girls_comecome/post/DVqvoiik0Ay"
+  },
+  {
+   "id": "18180547369327693",
+   "type": "like",
+   "category": "건강",
+   "title": "광배근은 몸통 회전으로 길게 쓰기",
+   "author": "swim_rehab_lohas",
+   "date": "2026-03-02",
+   "url": "https://www.threads.com/@swim_rehab_lohas/post/DVYKn5fkY3L"
+  },
+  {
+   "id": "18081946922001130",
+   "type": "like",
+   "category": "건강",
+   "title": "전거근 감각과 장흉신경 논란 해설",
+   "author": "romantic_thomas",
+   "date": "2026-02-23",
+   "url": "https://www.threads.com/@romantic_thomas/post/DVGCMP9EZa2"
+  },
+  {
+   "id": "17960362083045525",
+   "type": "like",
+   "category": "자기계발",
+   "title": "살면서 깨달은 진리 나누기",
+   "author": "footok",
+   "date": "2026-02-13",
+   "url": "https://www.threads.com/@footok/post/DUsl4j2EQ-Y"
+  },
+  {
+   "id": "17862758751593022",
+   "type": "like",
+   "category": "자기계발",
+   "title": "알파메일처럼 말하는 방법 2",
+   "author": "official_menual",
+   "date": "2026-02-13",
+   "url": "https://www.threads.com/@official_menual/post/DUsi_ntAa0l"
+  },
+  {
+   "id": "17878967082467120",
+   "type": "like",
+   "category": "기타",
+   "title": "개미 대량 매수와 코스피 전망",
+   "author": "stockvest_02",
+   "date": "2026-02-04",
+   "url": "https://www.threads.com/@stockvest_02/post/DUXGKxWks5_"
+  },
+  {
+   "id": "17959993112995114",
+   "type": "like",
+   "category": "자기계발",
+   "title": "귀티 나는 목소리 만드는 채널 모음",
+   "author": "_da._.bbi",
+   "date": "2026-01-30",
+   "url": "https://www.threads.com/@_da._.bbi/post/DUIrRqlkUpx"
+  },
+  {
+   "id": "18065059832634498",
+   "type": "like",
+   "category": "기타",
+   "title": "직접 만든 자산 관리 양식 무료 나눔",
+   "author": "97_kims",
+   "date": "2026-01-30",
+   "url": "https://www.threads.com/@97_kims/post/DUIpU9pD7tw"
+  },
+  {
+   "id": "18101553214873032",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "노션 로컬 캐시로 토큰 없이 빠르게 읽는 법",
+   "author": "ai.winey_ny",
+   "date": "2026-01-26",
+   "url": "https://www.threads.com/@ai.winey_ny/post/DT-VHfnEshJ"
+  },
+  {
+   "id": "18161458651407148",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "중국 연구진의 깨지지 않는 신축 회로 소개",
+   "author": "seigniter.ms",
+   "date": "2026-01-22",
+   "url": "https://www.threads.com/@seigniter.ms/post/DT05kKlk_Zb"
+  },
+  {
+   "id": "18187140568356836",
+   "type": "like",
+   "category": "건강",
+   "title": "남자가 몸을 다스리는 여섯 가지 방법",
+   "author": "official_menual",
+   "date": "2026-01-18",
+   "url": "https://www.threads.com/@official_menual/post/DTpX_Bxkx2J"
+  },
+  {
+   "id": "18372480241082414",
+   "type": "like",
+   "category": "자기계발",
+   "title": "삶을 바꾼 인생책 추천을 구하는 글",
+   "author": "dontbesadmate",
+   "date": "2026-01-16",
+   "url": "https://www.threads.com/@dontbesadmate/post/DTkbjYjAV0u"
+  },
+  {
+   "id": "18119185186560769",
+   "type": "like",
+   "category": "건강",
+   "title": "맨몸 훈련으로 만든 허벅지와 발·다리 단련법",
+   "author": "daehan818",
+   "date": "2026-01-11",
+   "url": "https://www.threads.com/@daehan818/post/DTXhDn5EVzP"
+  },
+  {
+   "id": "18569945245032514",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "NotebookLM으로 유튜버 지식을 복제하는 법",
+   "author": "tuberithm",
+   "date": "2026-01-01",
+   "url": "https://www.threads.com/@tuberithm/post/DS_CJRHk-Lw"
+  },
+  {
+   "id": "18083472509169533",
+   "type": "like",
+   "category": "자기계발",
+   "title": "2026년 삶을 바꿀 영상 스무 편 모음",
+   "author": "junpk13",
+   "date": "2026-01-01",
+   "url": "https://www.threads.com/@junpk13/post/DS-ZGzYEwJJ"
+  },
+  {
+   "id": "18088754425838125",
+   "type": "like",
+   "category": "자기계발",
+   "title": "제시 이츨러에게 배우는 1년 계획 세우기",
+   "author": "junpk13",
+   "date": "2026-01-01",
+   "url": "https://www.threads.com/@junpk13/post/DS-V7qBE1Ap"
+  },
+  {
+   "id": "18095081773911235",
+   "type": "like",
+   "category": "기타",
+   "title": "아무도 내 마음을 모를 것 같다는 감성 글",
+   "author": "yomagazine_",
+   "date": "2026-01-01",
+   "url": "https://www.threads.com/@yomagazine_/post/DS-N6q9D4XM"
+  },
+  {
+   "id": "18038710739722049",
+   "type": "like",
+   "category": "기타",
+   "title": "2025년 마지막 날 토끼띠에게 전하는 운세",
+   "author": "manwolsg",
+   "date": "2025-12-31",
+   "url": "https://www.threads.com/@manwolsg/post/DS7GBmdEQNJ"
+  },
+  {
+   "id": "18135591358433828",
+   "type": "like",
+   "category": "건강",
+   "title": "효과 좋은 팔 운동 방법 소개",
+   "author": "pt_muscle_",
+   "date": "2025-12-30",
+   "url": "https://www.threads.com/@pt_muscle_/post/DS6WOk1ATb2"
+  },
+  {
+   "id": "18121887040541392",
+   "type": "like",
+   "category": "기타",
+   "title": "12월 31일에 조심할 것들을 담은 운세 글",
+   "author": "manwolsg",
+   "date": "2025-12-30",
+   "url": "https://www.threads.com/@manwolsg/post/DS5C7XUkY2p"
+  },
+  {
+   "id": "17879057130438350",
+   "type": "like",
+   "category": "건강",
+   "title": "굳은 목·어깨를 흉근 근막으로 푸는 법",
+   "author": "osteodetox",
+   "date": "2025-12-12",
+   "url": "https://www.threads.com/@osteodetox/post/DSMI1xmkhkI"
+  },
+  {
+   "id": "17906753772146813",
+   "type": "like",
+   "category": "기타",
+   "title": "2026년 나스닥 변화와 부의 기회 주장",
+   "author": "bullstory1",
+   "date": "2025-12-12",
+   "url": "https://www.threads.com/@bullstory1/post/DSKnD6YCis-"
+  },
+  {
+   "id": "17917645890232750",
+   "type": "like",
+   "category": "기타",
+   "title": "연준 금리 수준으로 본 매파적 FOMC 분석",
+   "author": "_hee_r_chan",
+   "date": "2025-12-10",
+   "url": "https://www.threads.com/@_hee_r_chan/post/DSHXRVngeQ9"
+  },
+  {
+   "id": "17848356705586471",
+   "type": "like",
+   "category": "건강",
+   "title": "스쿼트에 자극이 오지 않는 이유 설명",
+   "author": "natural__su",
+   "date": "2025-12-06",
+   "url": "https://www.threads.com/@natural__su/post/DR8tRmqkgIz"
+  },
+  {
+   "id": "17920149339196929",
+   "type": "like",
+   "category": "기타",
+   "title": "마이클 버리 뉴스레터의 AI 버블 견해",
+   "author": "jinbz__note",
+   "date": "2025-11-27",
+   "url": "https://www.threads.com/@jinbz__note/post/DRjoVAckrKd"
+  },
+  {
+   "id": "18142741027447405",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "제미나이3 한 줄로 긴 책 요약하기",
+   "author": "kkumpd",
+   "date": "2025-11-21",
+   "url": "https://www.threads.com/@kkumpd/post/DRUklQkiQA8"
+  },
+  {
+   "id": "18073639685264551",
+   "type": "like",
+   "category": "기타",
+   "title": "차트 패턴 매매를 맹신하면 안 되는 이유",
+   "author": "seoulitude__",
+   "date": "2025-11-20",
+   "url": "https://www.threads.com/@seoulitude__/post/DRSM4XpEhat"
+  },
+  {
+   "id": "18535556533059477",
+   "type": "like",
+   "category": "자기계발",
+   "title": "교양수업 같은 유튜브 채널 모음집",
+   "author": "editor.soseo",
+   "date": "2025-11-15",
+   "url": "https://www.threads.com/@editor.soseo/post/DRFU6Zxk2Vs"
+  },
+  {
+   "id": "18192846880327157",
+   "type": "like",
+   "category": "자기계발",
+   "title": "화제가 된 김동현 명언 모음",
+   "author": "seokgeul__",
+   "date": "2025-11-11",
+   "url": "https://www.threads.com/@seokgeul__/post/DQ75DpSgvX5"
+  },
+  {
+   "id": "18083792392971307",
+   "type": "like",
+   "category": "건강",
+   "title": "러닝 부상 예방 골반 불균형 완화 운동",
+   "author": "team_rnby_hunjo",
+   "date": "2025-11-04",
+   "url": "https://www.threads.com/@team_rnby_hunjo/post/DQoW5JqEklG"
+  },
+  {
+   "id": "18117230698550532",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "제주도 카페·맛집 추천 요청",
+   "author": "ifgyumnum",
+   "date": "2025-10-29",
+   "url": "https://www.threads.com/@ifgyumnum/post/DQZv8nyE0ca"
+  },
+  {
+   "id": "18003580115659020",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산 빵집 쿠루미·피아크·루반도르 추천",
+   "author": "today_buri",
+   "date": "2025-10-19",
+   "url": "https://www.threads.com/@today_buri/post/DP_lbhGEvSV"
+  },
+  {
+   "id": "18127730830487085",
+   "type": "like",
+   "category": "기타",
+   "title": "@doxonin_ex의 글자 장식 글",
+   "author": "doxonin_ex",
+   "date": "2025-10-15",
+   "url": "https://www.threads.com/@doxonin_ex/post/DP21ZfCk1IH"
+  },
+  {
+   "id": "17891217156349292",
+   "type": "like",
+   "category": "기타",
+   "title": "눈과 입 모양 이모티콘 모음",
+   "author": "_mizuki_chen_s",
+   "date": "2025-10-09",
+   "url": "https://www.threads.com/@_mizuki_chen_s/post/DPmTV9-k66B"
+  },
+  {
+   "id": "18062213591120232",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "울산 분위기 좋은 대형 카페 추천",
+   "author": "kiyeobkim",
+   "date": "2025-10-08",
+   "url": "https://www.threads.com/@kiyeobkim/post/DPkoyMRDx3j"
+  },
+  {
+   "id": "17949921156031730",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "강릉 맛집 보석함을 푼 추천 목록",
+   "author": "kiyeobkim",
+   "date": "2025-09-20",
+   "url": "https://www.threads.com/@kiyeobkim/post/DO2M3PTj0bW"
+  },
+  {
+   "id": "17860069524495698",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI가 답장해주는 일기앱 출시 소식",
+   "author": "rebind.official",
+   "date": "2025-09-17",
+   "url": "https://www.threads.com/@rebind.official/post/DOs1_GrD1Hu"
+  },
+  {
+   "id": "17892732186319827",
+   "type": "like",
+   "category": "기타",
+   "title": "바다와 강이 만나 만든 격자 파도 영상",
+   "author": "moommelier",
+   "date": "2025-09-05",
+   "url": "https://www.threads.com/@moommelier/post/DOPWVZWEmOD"
+  },
+  {
+   "id": "17998030181662874",
+   "type": "like",
+   "category": "자기계발",
+   "title": "데이터 시각화를 위한 열 가지 방법",
+   "author": "designnas_collection",
+   "date": "2025-08-29",
+   "url": "https://www.threads.com/@designnas_collection/post/DN7t96ekTbz"
+  },
+  {
+   "id": "17902527600228800",
+   "type": "like",
+   "category": "연구·반도체",
+   "title": "KAIST 대학원 시절 연구실에서 쫓겨날 뻔한 이야기",
+   "author": "isaacyou_can",
+   "date": "2025-07-27",
+   "url": "https://www.threads.com/@isaacyou_can/post/DMmtcX_z0XC"
+  },
+  {
+   "id": "18470532463072270",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "대전 가면 들를 아늑한 공간 열한 곳",
+   "author": "_purreun",
+   "date": "2025-07-18",
+   "url": "https://www.threads.com/@_purreun/post/DMP-fFppcbL"
+  },
+  {
+   "id": "18076518532898162",
+   "type": "like",
+   "category": "취업·커리어",
+   "title": "높은 학점보다 면접에서 드러나는 실무 실력",
+   "author": "yoon_life0315",
+   "date": "2025-07-12",
+   "url": "https://www.threads.com/@yoon_life0315/post/DMCYIu7KXu4"
+  },
+  {
+   "id": "18035203334394797",
+   "type": "like",
+   "category": "건강",
+   "title": "체지방률 반토막 주장에 대한 변별력 지적",
+   "author": "j95392",
+   "date": "2025-07-04",
+   "url": "https://www.threads.com/@j95392/post/DLrosh0B0qn"
+  },
+  {
+   "id": "18103894192528275",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "전국 산미 커피 카페 지도 완성 소식",
+   "author": "pouer.project",
+   "date": "2025-06-29",
+   "url": "https://www.threads.com/@pouer.project/post/DLfopOpTONv"
+  },
+  {
+   "id": "18057529043028933",
+   "type": "like",
+   "category": "기타",
+   "title": "캐비어가 세탁기처럼 보여 먹기 싫다는 유머",
+   "author": "serengeti_kimsaja",
+   "date": "2025-06-23",
+   "url": "https://www.threads.com/@serengeti_kimsaja/post/DLPhqDSyGCi"
+  },
+  {
+   "id": "18070029506303342",
+   "type": "like",
+   "category": "기타",
+   "title": "롯데 윤성빈 붐을 외치는 응원 글",
+   "author": "cheese.pick",
+   "date": "2025-06-22",
+   "url": "https://www.threads.com/@cheese.pick/post/DLM5WRvvKmk"
+  },
+  {
+   "id": "18031830671654591",
+   "type": "like",
+   "category": "기타",
+   "title": "롯데 윤성빈 붐 영상 글",
+   "author": "cheese.pick",
+   "date": "2025-06-17",
+   "url": "https://www.threads.com/@cheese.pick/post/DLByNmQvaS5"
+  },
+  {
+   "id": "18137403544412529",
+   "type": "like",
+   "category": "기타",
+   "title": "재계 순위 따져 기업 후보 좁히는 글",
+   "author": "bok_be_ok",
+   "date": "2025-06-16",
+   "url": "https://www.threads.com/@bok_be_ok/post/DK-2GajyyM6"
+  },
+  {
+   "id": "18117078583476385",
+   "type": "like",
+   "category": "기타",
+   "title": "소금만 친 파스타로 본 오타니 자기관리",
+   "author": "kbo_tani",
+   "date": "2025-06-15",
+   "url": "https://www.threads.com/@kbo_tani/post/DK84WIEzHil"
+  },
+  {
+   "id": "18301063189244070",
+   "type": "like",
+   "category": "기타",
+   "title": "윤성빈 무실점 투구 응원 글",
+   "author": "bigsave2021",
+   "date": "2025-06-15",
+   "url": "https://www.threads.com/@bigsave2021/post/DK7MxFbSNLV"
+  },
+  {
+   "id": "18372097159120573",
+   "type": "like",
+   "category": "기타",
+   "title": "갑자기 등장한 윤성빈 영상 글",
+   "author": "ssong_today_",
+   "date": "2025-06-15",
+   "url": "https://www.threads.com/@ssong_today_/post/DK6uOfIzu8w"
+  },
+  {
+   "id": "17908609146161430",
+   "type": "like",
+   "category": "기타",
+   "title": "@lotte_sadgiyoung의 영상 글",
+   "author": "lotte_sadgiyoung",
+   "date": "2025-06-11",
+   "url": "https://www.threads.com/@lotte_sadgiyoung/post/DKwr4YIy_WB"
+  },
+  {
+   "id": "18515764633006507",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "챗GPT o3-pro 출시 예정 소식",
+   "author": "choi.openai",
+   "date": "2025-06-03",
+   "url": "https://www.threads.com/@choi.openai/post/DKeCWI4v29q"
+  },
+  {
+   "id": "18511999672039438",
+   "type": "like",
+   "category": "기타",
+   "title": "시민구장 시절 직관하면 거의 이겼다는 회상",
+   "author": "seelll_2481",
+   "date": "2025-06-02",
+   "url": "https://www.threads.com/@seelll_2481/post/DKZKbcLSGyY"
+  },
+  {
+   "id": "18044091152540164",
+   "type": "like",
+   "category": "기타",
+   "title": "나승엽에게 간절히 바라는 야구 팬 글",
+   "author": "thirty_s6s7",
+   "date": "2025-05-22",
+   "url": "https://www.threads.com/@thirty_s6s7/post/DJ892PxxZZE"
+  },
+  {
+   "id": "18052277216077409",
+   "type": "like",
+   "category": "기타",
+   "title": "롯데 최준용 마무리 피칭 칭찬 글",
+   "author": "lotte_93_jini",
+   "date": "2025-05-21",
+   "url": "https://www.threads.com/@lotte_93_jini/post/DJ6uGkyT_nX"
+  },
+  {
+   "id": "18115686304482177",
+   "type": "like",
+   "category": "기타",
+   "title": "화면 속 사람들이 이해되기 시작했다는 감상",
+   "author": "jeonjuseagull",
+   "date": "2025-05-20",
+   "url": "https://www.threads.com/@jeonjuseagull/post/DJ4ZyoRxHsO"
+  },
+  {
+   "id": "18045785126428553",
+   "type": "like",
+   "category": "기타",
+   "title": "윤성빈 투구폼이 무너지는 장면 분석",
+   "author": "isfj_lottegiants_td",
+   "date": "2025-05-20",
+   "url": "https://www.threads.com/@isfj_lottegiants_td/post/DJ4WWEqP3pv"
+  },
+  {
+   "id": "17932776443923115",
+   "type": "like",
+   "category": "기타",
+   "title": "롯데 전준우를 계속 응원하겠다는 글",
+   "author": "jeonjuseagull",
+   "date": "2025-05-20",
+   "url": "https://www.threads.com/@jeonjuseagull/post/DJ4QIUwxoA7"
+  },
+  {
+   "id": "18031598822380495",
+   "type": "like",
+   "category": "기타",
+   "title": "고영표에게 강했던 전준우 이야기",
+   "author": "lotte_giants_fan_8492",
+   "date": "2025-05-10",
+   "url": "https://www.threads.com/@lotte_giants_fan_8492/post/DJd8UDWSpqw"
+  },
+  {
+   "id": "18060511763137772",
+   "type": "like",
+   "category": "쇼핑·템",
+   "title": "20대 남자 대학생 캐주얼 코디 추천",
+   "author": "hisfit",
+   "date": "2025-05-07",
+   "url": "https://www.threads.com/@hisfit/post/DJWPr-uPmLT"
+  },
+  {
+   "id": "18055511258470068",
+   "type": "like",
+   "category": "기타",
+   "title": "정철원 구원자로 등장한 박진 영상",
+   "author": "moment_jack",
+   "date": "2025-04-17",
+   "url": "https://www.threads.com/@moment_jack/post/DIjGTb_SUTZ"
+  },
+  {
+   "id": "18038877281201181",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산 카페 투어를 위한 추천 카페 모음",
+   "author": "nahyung_lee",
+   "date": "2025-03-23",
+   "url": "https://www.threads.com/@nahyung_lee/post/DHibrOoTSdV"
+  },
+  {
+   "id": "17918292263962937",
+   "type": "like",
+   "category": "기타",
+   "title": "남편과 결혼 사실을 둘러싼 이야기 반응",
+   "author": "soooyounggah",
+   "date": "2025-03-20",
+   "url": "https://www.threads.com/@soooyounggah/post/DHcs3BqyFud"
+  },
+  {
+   "id": "18068998402716103",
+   "type": "like",
+   "category": "자기계발",
+   "title": "하나로 정의되지 말고 호기심대로 살라는 조언",
+   "author": "nod_wolf",
+   "date": "2025-03-08",
+   "url": "https://www.threads.com/@nod_wolf/post/DG75i4QxpwV"
+  },
+  {
+   "id": "17958613403874149",
+   "type": "like",
+   "category": "자기계발",
+   "title": "탑 쌓듯 공부하면 안 된다는 공부 지침",
+   "author": "kkeujeogkkeolida",
+   "date": "2025-03-07",
+   "url": "https://www.threads.com/@kkeujeogkkeolida/post/DG7YxxDxwI6"
+  },
+  {
+   "id": "18053833334150494",
+   "type": "like",
+   "category": "자기계발",
+   "title": "두꺼운 전공서적을 효율적으로 읽는 공부법",
+   "author": "yoon_life0315",
+   "date": "2025-03-07",
+   "url": "https://www.threads.com/@yoon_life0315/post/DG6qiodtFWN"
+  },
+  {
+   "id": "18034037732280242",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "챗GPT 프롬프트로 하는 AI 심리분석법",
+   "author": "ai_archmdesigner",
+   "date": "2025-03-07",
+   "url": "https://www.threads.com/@ai_archmdesigner/post/DG5LOjhvruD"
+  },
+  {
+   "id": "17961034394886726",
+   "type": "both",
+   "category": "건강",
+   "title": "하루 종일 폰 보는 사람의 눈 건강 경고",
+   "author": "mymedi_official",
+   "date": "2025-03-05",
+   "url": "https://www.threads.com/@mymedi_official/post/DG0yIbNzoug"
+  },
+  {
+   "id": "18055699166097407",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "알리바바 Wan 2.1 오픈소스 영상 AI 소개",
+   "author": "choi.openai",
+   "date": "2025-02-25",
+   "url": "https://www.threads.com/@choi.openai/post/DGhq1MCPICy"
+  },
+  {
+   "id": "17898001287135329",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "꽃게 된장찌개가 서비스인 식당 글",
+   "author": "the_nolja_camping",
+   "date": "2025-02-10",
+   "url": "https://www.threads.com/@the_nolja_camping/post/DF4wH0hJEUs"
+  },
+  {
+   "id": "17966503571845243",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "부산 3대 커피와 좋아하는 카페 묻는 글",
+   "author": "_mint___monent",
+   "date": "2025-02-09",
+   "url": "https://www.threads.com/@_mint___monent/post/DF4IQ48TYh_"
+  },
+  {
+   "id": "17896296612135160",
+   "type": "like",
+   "category": "기타",
+   "title": "@syoi.i의 짧은 글",
+   "author": "syoi.i",
+   "date": "2025-01-24",
+   "url": "https://www.threads.com/@syoi.i/post/DFNY1hCydit"
+  },
+  {
+   "id": "18034836164178551",
+   "type": "like",
+   "category": "기타",
+   "title": "밥·카페·술만 반복하는 데이트가 질린다는 글",
+   "author": "yomagazine_",
+   "date": "2025-01-21",
+   "url": "https://www.threads.com/@yomagazine_/post/DFFwCYuvAje"
+  },
+  {
+   "id": "18086923999553909",
+   "type": "like",
+   "category": "자기계발",
+   "title": "자기계발에 도움 되는 무료 사이트 공유",
+   "author": "hst_freedom",
+   "date": "2025-01-04",
+   "url": "https://www.threads.com/@hst_freedom/post/DEaKm7SSP5Y"
+  },
+  {
+   "id": "17949314456852288",
+   "type": "like",
+   "category": "기타",
+   "title": "다시 천천히 하나씩이라는 캐러셀 글",
+   "author": "gundamforce",
+   "date": "2024-10-27",
+   "url": "https://www.threads.com/@gundamforce/post/DBp19UYTCTx"
+  },
+  {
+   "id": "18037377518495499",
+   "type": "like",
+   "category": "맛집·카페",
+   "title": "대전 16년차 주민의 대전 맛지도 1탄",
+   "author": "edtseol",
+   "date": "2024-08-21",
+   "url": "https://www.threads.com/@edtseol/post/C-9ktqlTjmo"
+  }
+ ]
+}
