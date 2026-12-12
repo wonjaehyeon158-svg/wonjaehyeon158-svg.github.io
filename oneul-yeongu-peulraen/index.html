@@ -1396,13 +1396,27 @@
     ["w85","w60","w85","w45"].forEach(function(w){ box.appendChild(el("i", w)); });
     body.appendChild(box);
 
-    var ctrl = ("AbortController" in window) ? new AbortController() : null;
-    var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 15000) : null;
-    fetch("threads.json", { cache:"no-store", signal: ctrl ? ctrl.signal : undefined })
-      .then(function(res){
-        if(timer) clearTimeout(timer);
-        if(!res.ok) throw new Error("http " + res.status);
-        return res.json();
+    function fetchThreadsJson(){
+      var ctrl = ("AbortController" in window) ? new AbortController() : null;
+      var timer = ctrl ? setTimeout(function(){ ctrl.abort(); }, 30000) : null;
+      return fetch("https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/threads.json", { cache:"no-store", signal: ctrl ? ctrl.signal : undefined })
+        .then(function(res){
+          if(!res.ok) throw new Error("http " + res.status);
+          return res.json();
+        })
+        .then(function(data){
+          if(timer) clearTimeout(timer);
+          return data;
+        }, function(err){
+          if(timer) clearTimeout(timer);
+          throw err;
+        });
+    }
+    fetchThreadsJson()
+      .catch(function(){
+        /* 실패하면 로딩 표시를 유지한 채 2초 뒤 한 번만 자동 재시도 */
+        return new Promise(function(resolve){ setTimeout(resolve, 2000); })
+          .then(fetchThreadsJson);
       })
       .then(function(data){
         threadsLoading = false;
