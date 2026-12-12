@@ -362,8 +362,10 @@
   .thread-card{
     display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);
     border-radius:16px;box-shadow:var(--shadow);padding:8px 12px;margin-bottom:1.5px;min-width:0;
+    cursor:pointer;
   }
   .thread-card.done{background:var(--teal-tint);border-color:#CBE0DC}
+  .thread-card.expanded{grid-column:1/-1}
   .thread-card .t-head{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
   .thread-card .t-cat{
     font-size:11px;font-weight:800;color:var(--teal);background:var(--teal-tint);
@@ -380,7 +382,24 @@
     display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
   }
   .thread-card.done h3{color:#3D5A56}
+  .thread-card.expanded h3{display:block;-webkit-line-clamp:unset;overflow:visible}
+  .thread-card .t-summary-preview{
+    font-size:13px;color:var(--sub);line-height:1.55;margin:5px 0 0;word-break:keep-all;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+  .thread-card.expanded .t-summary-preview{display:none}
   .thread-card .t-meta{font-size:12px;color:var(--sub);line-height:1.5;margin-top:5px;word-break:break-all}
+  .thread-card .t-expand-btn{
+    align-self:flex-start;border:0;background:transparent;color:var(--teal);
+    font-size:12.5px;font-weight:800;padding:1px 0;min-height:28px;margin-top:2px;
+  }
+  .thread-card .t-expand-btn:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:6px}
+  .thread-card .t-detail{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}
+  .thread-card.done .t-detail{border-top-color:#CBE0DC}
+  .thread-card .t-summary-full{
+    font-size:13.5px;line-height:1.65;margin:0;white-space:pre-line;word-break:keep-all;color:var(--ink);
+  }
+  .thread-card .t-summary-full.empty{color:var(--sub)}
   .thread-card .t-actions{margin-top:auto;padding-top:10px;display:flex;flex-direction:column;gap:6px}
   .thread-card .t-src{
     display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:800;
@@ -1291,6 +1310,7 @@
   var threadsLoading = false;
   var threadsCategory = "전체";
   var threadsStatus = "all";   /* all | todo | done */
+  var threadsExpanded = {};    /* id -> true, 다시 그려도 펼친 카드 유지 */
 
   function loadDoneMap(){
     try{
@@ -1453,7 +1473,10 @@
 
   function threadCard(item){
     var done = isDone(item);
-    var card = el("article", "thread-card" + (done ? " done" : ""));
+    var key = String(item.id);
+    var expanded = !!threadsExpanded[key];
+    var summary = (item.summary == null ? "" : String(item.summary)).trim();
+    var card = el("article", "thread-card" + (done ? " done" : "") + (expanded ? " expanded" : ""));
 
     var head = el("div", "t-head");
     head.appendChild(el("span", "t-cat", item.category || "기타"));
@@ -1463,37 +1486,86 @@
 
     card.appendChild(el("h3", null, item.title));
 
+    if(summary){
+      card.appendChild(el("p", "t-summary-preview", summary.replace(/\s+/g, " ")));
+    }
+
     var metaParts = [];
     if(item.author) metaParts.push("@" + cleanAuthor(item.author));
     var dateText = fmtThreadsDate(item.date);
     if(dateText) metaParts.push(dateText);
     if(metaParts.length) card.appendChild(el("p", "t-meta", metaParts.join(" · ")));
 
+    var expandBtn = el("button", "t-expand-btn", expanded ? "접기 ▴" : "내용 보기 ▾");
+    expandBtn.type = "button";
+    expandBtn.setAttribute("aria-expanded", expanded ? "true" : "false");
+    expandBtn.setAttribute("aria-label", item.title + (expanded ? " 내용 접기" : " 내용 보기"));
+    card.appendChild(expandBtn);
+
+    /* 접힌 카드의 빠른 완료 토글과 펼친 영역의 완료 버튼이 같은 상태를 공유 */
+    function makeDoneBtn(){
+      var btn = el("button", "done-btn", done ? "완료됨 ✓ · 되돌리기" : "완료로 표시");
+      btn.type = "button";
+      btn.setAttribute("aria-pressed", done ? "true" : "false");
+      btn.setAttribute("aria-label", item.title + (done ? " 완료 되돌리기" : " 완료로 표시"));
+      btn.addEventListener("click", function(ev){
+        ev.stopPropagation();
+        if(doneMap[key]) delete doneMap[key];
+        else doneMap[key] = true;
+        saveDoneMap();
+        renderThreads();
+      });
+      return btn;
+    }
+    var quick = el("div", "t-actions");
+    quick.appendChild(makeDoneBtn());
+    card.appendChild(quick);
+
+    var detail = el("div", "t-detail");
+    detail.hidden = !expanded;
+    if(summary){
+      detail.appendChild(el("p", "t-summary-full", summary));
+    } else {
+      detail.appendChild(el("p", "t-summary-full empty", "요약이 아직 없어요. 원문에서 확인해 줘."));
+    }
     var actions = el("div", "t-actions");
     var url = safeUrl(item.url);
     if(url){
       var src = el("a", "t-src", "원문 보기 ↗");
       src.href = url; src.target = "_blank"; src.rel = "noopener noreferrer";
+      src.addEventListener("click", function(ev){ ev.stopPropagation(); });
       actions.appendChild(src);
     }
     var impl = el("button", "impl-btn", "뮤즈에게 구현시키기");
     impl.type = "button";
-    impl.addEventListener("click", function(){ copyImplPrompt(item, impl); });
-    actions.appendChild(impl);
-
-    var toggle = el("button", "done-btn", done ? "완료됨 ✓ · 되돌리기" : "완료로 표시");
-    toggle.type = "button";
-    toggle.setAttribute("aria-pressed", done ? "true" : "false");
-    toggle.setAttribute("aria-label", item.title + (done ? " 완료 되돌리기" : " 완료로 표시"));
-    toggle.addEventListener("click", function(){
-      var key = String(item.id);
-      if(doneMap[key]) delete doneMap[key];
-      else doneMap[key] = true;
-      saveDoneMap();
-      renderThreads();
+    impl.addEventListener("click", function(ev){
+      ev.stopPropagation();
+      copyImplPrompt(item, impl);
     });
-    actions.appendChild(toggle);
-    card.appendChild(actions);
+    actions.appendChild(impl);
+    actions.appendChild(makeDoneBtn());
+    detail.appendChild(actions);
+    card.appendChild(detail);
+
+    function setExpanded(next){
+      expanded = next;
+      if(next) threadsExpanded[key] = true;
+      else delete threadsExpanded[key];
+      card.classList.toggle("expanded", next);
+      detail.hidden = !next;
+      expandBtn.textContent = next ? "접기 ▴" : "내용 보기 ▾";
+      expandBtn.setAttribute("aria-expanded", next ? "true" : "false");
+      expandBtn.setAttribute("aria-label", item.title + (next ? " 내용 접기" : " 내용 보기"));
+    }
+    expandBtn.addEventListener("click", function(ev){
+      ev.stopPropagation();
+      setExpanded(!expanded);
+    });
+    /* 카드 본문 클릭으로 펼침/접힘. 버튼·링크 클릭은 제외 */
+    card.addEventListener("click", function(ev){
+      if(ev.target.closest && ev.target.closest("button, a")) return;
+      setExpanded(!expanded);
+    });
     return card;
   }
 
