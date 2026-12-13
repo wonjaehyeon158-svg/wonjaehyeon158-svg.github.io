@@ -133,12 +133,6 @@
   .mini-head h2{font-size:15.5px;font-weight:800;margin:0;display:flex;align-items:center;gap:8px}
   .mini-head h2 svg{color:var(--teal);flex:none}
   .mini-head .meta{font-size:12px;color:var(--sub);white-space:nowrap}
-  .city-toggle{display:flex;gap:3px;background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:3px}
-  .city-toggle button{
-    border:0;background:transparent;border-radius:999px;min-height:34px;padding:0 14px;
-    font-size:13.5px;font-weight:700;color:var(--sub);transition:background .18s,color .18s;
-  }
-  .city-toggle button[aria-pressed="true"]{background:var(--teal);color:#fff}
   .weather-main{display:flex;align-items:center;gap:16px}
   .weather-ico{
     flex:none;width:58px;height:58px;border-radius:18px;background:var(--yellow-bg);
@@ -487,6 +481,7 @@
   <div class="tabs" id="appTabs" role="tablist" aria-label="탭">
     <button type="button" role="tab" id="tab-brief" aria-selected="true" aria-controls="panel-brief">아침 브리핑</button>
     <button type="button" role="tab" id="tab-links" aria-selected="false" aria-controls="panel-links">바로가기</button>
+    <button type="button" role="tab" id="tab-memory" aria-selected="false" aria-controls="panel-memory">추억</button>
   </div>
 
   <!-- ========== 아침 브리핑 탭 ========== -->
@@ -505,10 +500,7 @@
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19a4.5 4.5 0 0 0 .4-8.97A6 6 0 0 0 6.2 12 4 4 0 0 0 7 19Z"/></svg>
           오늘 날씨
         </h2>
-        <div class="city-toggle" role="group" aria-label="날씨 도시 선택">
-          <button type="button" id="city-nhatrang" aria-pressed="false">나트랑</button>
-          <button type="button" id="city-busan" aria-pressed="false">부산</button>
-        </div>
+        <span class="meta">부산</span>
       </div>
       <div id="weatherBody" aria-live="polite"></div>
     </div>
@@ -643,6 +635,11 @@
     </div>
   </section>
 
+  <!-- ========== 추억 탭 ========== -->
+  <section class="panel" id="panel-memory" role="tabpanel" aria-labelledby="tab-memory" hidden>
+    <div id="memoryGroups"></div>
+  </section>
+
   <!-- ========== 쓰레드 정리 화면 ========== -->
   <section id="panel-threads" aria-labelledby="threadsTitle" hidden>
     <div class="threads-top">
@@ -684,7 +681,7 @@
 
   /* ===== WEATHER: 매일 아침 Muse가 이 블록만 갈아끼움 =====
      date: 이 날씨가 기준인 날짜
-     도시키(nhatrang/busan): { code: Open-Meteo 날씨 코드, max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
+     busan: { code: Open-Meteo 날씨 코드, max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
     date: "2026-12-13",
@@ -716,11 +713,17 @@
       { name:"반도체 뉴스 + 이론", desc:"깊게 읽기 · 개념 사전 · 아카이브", url:"https://wonjaehyeon158-svg.github.io/semiconductor-news/", icon:"chip", tone:"coral" },
       { name:"유튜브 깊게 읽기", desc:"비디오머그 · 크랩 · 지식인사이드 · 14F", url:"https://wonjaehyeon158-svg.github.io/yutyubeu-gipge-ilggi/", icon:"play", tone:"coral" }
     ]},
-    { title:"일상 · 여행", items:[
+    { title:"일상", items:[
       { name:"고민 상담", desc:"고민 진단과 환경 처방", url:"https://muse.ai/s/gomin-sangdam-homhwamyeonyong-xdxf6vxyxkxhxexbxtxd/hDS8jaTfThQY9wC3a1CfUOlhGwquPuVdUsyMgrmczFo", icon:"heart", tone:"violet" },
-      { name:"냐짱 여행 일정", desc:"12/9–13 가족여행 일정표", url:"https://muse.ai/s/nyajjang-yeohaeng-xkxo6uzupk0xnm/xdOwGye7K0xi4tQmMCU8D70Q6f5dWtcg6E7EOtozMdo", icon:"plane", tone:"amber" },
-      { name:"냐짱 체크리스트", desc:"가족 공용 준비물 체크", url:"https://muse.ai/s/nyajjang-cekeuriseuteu-xov6uxjcxh0sjxs/KF0kbZRja8EMnWw1FtySvlhxuQFRB2DAJsLmYkKg3f0", icon:"check", tone:"amber" },
       { name:"원재현 설명서", desc:"노션에 정리한 나 사용법", url:"https://app.notion.com/p/40312d928ede818983bbe1c70fcc8e69?pvs=204", icon:"book", tone:"violet" }
+    ]}
+  ];
+
+  /* ---------- 추억 탭 (지난 여행 기록) ---------- */
+  var MEMORY_GROUPS = [
+    { title:"냐짱 가족여행", items:[
+      { name:"냐짱 여행 일정", desc:"12/9–13 가족여행 일정표", url:"https://muse.ai/s/nyajjang-yeohaeng-xkxo6uzupk0xnm/xdOwGye7K0xi4tQmMCU8D70Q6f5dWtcg6E7EOtozMdo", icon:"plane", tone:"amber" },
+      { name:"냐짱 체크리스트", desc:"가족 공용 준비물 체크", url:"https://muse.ai/s/nyajjang-cekeuriseuteu-xov6uxjcxh0sjxs/KF0kbZRja8EMnWw1FtySvlhxuQFRB2DAJsLmYkKg3f0", icon:"check", tone:"amber" }
     ]}
   ];
 
@@ -806,13 +809,8 @@
   }
 
   /* ---------- morning: weather (직접 가져오기 먼저, 실패하면 WEATHER 블록) ---------- */
-  var CITIES = {
-    nhatrang: { name:"나트랑", sub:"베트남 나트랑", lat:12.2388, lon:109.1967, tz:"Asia/Ho_Chi_Minh" },
-    busan:    { name:"부산",   sub:"부산",         lat:35.1796, lon:129.0756, tz:"Asia/Seoul" }
-  };
-  /* 여행 기간(12/12까지)은 나트랑, 그 뒤로는 부산이 기본 */
-  var weatherCity = dateKey(today) <= "2026-12-12" ? "nhatrang" : "busan";
-  var weatherCache = {};
+  var BUSAN = { name:"부산", sub:"부산", lat:35.1796, lon:129.0756, tz:"Asia/Seoul" };
+  var weatherCache = null;
   var weatherSeq = 0;
 
   function weatherInfo(code){
@@ -858,8 +856,8 @@
     return d ? (d.getMonth()+1) + "/" + d.getDate() + " 아침 기준" : "아침 기준";
   }
   /* data: 직접 가져온 Open-Meteo 응답 / baked: WEATHER 블록 값 (가져오기 실패 시) */
-  function renderWeather(cityKey, data, baked){
-    var city = CITIES[cityKey];
+  function renderWeather(data, baked){
+    var city = BUSAN;
     var cur = (!baked && data && data.current) || {};
     var daily = (!baked && data && data.daily) || {};
     var info = weatherInfo(baked ? baked.code : cur.weather_code);
@@ -907,11 +905,8 @@
     body.appendChild(stats);
   }
   function loadWeather(){
-    var cityKey = weatherCity;
-    var city = CITIES[cityKey];
-    $("city-nhatrang").setAttribute("aria-pressed", cityKey === "nhatrang" ? "true" : "false");
-    $("city-busan").setAttribute("aria-pressed", cityKey === "busan" ? "true" : "false");
-    if(weatherCache[cityKey]){ renderWeather(cityKey, weatherCache[cityKey]); return; }
+    var city = BUSAN;
+    if(weatherCache){ renderWeather(weatherCache); return; }
     var seq = ++weatherSeq;
     var body = $("weatherBody"); body.innerHTML = "";
     var box = el("div", "skeleton");
@@ -933,14 +928,14 @@
         return res.json();
       })
       .then(function(data){
-        weatherCache[cityKey] = data;
-        if(seq === weatherSeq && weatherCity === cityKey) renderWeather(cityKey, data);
+        weatherCache = data;
+        if(seq === weatherSeq) renderWeather(data);
       })
       .catch(function(){
-        if(seq !== weatherSeq || weatherCity !== cityKey) return;
-        var baked = WEATHER[cityKey];
+        if(seq !== weatherSeq) return;
+        var baked = WEATHER.busan;
         if(baked && typeof baked === "object"){
-          renderWeather(cityKey, null, baked);
+          renderWeather(null, baked);
           return;
         }
         body.innerHTML = "";
@@ -1302,6 +1297,16 @@
       sec.appendChild(grid); host.appendChild(sec);
     }
   }
+  function renderMemory(){
+    var host = $("memoryGroups"); host.innerHTML = "";
+    MEMORY_GROUPS.forEach(function(g){
+      var sec = el("div", "link-group");
+      sec.appendChild(el("h3", null, g.title));
+      var grid = el("div", "link-grid");
+      g.items.forEach(function(item){ grid.appendChild(linkCard(item, null)); });
+      sec.appendChild(grid); host.appendChild(sec);
+    });
+  }
 
 
   /* ---------- 쓰레드 정리 (threads.json) ---------- */
@@ -1372,6 +1377,7 @@
     $("appTabs").hidden = true;
     $("panel-brief").hidden = true;
     $("panel-links").hidden = true;
+    $("panel-memory").hidden = true;
     $("panel-threads").hidden = false;
     window.scrollTo({ top:0 });
     if(!threadsData && !threadsLoading) loadThreads();
@@ -1675,20 +1681,18 @@
 
   /* ---------- events ---------- */
   function switchTab(which){
-    var brief = which === "brief";
-    $("tab-brief").setAttribute("aria-selected", brief ? "true" : "false");
-    $("tab-links").setAttribute("aria-selected", brief ? "false" : "true");
-    $("panel-brief").hidden = !brief;
-    $("panel-links").hidden = brief;
+    ["brief", "links", "memory"].forEach(function(key){
+      $("tab-" + key).setAttribute("aria-selected", which === key ? "true" : "false");
+      $("panel-" + key).hidden = which !== key;
+    });
     window.scrollTo({ top:0, behavior:"smooth" });
   }
   $("threadsEntry").addEventListener("click", openThreads);
   $("threadsBack").addEventListener("click", closeThreads);
   $("tab-brief").addEventListener("click", function(){ switchTab("brief"); });
   $("tab-links").addEventListener("click", function(){ switchTab("links"); });
+  $("tab-memory").addEventListener("click", function(){ switchTab("memory"); });
   $("refreshBtn").addEventListener("click", loadBriefing);
-  $("city-nhatrang").addEventListener("click", function(){ weatherCity = "nhatrang"; loadWeather(); });
-  $("city-busan").addEventListener("click", function(){ weatherCity = "busan"; loadWeather(); });
 
   $("linkForm").addEventListener("submit", function(ev){
     ev.preventDefault();
@@ -1720,6 +1724,7 @@
   renderDeadlines();
   renderWidget();
   renderLinks();
+  renderMemory();
   loadBriefing();
 })();
 </script>
