@@ -673,11 +673,11 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-12": {
-      line: "나트랑 마지막 날이야. 이슬비에 비 올 확률 92%니까 우산 챙기고, 밤엔 귀국편 놓치지 않게 짐 미리 싸둬!",
+    "2026-12-13": {
+      line: "부산 돌아왔어. 흐리고 약한 비에 최고 13도니까 오늘은 집에서 푹 쉬면서 여행 피로 풀어!",
       items: [
-        { title: "자유 일정", note: "나트랑 마지막 날" },
-        { time: "밤", title: "공항 이동 · 귀국편 VN434", note: "12/13 00:25 깜라인 출발" }
+        { time: "06:25", title: "김해공항 도착 · 귀국", note: "VN434" },
+        { title: "휴식", note: "정해진 일정 없이 쉬는 날" }
       ]
     }
   };
@@ -687,8 +687,8 @@
      도시키(nhatrang/busan): { code: Open-Meteo 날씨 코드, max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-12",
-    nhatrang: { code: 53, max: 29.8, min: 25.0, rain: 92 }
+    date: "2026-12-13",
+    busan: { code: 61, max: 13, min: 9, rain: 80 }
   };
 
   var DEADLINES = [
@@ -810,8 +810,8 @@
     nhatrang: { name:"나트랑", sub:"베트남 나트랑", lat:12.2388, lon:109.1967, tz:"Asia/Ho_Chi_Minh" },
     busan:    { name:"부산",   sub:"부산",         lat:35.1796, lon:129.0756, tz:"Asia/Seoul" }
   };
-  /* 여행 기간(12/13까지)은 나트랑, 그 뒤로는 부산이 기본 */
-  var weatherCity = dateKey(today) <= "2026-12-13" ? "nhatrang" : "busan";
+  /* 여행 기간(12/12까지)은 나트랑, 그 뒤로는 부산이 기본 */
+  var weatherCity = dateKey(today) <= "2026-12-12" ? "nhatrang" : "busan";
   var weatherCache = {};
   var weatherSeq = 0;
 

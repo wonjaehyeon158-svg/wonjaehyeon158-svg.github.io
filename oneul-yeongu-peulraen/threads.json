@@ -1,7 +1,87 @@
 {
- "updated_at": "2026-12-12",
- "total": 464,
+ "updated_at": "2026-12-13",
+ "total": 472,
  "items": [
+  {
+   "id": "18041020970902220",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "CozyClay Desktop 업그레이드 후기",
+   "author": "cmore.dev",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@cmore.dev/post/Dg29A8Tj-l_",
+   "summary": "CozyClay Desktop의 느낌이 좋다는 짧은 후기다. 이전에 영상을 만들어 줄 때도 잘 만들었는데 이번엔 더 업그레이드됐다고 평가한다. 영상 중심 글이라 구체적인 기능 설명은 캡션에 없다."
+  },
+  {
+   "id": "18119231120141708",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "AI가 드러내는 일하는 습관의 차이",
+   "author": "hidden.gemgem",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@hidden.gemgem/post/Dg2y46-kqtQ",
+   "summary": "AI를 쓰는 방식에서 평소 업무 습관이 드러난다는 글이다. 답을 얻고 생각을 멈추는 사람과 그 답에서 다시 생각하는 사람, 판단을 맡기는 사람과 근거를 찾는 사람으로 갈린다고 본다. 아낀 시간만큼 더 시도하는 사람과 편해진 만큼 게을러지는 사람의 역량 차이가 AI로 더 벌어질 것이라는 주장이다."
+  },
+  {
+   "id": "17937445584423065",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "Aside에 피클·클로드 듀엣 추가 희망",
+   "author": "2books_1month",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@2books_1month/post/Dg2cyCUGOFQ",
+   "summary": "Aside 채널에 Grok Bot, Dots, Muse가 있는 것을 보고 피클이나 클로드 듀엣도 추가될 수 있는지 묻는 글이다. Muse에 Aside를 연결한 경험이 아주 좋았다고 덧붙인다."
+  },
+  {
+   "id": "17921236476496159",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "아스트라 6.3 Persistent 소개 이미지",
+   "author": "threewh_official",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@threewh_official/post/Dg2b4NJoN9c",
+   "summary": "아스트라 6.3의 Persistent 기능을 소개하는 이미지 중심 글이다. 캡션은 짧아서 자세한 내용은 이미지를 봐야 한다."
+  },
+  {
+   "id": "18065792396797433",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "GPT 6.3 사용 중 겪은 두 가지 문제",
+   "author": "syscall.rs",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@syscall.rs/post/Dg2I-GAkXf7",
+   "summary": "GPT 6.3을 쓰며 찾은 문제 두 가지를 정리한 글이다. 첫째, 삭제 승인·의존성 확인·프로세스 중단·원본 보존 검증까지 마쳤는데도 약 100GB 운영 DB의 비가역 삭제가 가드게일에 계속 걸린다. 둘째, 이미 로그인된 브라우저인데도 작업할 때마다 로그인 요청이 반복된다."
+  },
+  {
+   "id": "18341574262302772",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "에이전트 메일박스 오픈소스 공유",
+   "author": "iyen.io",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@iyen.io/post/Dg2BoPvE6CJ",
+   "summary": "이상한 것을 자꾸 만들지 말라는 농담과 함께, 굳이 하겠다면 참고하라며 agent-mailbox GitHub 저장소 링크를 공유한 글이다. 이미지 중심이라 자세한 설명은 저장소를 봐야 한다."
+  },
+  {
+   "id": "18125191061055624",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈 효율 기능 10가지 정리",
+   "author": "gwang.korea",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@gwang.korea/post/Dg12oYFkoIy",
+   "summary": "뮤즈의 효율적인 기능 10가지를 소개하는 글이다. 예약·반복 작업, 일정·메일·날씨·뉴스를 모은 아침 브리핑, 메일 검색·요약·답장 초안, 캘린더 등록과 충돌 확인이 앞부분에 나온다. 이어서 가격·쿠폰·특가 감시와 쇼핑·여행 비교 및 예약 준비까지 다룬다."
+  },
+  {
+   "id": "18655528063034623",
+   "type": "like",
+   "category": "AI·에이전트",
+   "title": "뮤즈 잘 쓰는 네 가지 원칙 전자책",
+   "author": "vibe.itji",
+   "date": "2026-12-12",
+   "url": "https://www.threads.com/@vibe.itji/post/Dg10JOBj-17",
+   "summary": "뮤즈를 잘 쓰는 비결로 원하는 결과물을 구체적으로 말하기, 재료 주기, 하지 말 것 정하기, 결과 확인하기 네 가지를 꼽는다. 돈이 나가거나 밖으로 나가는 일은 본인이 마지막 버튼을 눌러야 한다는 경계도 강조한다. 2026년 12월 12일 기준 내용을 담은 69페이지 전자책을 팔로우와 댓글로 나눠준다는 안내가 붙어 있다."
+  },
   {
    "id": "17965557432260220",
    "type": "like",
