@@ -1,0 +1,65 @@
+{
+  "updatedAt": "15:53",
+  "jobs": [
+    {
+      "title": "왜 계속 사용량 한도/안건 사용량 한도에 도달하는거야? 이거 그냥 제한 없애자",
+      "nodes": [
+        {
+          "label": "뮤즈",
+          "status": "waiting",
+          "activity": "작업 완료 확인 후 대기 중"
+        },
+        {
+          "label": "Paseo 에이전트",
+          "status": "done",
+          "activity": "idle 상태 · 작업 종료"
+        }
+      ]
+    },
+    {
+      "title": "회의실 디자인 개편 실행",
+      "nodes": [
+        {
+          "label": "뮤즈",
+          "status": "waiting",
+          "activity": "작업 완료 확인 후 대기 중"
+        },
+        {
+          "label": "Paseo 에이전트",
+          "status": "done",
+          "activity": "closed 상태 · 작업 종료"
+        }
+      ]
+    },
+    {
+      "title": "AIGIT 디자인 전체 이식 실행",
+      "nodes": [
+        {
+          "label": "뮤즈",
+          "status": "waiting",
+          "activity": "작업 완료 확인 후 대기 중"
+        },
+        {
+          "label": "Paseo 에이전트",
+          "status": "done",
+          "activity": "closed 상태 · 작업 종료"
+        }
+      ]
+    },
+    {
+      "title": "AIGIT 디자인 전체 이식 명령",
+      "nodes": [
+        {
+          "label": "뮤즈",
+          "status": "waiting",
+          "activity": "작업 완료 확인 후 대기 중"
+        },
+        {
+          "label": "Paseo 에이전트",
+          "status": "done",
+          "activity": "closed 상태 · 작업 종료"
+        }
+      ]
+    }
+  ]
+}
