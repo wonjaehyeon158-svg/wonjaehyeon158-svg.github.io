@@ -1,5 +1,5 @@
 {
-  "updatedAt": "16:12",
+  "updatedAt": "16:14",
   "jobs": [
     {
       "title": "왜 계속 사용량 한도/안건 사용량 한도에 도달하는거야? 이거 그냥 제한 없애자",
@@ -13,7 +13,7 @@
         {
           "label": "Paseo 에이전트",
           "status": "running",
-          "activity": "검증 실패 처리 방식과 오프라인 템플릿 경로 확인 중"
+          "activity": "기존 회의 이어받기 가능 여부와 저장된 메시지 필드(msg_kind, research_stage) 확인 중"
         }
       ]
     },
@@ -61,7 +61,7 @@
         {
           "label": "Paseo 에이전트",
           "status": "done",
-          "activity": "클라우드 DB 무응답 원인 확인"
+          "activity": "클라우드 Supabase DB 무응답으로 대화 표시 복구 불가 보고"
         }
       ]
     }
