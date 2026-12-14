@@ -1,8 +1,9 @@
 {
-  "updatedAt": "15:53",
+  "updatedAt": "15:59",
   "jobs": [
     {
       "title": "왜 계속 사용량 한도/안건 사용량 한도에 도달하는거야? 이거 그냥 제한 없애자",
+      "stage": "완료",
       "nodes": [
         {
           "label": "뮤즈",
@@ -12,12 +13,13 @@
         {
           "label": "Paseo 에이전트",
           "status": "done",
-          "activity": "idle 상태 · 작업 종료"
+          "activity": "연구비서실 서버 재시작·cloud-hq 배포 완료 확인"
         }
       ]
     },
     {
       "title": "회의실 디자인 개편 실행",
+      "stage": "대기",
       "nodes": [
         {
           "label": "뮤즈",
@@ -27,12 +29,13 @@
         {
           "label": "Paseo 에이전트",
           "status": "done",
-          "activity": "closed 상태 · 작업 종료"
+          "activity": "클라우드 DB 무응답으로 대화 표시 복구 못 함"
         }
       ]
     },
     {
       "title": "AIGIT 디자인 전체 이식 실행",
+      "stage": "완료",
       "nodes": [
         {
           "label": "뮤즈",
@@ -42,12 +45,13 @@
         {
           "label": "Paseo 에이전트",
           "status": "done",
-          "activity": "closed 상태 · 작업 종료"
+          "activity": "회의실 디자인 개편·운영 배포 완료"
         }
       ]
     },
     {
       "title": "AIGIT 디자인 전체 이식 명령",
+      "stage": "완료",
       "nodes": [
         {
           "label": "뮤즈",
@@ -57,7 +61,7 @@
         {
           "label": "Paseo 에이전트",
           "status": "done",
-          "activity": "closed 상태 · 작업 종료"
+          "activity": "AIGIT 디자인 수치 확인 완료"
         }
       ]
     }
