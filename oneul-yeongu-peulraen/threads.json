@@ -1,7 +1,67 @@
 {
-  "updated_at": "2026-12-15",
-  "total": 499,
+  "updated_at": "2026-12-16",
+  "total": 505,
   "items": [
+    {
+      "id": "17876775303644210",
+      "type": "like",
+      "category": "커피",
+      "title": "강릉에서 진짜 맛있는 커피집 찾기",
+      "author": "sukyoung591",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@sukyoung591/post/Dg-J1RDlJ7g",
+      "summary": "강릉이 커피로 알려진 도시라는 전제로, 아르바이트 중심 매장이 아닌 제대로 된 커피 맛집을 추천해 달라는 글이다. 구체적인 가게 이름은 본문에 없고, 댓글로 추천을 모으는 질문형 게시물이다."
+    },
+    {
+      "id": "18106955204642887",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "클로드 코드 창작자의 앱 제작법 3가지",
+      "author": "hi.claude0",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@hi.claude0/post/Dg-ECYAAdif",
+      "summary": "이미지 7장 캐러셀로, 클로드 코드를 만든 사람이 앱을 만드는 방법 중 왕초보가 볼 만한 세 가지만 골랐다고 소개한다. 구체적인 방법은 이미지 안에 있어 캡션만으로는 확인할 수 없다."
+    },
+    {
+      "id": "18135025078828683",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "AI 비서 고를 때 MCP 확장성 보기",
+      "author": "soo_sang_han",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@soo_sang_han/post/Dg-C22Yk1C4",
+      "summary": "여러 AI 비서 서비스를 직접 써본 뒤, 대부분은 MCP 연결이 가능했지만 하나는 되지 않았다고 정리한 글이다. 핵심 주장은 비서를 고를 때 기능 목록보다 사용자가 자기 업무에 맞는 도구를 붙일 수 있는 확장성을 봐야 한다는 것이다. 연결이 닫혀 있으면 제공사가 허용한 범위 안에서만 일하게 된다는 점을 강조한다."
+    },
+    {
+      "id": "18027831863712219",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "뮤즈와 드라이브 문서로 일정 관리하기",
+      "author": "kimsiseon",
+      "date": "2026-12-14",
+      "url": "https://www.threads.com/@kimsiseon/post/Dg9e9vMo2t1",
+      "summary": "구글 드라이브 폴더 하나만 연결하고 월별 일정 문서를 원본으로 삼는 뮤즈 활용법이다. 일정과 하루 메모를 편하게 말하면 문서에 날짜별로 기록하게 하고, 일정 확인도 반드시 그 문서를 기준으로 하게 한다는 팁을 담았다. AI 쪽에 문제가 생겨도 문서 원본은 그대로 남는다는 점을 장점으로 든다."
+    },
+    {
+      "id": "18129757801929766",
+      "type": "like",
+      "category": "기타",
+      "title": "xQc 관련 이미지 게시물",
+      "author": "bellman.pub",
+      "date": "2026-12-14",
+      "url": "https://www.threads.com/@bellman.pub/post/Dg7AWr0kuN5",
+      "summary": "짧은 캡션과 이미지 위주의 글이다. xQc와 관련해 무언가를 해봤다는 반응만 적혀 있어, 구체적인 내용은 이미지를 봐야 확인할 수 있다."
+    },
+    {
+      "id": "18145202077698613",
+      "type": "like",
+      "category": "취업·커리어",
+      "title": "졸업반 학생들의 생각을 담은 이미지",
+      "author": "rabbitgumi_movie",
+      "date": "2026-12-13",
+      "url": "https://www.threads.com/@rabbitgumi_movie/post/Dg60tf8I68a",
+      "summary": "인스타그램에서 본 대학교 졸업반 학생들의 생각을 공유한 이미지 게시물이다. 구체적인 문구는 이미지 안에 있어 캡션만으로는 내용을 확인할 수 없고, 공감 반응이 많은 편이다."
+    },
     {
       "id": "18176731606461708",
       "type": "like",
