@@ -1,1 +1,38 @@
-{"app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/", "city": "부산", "date": "2026-12-16", "date_label_en": "WED · DEC 16", "date_label_ko": "12월 16일 수요일", "next_deadline": {"d_day": 1, "date": "2026-12-17", "title": "PSK-이녹스 웨비나"}, "one_liner": "비 오는 수요일, 최고 11도야. 우산 챙기고 11시 10분 장비 점검만 놓치지 않으면 오늘은 차분히 가자!", "schedule": [{"time": "아침", "title": "회의실 새 질문 실폰 확인"}, {"time": "10:00–17:00", "title": "연구실 필수 근무"}, {"time": "11:10–12:10", "title": "MSTECH 장비 무상 점검 방문"}], "weather": {"condition": "비", "rain_probability": 98, "temp_max": 11, "temp_min": 7, "temp_now": 8}}
+{
+  "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
+  "city": "부산",
+  "date": "2026-12-17",
+  "date_label_en": "THU · DEC 17",
+  "date_label_ko": "12월 17일 목요일",
+  "next_deadline": {
+    "d_day": 0,
+    "date": "2026-12-17",
+    "title": "PSK-이녹스 웨비나"
+  },
+  "one_liner": "이슬비 내리는 목요일, 최고 11도야. 우산 챙기고 해영 점심이랑 12시 30분 수상식만 잘 챙기면 오늘은 든든해!",
+  "schedule": [
+    {
+      "time": "아침",
+      "title": "Muse×Dot 자동 답장 다시 켤지 결정"
+    },
+    {
+      "time": "10:00–17:00",
+      "title": "연구실 필수 근무"
+    },
+    {
+      "time": "점심",
+      "title": "해영과 점심 약속"
+    },
+    {
+      "time": "12:30",
+      "title": "BK21 포스터 우수상 수상식"
+    }
+  ],
+  "weather": {
+    "condition": "이슬비",
+    "rain_probability": 97,
+    "temp_max": 11,
+    "temp_min": 4,
+    "temp_now": 7
+  }
+}

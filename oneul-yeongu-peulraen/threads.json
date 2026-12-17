@@ -1,7 +1,97 @@
 {
-  "updated_at": "2026-12-16",
-  "total": 505,
+  "updated_at": "2026-12-17",
+  "total": 514,
   "items": [
+    {
+      "id": "18143537206729331",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "Aside MCP로 GPT와 Muse 잇기",
+      "author": "rudxor974",
+      "date": "2026-12-16",
+      "url": "https://www.threads.com/@rudxor974/post/DhBxX8Mj8p-",
+      "summary": "쓰레드 글 수집부터 사실 확인, 초안 작성까지 자동화한 경험을 공유한다. GPT와 Muse를 컴퓨터 사용 기능으로 연결하면 마우스를 빼앗겨 본인 작업이 막히는 문제가 있었고, Aside MCP를 중간에 두는 구조로 바꿔 해결했다고 한다. 그 결과 GPT 하나로 브라우저 제어와 Muse와의 통신까지 가능해졌다는 내용이다."
+    },
+    {
+      "id": "18137460866486926",
+      "type": "like",
+      "category": "취업·커리어",
+      "title": "대학원은 노력보다 결과 보여주기",
+      "author": "gloglow_1",
+      "date": "2026-12-16",
+      "url": "https://www.threads.com/@gloglow_1/post/DhBwsMVALPo",
+      "summary": "대학원에서는 얼마나 고생했는지보다 손에 든 결과가 평가 기준이라는 주장이다. 데이터도 보기 좋게 가공해야 하며, 주간 보고서·중간 공유·실행 전 확인 세 가지를 실천하면 과정을 잘 드러낼 수 있다고 제안한다. 노력은 기본값이고, 잘 보여주는 능력이 실력이라는 메시지다."
+    },
+    {
+      "id": "18148150456608739",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "구글 작업은 Gemini에 몰아주기",
+      "author": "myworkmytomorrow",
+      "date": "2026-12-16",
+      "url": "https://www.threads.com/@myworkmytomorrow/post/DhA5eCeEent",
+      "summary": "구글 관련 업무를 Gemini에 집중시킨 활용 사례다. 통화 녹음을 드라이브에 동기화해 전사·요약·정리와 캘린더 등록까지 맡기고, 필요하면 전화나 메시지 업무도 위임한다고 소개한다."
+    },
+    {
+      "id": "18253731577309811",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "새 모델에 맞게 AGENTS.md 다듬기",
+      "author": "bluenyx",
+      "date": "2026-12-16",
+      "url": "https://www.threads.com/@bluenyx/post/DhARppAI3H1",
+      "summary": "최신 Astra 모델 출시 이후 AGENTS.md를 손보지 않은 사람을 위한 개선 프롬프트를 공유하는 글이다. 실행 모델과 서브 에이전트 모델 등급, diff 제안을 받아들이는 승인 문구까지 구체적으로 안내한다. 프롬프트 본문은 댓글 쪽에 이어진다."
+    },
+    {
+      "id": "18104675510412610",
+      "type": "like",
+      "category": "자기계발",
+      "title": "AI 구독료·고정지출 줄이는 5가지",
+      "author": "jialy_log",
+      "date": "2026-12-16",
+      "url": "https://www.threads.com/@jialy_log/post/DhAM5oxk3LF",
+      "summary": "AI 비용을 월 90만원 쓰는 1인 사업가의 고정지출 절감법 다섯 가지다. 사업자번호를 세금 정보에 넣으면 부가세 10%가 빠지고, 해외결제 수수료가 낮은 카드로 달러 결제를 하면 연간 차이가 크다고 한다. 통신비 캐시백 카드, 교통비 환급 제도, 소상공인 바우처 25만원 신청도 챙길 항목으로 든다."
+    },
+    {
+      "id": "17943039408421087",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "Aside로 레퍼런스 모으기",
+      "author": "woongfilm_",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@woongfilm_/post/Dg_8jOaDVo9",
+      "summary": "영상 제작자가 Aside로 레퍼런스를 수집하는 방식이 편하다고 소개하는 짧은 영상 글이다. 조감독 시절 일일이 찾아 받던 작업과 비교하며 효율을 강조한다."
+    },
+    {
+      "id": "17920186899557360",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "구독 AI들을 한곳에 모은 프로그램",
+      "author": "clari1915",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@clari1915/post/Dg_4nw8kgo5",
+      "summary": "구독 중인 여러 AI를 한 프로그램에서 쓰려고 직접 만든 도구를 소개한다. 목표 수준의 약 80%까지 다듬었고 드라이브 연동과 컴퓨터 사용 기능도 넣었다고 한다. 혼자 쓰려던 프로젝트가 점점 커지고 있다는 근황이다."
+    },
+    {
+      "id": "18128184133927293",
+      "type": "like",
+      "category": "자기계발",
+      "title": "조직 변화 속에서 성장하기",
+      "author": "lucascheon",
+      "date": "2026-12-15",
+      "url": "https://www.threads.com/@lucascheon/post/Dg_ltAyIJM1",
+      "summary": "사업의 큰 방향은 같아도 조직 개편이 반복되며 역할이 바뀐 경험을 돌아보는 글이다. 개발자 출신으로 PM 일이 어색했지만 변화에 맞춰 일하는 방식을 고치는 과정에서 빠르게 성장했다고 말한다. 편안함보다 적응의 굳은살을 믿는다는 태도를 전한다."
+    },
+    {
+      "id": "18130553549484252",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "아침 브리핑 영수증 프린터 만들기",
+      "author": "agreatidea",
+      "date": "2026-12-14",
+      "url": "https://www.threads.com/@agreatidea/post/Dg9T8t0n_zC",
+      "summary": "집 NAS에 중고 영수증 프린터를 연결해 매일 아침 날씨와 일정을 출력하는 시스템을 만든 사례다. 오랫동안 머릿속에만 있던 프로젝트를 AI 덕분에 실행했고, 이틀 만에 관련 프로젝트가 다섯 개로 늘었다고 한다. 영상과 이미지가 함께 있는 글이다."
+    },
     {
       "id": "17876775303644210",
       "type": "like",
