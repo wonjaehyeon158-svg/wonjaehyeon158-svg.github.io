@@ -444,6 +444,8 @@
   html[data-hatch-size="watch_round"] .widget ul{display:none}
   html[data-hatch-size="small"] .widget .w-dday,html[data-hatch-size="watch"] .widget .w-dday,
   html[data-hatch-size="watch_round"] .widget .w-dday{font-size:26px;line-height:30px}
+  html[data-hatch-size="small"] .widget .w-title,html[data-hatch-size="watch"] .widget .w-title,
+  html[data-hatch-size="watch_round"] .widget .w-title{white-space:normal;overflow:visible;text-overflow:clip}
   html[data-hatch-size="large"] .widget .w-dday{font-size:46px;line-height:52px}
   html[data-hatch-size="large"] .widget .w-title{font-size:17px;line-height:24px}
 </style>
@@ -670,13 +672,12 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-17": {
-      line: "이슬비 내리는 목요일, 최고 11도야. 우산 챙기고 해영 점심이랑 12시 30분 수상식만 잘 챙기면 오늘은 든든해!",
+    "2026-12-18": {
+      line: "흐린 금요일, 최고 9도에 비 소식은 없어. 랩미팅이랑 오늘 마감인 만족도 조사만 챙기면 주말이 코앞이야!",
       items: [
-        { time: "아침", title: "Muse×Dot 자동 답장 다시 켤지 결정", note: "밤사이 파일럿 대화가 종료됐고 자동 답장 hook은 꺼진 상태야. 계속 켜둘지 정하기" },
+        { time: "아침", title: "Margin v17 배포 승인 확인", note: "밤사이 Margin 자동 논문 분석 작업 결과: 대화방 운영 반영은 됐지만 Margin v17은 Sites 배포 승인 대기 중이야. Paseo 터미널에서 'Margin v17 배포 승인' Allow를 누르고, Dot에게 상시 자동 분석 허락 문구를 직접 전해줘" },
         { time: "10:00–17:00", title: "연구실 필수 근무" },
-        { time: "점심", title: "해영과 점심 약속", note: "상담받고 싶어 한다고 했어. 12:30 수상식 이후로 잡혀 있어 시간 조정 연락은 필요 없어" },
-        { time: "12:30", title: "BK21 포스터 우수상 수상식", note: "제7공학관 7415호, 수상자 참석 필요. 미참석 시 대리수상자가 참석해야 해" }
+        { time: "오늘", title: "랩미팅", note: "PPT 문헌 그림 배치는 확정됐어. 실제 PPT 편집 완료 여부는 아직 확인이 필요해" }
       ]
     }
   };
@@ -686,12 +687,11 @@
      busan: { code: Open-Meteo 날씨 코드, max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-17",
-    busan: { code: 53, max: 11, min: 4, rain: 97 }
+    date: "2026-12-18",
+    busan: { code: 3, max: 9, min: 2, rain: 0 }
   };
 
   var DEADLINES = [
-    { date:"2026-12-17", title:"PSK-이녹스 웨비나", note:"웨비나 참석" },
     { date:"2026-12-18", title:"BK21 대학원 만족도 조사", note:"조사 응답 마감" },
     { date:"2026-12-20", title:"BK21 핵심역량 진단", note:"진단 응답 마감" }
   ];
