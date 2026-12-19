@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-18",
-  "total": 520,
+  "updated_at": "2026-12-19",
+  "total": 524,
   "items": [
+    {
+      "id": "18239336281325515",
+      "type": "like",
+      "category": "기타",
+      "title": "김수환 연기 영상 보고 웃은 후기",
+      "author": "only___t1",
+      "date": "2026-12-18",
+      "url": "https://www.threads.com/@only___t1/post/DhFgwAZEXCQ",
+      "summary": "영상 위주의 가벼운 후기 글이다. 김수환의 연기가 예상보다 웃겨서 치킨을 먹다가 체할 뻔했다는 반응을 담고 있다. 자세한 정보보다는 그날의 웃긴 장면을 공유하는 밈성 게시물에 가깝다."
+    },
+    {
+      "id": "17998503765051537",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "Claude Code 작업 중 실시간 대화 추가",
+      "author": "choi.openai",
+      "date": "2026-12-18",
+      "url": "https://www.threads.com/@choi.openai/post/DhFb6r5ipuE",
+      "summary": "Claude Code 데스크톱 앱에 작업이 진행되는 동안에도 대화할 수 있는 기능이 생겼다는 소식이다. 긴 코딩 작업을 중단하지 않고 진행 상황을 묻거나 추가 요청을 보낼 수 있다. 에이전트에게 맡기고 기다리는 방식에서 작업 중 협업하는 방식으로 바뀌는 흐름을 짚는다. 최신 데스크톱 앱 업데이트가 필요하다고 한다."
+    },
+    {
+      "id": "17932675491430839",
+      "type": "like",
+      "category": "쇼핑·템",
+      "title": "나라별 VPN 설정으로 싸게 사는 팁",
+      "author": "keemdhk",
+      "date": "2026-12-18",
+      "url": "https://www.threads.com/@keemdhk/post/DhFVkW0GP7X",
+      "summary": "VPN 접속 국가를 바꾸면 서비스 가격이 달라질 수 있다는 목록형 팁이다. 예로 아르헨티나·튀르키예는 구독·스트리밍, 태국은 호텔, 인도 항공권, 말레이시아 앱 내 결제, 남아공 게임, 에콰도르 여행 할인, 파키스탄 전자책 등을 든다. 실제 가격과 약관 허용 여부는 결제 전에 따로 확인해야 한다."
+    },
+    {
+      "id": "18123842494966817",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "멀티 에이전트 팀 구축 자료 추천",
+      "author": "jong_bob1",
+      "date": "2026-12-18",
+      "url": "https://www.threads.com/@jong_bob1/post/DhFTGjdI0LR",
+      "summary": "토론만 하는 에이전트 회의실은 토큰 낭비가 될 수 있다는 문제의식에서 출발한다. Turing Post Korea가 멀티 AI 에이전트 팀 구성법을 무료로 공개했고 관련 연구 18개를 요약했다는 소개다. 댓글 링크를 AI에게 주고 작업에 맞는 팀 구조를 설계해 보라는 제안이다."
+    },
     {
       "id": "18138138766665315",
       "type": "like",
