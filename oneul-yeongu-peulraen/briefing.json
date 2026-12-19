@@ -1,26 +1,30 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-19",
-  "date_label_en": "SAT · DEC 19",
-  "date_label_ko": "12월 19일 토요일",
+  "date": "2026-12-20",
+  "date_label_en": "SUN · DEC 20",
+  "date_label_ko": "12월 20일 일요일",
   "next_deadline": {
-    "d_day": 1,
+    "d_day": 0,
     "date": "2026-12-20",
     "title": "BK21 핵심역량 진단"
   },
-  "one_liner": "흐린 토요일, 최고 8도에 비 소식은 거의 없어. 내일 BK21 핵심역량 진단 마감만 기억하고 오늘은 천천히 쉬어.",
+  "one_liner": "약한 비 오는 일요일, 최고 6도에 강수확률 99%야. BK21 핵심역량 진단 오늘 마감만 챙기고 나머지는 천천히 쉬어.",
   "schedule": [
     {
       "time": "오늘",
       "title": "Margin v21 배포 여부 결정"
+    },
+    {
+      "time": "밤사이",
+      "title": "Astra 실험 설계 작업 진행 중"
     }
   ],
   "weather": {
-    "condition": "흐림",
-    "rain_probability": 2,
-    "temp_max": 8,
-    "temp_min": 1,
+    "condition": "약한 비",
+    "rain_probability": 99,
+    "temp_max": 6,
+    "temp_min": 2,
     "temp_now": 2
   }
 }
