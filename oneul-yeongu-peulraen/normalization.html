@@ -1,0 +1,30 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>삶 정상화 — 게으름 진단 · 주간 점수</title>
+<style>body{margin:0;background:#FAF7F0;color:#1A1A1A;font-family:Pretendard,-apple-system,sans-serif}main{max-width:520px;margin:0 auto;padding:20px 14px 40px}h1{color:#0E4F4A;font-size:22px}.card{background:#fff;border:1px solid #E8E2D6;border-radius:18px;padding:14px;margin-bottom:10px}h2{color:#0E4F4A;font-size:16px;margin:0 0 8px}button{background:#0E4F4A;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700}button.alt{background:#fff;color:#0E4F4A;border:1px solid #0E4F4A}label{display:block;padding:6px 0}.rx{background:#FFF7D6;border-radius:12px;padding:10px 12px}.score{font-size:32px;font-weight:800;color:#0E4F4A}small{color:#6B7280}</style></head>
+<body><main><h1>삶 정상화</h1>
+<section class="card"><h2>3번 · 게으름 진단</h2><p><small>의지가 아니라 원인을 먼저 봐요. 오늘 상태에 가까운 걸 골라주세요.</small></p>
+<div id="q"></div><button id="diag">진단하기</button><div id="out" style="margin-top:10px"></div></section>
+<section class="card"><h2>10번 · 주간 정상화 점수</h2><p><small>운동·수면·연구·회고, 하루에 한 번만 체크해요. 일요일 저녁에 한 주 점수를 봐요.</small></p>
+<div id="today"></div><div class="score" id="score">-</div><div id="week"></div></section>
+</main><script>
+const Q=[["몸이 무겁고 졸려요","fatigue"],["해야 할 게 머릿속에서 맴돌아 불안해요","anxiety"],["폰·침대·책상 환경이 계속 끌어당겨요","environment"],["잠을 못 자서 집중이 안 돼요","fatigue"],["실패할까 봐 시작이 무서워요","anxiety"],["할 일은 아는데 손이 안 가요","environment"]];
+document.getElementById('q').innerHTML=Q.map((x,i)=>`<label><input type="checkbox" value="${x[1]}"> ${x[0]}</label>`).join('');
+const RX={fatigue:["피로형","오늘은 회복이 먼저예요. 운동은 10분 걷기까지만, 취침 시간을 먼저 고정하세요. 환경 처방: 침대 옆 폰 충전기 치우고 조명 낮추기."],
+anxiety:["불안형","큰 일을 5분 첫 단계로 쪼개세요. 환경 처방: 할 일 하나만 종이에 적고 나머지는 시야에서 치우기."],
+environment:["환경형","의지로 버티지 말고 환경을 바꾸세요. 환경 처방: 폰 다른 방, 운동복·신발 현관에 꺼내두기, 책상 위 한 가지만 남기기."]};
+document.getElementById('diag').onclick=()=>{const c={fatigue:0,anxiety:0,environment:0};document.querySelectorAll('#q input:checked').forEach(x=>c[x.value]++);
+const k=Object.entries(c).sort((a,b)=>b[1]-a[1])[0];const out=document.getElementById('out');
+if(!k[1]){out.innerHTML='<div class="rx">하나 이상 골라주세요.</div>';return}
+out.innerHTML=`<div class="rx"><b>${RX[k[0]][0]}</b><br>${RX[k[0]][1]}</div>`;
+localStorage.setItem('norm-diag',JSON.stringify({date:new Date().toISOString().slice(0,10),type:k[0]}));};
+const ITEMS=[["exercise","운동"],["sleep","수면"],["research","연구"],["review","회고"]];
+const key=()=> 'norm-'+new Date().toISOString().slice(0,10);
+function load(){try{return JSON.parse(localStorage.getItem(key()))||{}}catch(e){return{}}}
+function render(){const d=load();document.getElementById('today').innerHTML=ITEMS.map(([k,n])=>`<label><input type="checkbox" data-k="${k}" ${d[k]?'checked':''}> ${n}</label>`).join('');
+document.querySelectorAll('#today input').forEach(x=>x.onchange=()=>{const v=load();v[x.dataset.k]=x.checked;localStorage.setItem(key(),JSON.stringify(v));render()});
+let total=0,days=0;for(let i=0;i<7;i++){const dt=new Date();dt.setDate(dt.getDate()-i);const kk='norm-'+dt.toISOString().slice(0,10);
+try{const v=JSON.parse(localStorage.getItem(kk));if(v){days++;total+=ITEMS.filter(([k])=>v[k]).length}}catch(e){}}
+document.getElementById('score').textContent=days?Math.round(total/(days*4)*100)+'점':'-';
+document.getElementById('week').innerHTML=`<small>최근 ${days}일 기록 · ${total}/${days*4} 체크${new Date().getDay()===0?' · 오늘은 일요일, 한 주를 돌아보는 날이에요.':''}</small>`;}
+render();
+</script></body></html>
