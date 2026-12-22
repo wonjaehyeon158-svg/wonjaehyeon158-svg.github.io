@@ -1,26 +1,22 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-22",
-  "date_label_en": "TUE · DEC 22",
-  "date_label_ko": "12월 22일 화요일",
+  "date": "2026-12-23",
+  "date_label_en": "WED · DEC 23",
+  "date_label_ko": "12월 23일 수요일",
   "next_deadline": null,
-  "one_liner": "흐리고 쌀쌀한 화요일이야, 최고 8도에 비 걱정은 없어. 연구실 근무하면서 어젯밤 배포된 대시보드만 폰으로 한 번 확인해줘.",
+  "one_liner": "흐리고 쌀쌀한 수요일이야, 최고 8도에 비 걱정은 없어. 연구실 근무만 있는 날이니 따뜻하게 입고 천천히 시작해.",
   "schedule": [
     {
       "time": "10:00–17:00",
       "title": "연구실 필수 근무"
-    },
-    {
-      "time": "오늘",
-      "title": "어젯밤 배포된 설계팀 대시보드 폰으로 확인"
     }
   ],
   "weather": {
     "condition": "흐림",
     "rain_probability": 0,
     "temp_max": 8,
-    "temp_min": 0,
-    "temp_now": 1
+    "temp_min": 2,
+    "temp_now": 3
   }
 }
