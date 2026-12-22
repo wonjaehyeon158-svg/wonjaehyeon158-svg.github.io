@@ -1,15 +1,11 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-21",
-  "date_label_en": "MON · DEC 21",
-  "date_label_ko": "12월 21일 월요일",
-  "next_deadline": {
-    "d_day": 0,
-    "date": "2026-12-21",
-    "title": "Google One Basic 취소 확인"
-  },
-  "one_liner": "맑고 쌀쌀한 월요일이야, 최고 9도에 비 걱정은 없어. 연구실 근무에 Dot 커넥터 새로고침이랑 Basic 구독 취소 확인만 챙기면 돼.",
+  "date": "2026-12-22",
+  "date_label_en": "TUE · DEC 22",
+  "date_label_ko": "12월 22일 화요일",
+  "next_deadline": null,
+  "one_liner": "흐리고 쌀쌀한 화요일이야, 최고 8도에 비 걱정은 없어. 연구실 근무하면서 어젯밤 배포된 대시보드만 폰으로 한 번 확인해줘.",
   "schedule": [
     {
       "time": "10:00–17:00",
@@ -17,18 +13,14 @@
     },
     {
       "time": "오늘",
-      "title": "ChatGPT에서 Dot 커넥터 새로고침"
-    },
-    {
-      "time": "오늘",
-      "title": "Google One Basic 100GB 중복 구독 취소 확인"
+      "title": "어젯밤 배포된 설계팀 대시보드 폰으로 확인"
     }
   ],
   "weather": {
-    "condition": "맑음",
+    "condition": "흐림",
     "rain_probability": 0,
-    "temp_max": 9,
+    "temp_max": 8,
     "temp_min": 0,
-    "temp_now": 3
+    "temp_now": 1
   }
 }

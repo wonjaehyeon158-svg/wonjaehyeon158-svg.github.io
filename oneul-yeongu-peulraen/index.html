@@ -447,7 +447,9 @@
   html[data-hatch-size="small"] .widget .w-title,html[data-hatch-size="watch"] .widget .w-title,
   html[data-hatch-size="watch_round"] .widget .w-title{white-space:normal;overflow:visible;text-overflow:clip}
   html[data-hatch-size="large"] .widget .w-dday{font-size:46px;line-height:52px}
-  html[data-hatch-size="large"] .widget .w-title{font-size:17px;line-height:24px}
+  html[data-hatch-size="large"] .widget .w-title{font-size:17px;line-height:24px;white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  html[data-hatch-size="small"] .widget .w-eyebrow,html[data-hatch-size="watch"] .widget .w-eyebrow,
+  html[data-hatch-size="watch_round"] .widget .w-eyebrow{letter-spacing:0}
 </style>
 </head>
 <body>
@@ -672,12 +674,11 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-21": {
-      line: "맑고 쌀쌀한 월요일이야, 최고 9도에 비 걱정은 없어. 연구실 근무에 Dot 커넥터 새로고침이랑 Basic 구독 취소 확인만 챙기면 돼.",
+    "2026-12-22": {
+      line: "흐리고 쌀쌀한 화요일이야, 최고 8도에 비 걱정은 없어. 연구실 근무하면서 어젯밤 배포된 대시보드만 폰으로 한 번 확인해줘.",
       items: [
         { time: "10:00–17:00", title: "연구실 필수 근무" },
-        { time: "오늘", title: "ChatGPT에서 Dot 커넥터 새로고침", note: "새 도구 3개 보이게" },
-        { time: "오늘", title: "Google One Basic 100GB 중복 구독 취소 확인", note: "12/21까지 안내받음" }
+        { time: "오늘", title: "어젯밤 배포된 설계팀 대시보드 폰으로 확인", note: "매트릭스 클릭·리포팅 전환·보고서 다운로드" }
       ]
     }
   };
@@ -687,8 +688,8 @@
      busan: { code: Open-Meteo 날씨 코드, now: 현재 기온(선택), max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-21",
-    busan: { code: 0, now: 3, max: 9, min: 0, rain: 0 }
+    date: "2026-12-22",
+    busan: { code: 3, now: 1, max: 8, min: 0, rain: 0 }
   };
 
   var DEADLINES = [
