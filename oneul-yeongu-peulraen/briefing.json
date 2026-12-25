@@ -1,22 +1,17 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-24",
-  "date_label_en": "THU · DEC 24",
-  "date_label_ko": "12월 24일 목요일",
+  "date": "2026-12-25",
+  "date_label_en": "FRI · DEC 25",
+  "date_label_ko": "12월 25일 금요일",
   "next_deadline": null,
-  "one_liner": "흐린 크리스마스이브 목요일이야, 최고 13도에 비 확률은 28%야. 연구실 근무만 있는 날이니 따뜻하게 입고 저녁은 가볍게 즐겨.",
-  "schedule": [
-    {
-      "time": "10:00–17:00",
-      "title": "연구실 필수 근무"
-    }
-  ],
+  "one_liner": "메리 크리스마스야, 부산은 이슬비 예보에 최고 8도·최저 -3도로 쌀쌀해. 정해진 일정은 없으니 우산 챙기고 따뜻하게 쉬어.",
+  "schedule": [],
   "weather": {
-    "condition": "흐림",
-    "rain_probability": 28,
-    "temp_max": 13,
-    "temp_min": 3,
-    "temp_now": 4
+    "condition": "이슬비",
+    "rain_probability": 100,
+    "temp_max": 8,
+    "temp_min": -3,
+    "temp_now": 5
   }
 }
