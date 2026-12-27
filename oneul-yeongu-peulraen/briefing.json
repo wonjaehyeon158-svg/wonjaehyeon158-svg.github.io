@@ -1,17 +1,22 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-26",
-  "date_label_en": "SAT · DEC 26",
-  "date_label_ko": "12월 26일 토요일",
+  "date": "2026-12-27",
+  "date_label_en": "SUN · DEC 27",
+  "date_label_ko": "12월 27일 일요일",
   "next_deadline": null,
-  "one_liner": "토요일 부산은 맑지만 최고 -2도·최저 -8도로 꽁꽁 얼겠어. 정해진 일정은 없으니 따뜻하게 입고 천천히 쉬어.",
-  "schedule": [],
+  "one_liner": "일요일 부산은 대체로 맑고 최고 2도·최저 -8도로 춥겠어. 부산 근교 당일치기 나갈 거면 단단히 챙겨 입어.",
+  "schedule": [
+    {
+      "time": "",
+      "title": "부산·부산 근교 당일치기 (부산시청 출발 · 검토 중)"
+    }
+  ],
   "weather": {
-    "condition": "맑음",
+    "condition": "대체로 맑음",
     "rain_probability": 0,
-    "temp_max": -2,
+    "temp_max": 2,
     "temp_min": -8,
-    "temp_now": -8
+    "temp_now": -7
   }
 }
