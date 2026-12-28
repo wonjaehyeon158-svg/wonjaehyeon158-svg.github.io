@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-28",
-  "total": 563,
+  "updated_at": "2026-12-29",
+  "total": 564,
   "items": [
+    {
+      "id": "18015559904775614",
+      "type": "like",
+      "category": "쇼핑·템",
+      "title": "흔들어서 변환하는 파일 변환 앱 ShakeDrop",
+      "author": "10b_maker",
+      "date": "2026-12-28",
+      "url": "https://www.threads.com/@10b_maker/post/DhfhbvmmCND",
+      "summary": "파일을 집어 흔든 뒤 원하는 형식 쪽에 떨어뜨리면 변환되는 데스크톱 앱 소개다. 이미지·영상·오디오·PDF·오피스 문서와 HWP까지 다루고, 변환이 오프라인으로 이뤄져 파일을 외부로 올리지 않아도 된다. 맥과 윈도우를 모두 지원하며 한 번 사면 계속 쓰는 방식이라고 한다."
+    },
     {
       "id": "18164326243517173",
       "type": "like",

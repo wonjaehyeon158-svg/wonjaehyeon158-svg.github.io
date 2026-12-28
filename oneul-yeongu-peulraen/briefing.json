@@ -1,11 +1,15 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2026-12-28",
-  "date_label_en": "MON · DEC 28",
-  "date_label_ko": "12월 28일 월요일",
-  "next_deadline": null,
-  "one_liner": "월요일 부산은 구름 조금에 최고 8도·최저 -1도로 어제보다 한결 풀렸어. 연구실 가는 길 가볍게 챙겨 입고, USB LLM 키트 RAM만 확인해줘.",
+  "date": "2026-12-29",
+  "date_label_en": "TUE · DEC 29",
+  "date_label_ko": "12월 29일 화요일",
+  "next_deadline": {
+    "d_day": 2,
+    "date": "2026-12-31",
+    "title": "Supabase $75 크레딧 코드 사용 결정"
+  },
+  "one_liner": "화요일 부산은 맑고 최고 5도·최저 -1도로 꽤 추워. 따뜻하게 입고 연구실 가고, USB LLM 키트 RAM만 알려줘.",
   "schedule": [
     {
       "time": "10:00–17:00",
@@ -17,10 +21,10 @@
     }
   ],
   "weather": {
-    "condition": "구름 조금",
+    "condition": "맑음",
     "rain_probability": 0,
-    "temp_max": 8,
+    "temp_max": 5,
     "temp_min": -1,
-    "temp_now": 3
+    "temp_now": 0
   }
 }
