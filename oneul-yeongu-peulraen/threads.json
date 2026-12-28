@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-27",
-  "total": 562,
+  "updated_at": "2026-12-28",
+  "total": 563,
   "items": [
+    {
+      "id": "18164326243517173",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "AI 본격 사용 전에 읽을 책 추천",
+      "author": "binkhan_lab",
+      "date": "2026-12-26",
+      "url": "https://www.threads.com/@binkhan_lab/post/DhbwRV2GfVn",
+      "summary": "AI를 본격적으로 쓰기 전에 읽으면 좋을 책을 권하는 글이다. 창업 프로그램 1라운드를 통과해 받은 활동비로 책을 대량 구매했는데, 그중 한 권을 소개하는 맥락이다. 책 제목과 추천 이유는 캡션보다 첨부 이미지에 담긴 사진 위주 게시물이다."
+    },
     {
       "id": "18130166500925152",
       "type": "like",
