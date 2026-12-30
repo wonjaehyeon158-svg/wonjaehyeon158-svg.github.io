@@ -674,11 +674,12 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-29": {
-      line: "화요일 부산은 맑고 최고 5도·최저 -1도로 꽤 추워. 따뜻하게 입고 연구실 가고, USB LLM 키트 RAM만 알려줘.",
+    "2026-12-30": {
+      line: "수요일 부산은 대체로 흐리고 최고 9도까지 올라 어제보다 덜 추워. 연구실 가기 전에 Supabase 크레딧 쓸지 오늘 정해두자.",
       items: [
         { time: "10:00–17:00", title: "연구실 필수 근무" },
-        { title: "USB LLM 키트 확인", note: "PC RAM 알려주면 모델 하나로 확정 · USB는 exFAT/NTFS여야 함" }
+        { title: "Paseo 연결 확인", note: "탭 정리 이틀 연속 실패, PC 켜져 있는지" },
+        { title: "USB LLM 키트 확인", note: "PC RAM 알려주면 모델 확정" }
       ]
     }
   };
@@ -688,15 +689,16 @@
      busan: { code: Open-Meteo 날씨 코드, now: 현재 기온(선택), max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-29",
-    busan: { code: 0, now: 0, max: 5, min: -1, rain: 0 }
+    date: "2026-12-30",
+    busan: { code: 3, now: 0, max: 9, min: 3, rain: 0 }
   };
 
   var DEADLINES = [
     { date:"2026-12-17", title:"PSK-이녹스 웨비나", note:"웨비나 마감" },
     { date:"2026-12-18", title:"BK21 대학원 만족도 조사", note:"조사 응답 마감" },
     { date:"2026-12-20", title:"BK21 핵심역량 진단", note:"진단 응답 마감" },
-    { date:"2026-12-21", title:"Google One Basic 100GB 중복 구독 취소 확인", note:"12/21까지 안내받음" }
+    { date:"2026-12-21", title:"Google One Basic 100GB 중복 구독 취소 확인", note:"12/21까지 안내받음" },
+    { date:"2026-12-31", title:"Supabase $75 크레딧 코드 사용 결정", note:"12/31까지 코드 사용 여부 결정" }
   ];
 
   /* ---------- built-in shortcuts (user's own services) ---------- */
@@ -822,7 +824,7 @@
   function weatherInfo(code){
     var map = {
       0:["맑음","sun"], 1:["대체로 맑음","sun"], 2:["부분적으로 흐림","partly"],
-      3:["흐림","cloud"], 45:["안개","fog"], 48:["안개","fog"],
+      3:["대체로 흐림","cloud"], 45:["안개","fog"], 48:["안개","fog"],
       51:["이슬비","rain"], 53:["이슬비","rain"], 55:["이슬비","rain"],
       56:["어는 이슬비","rain"], 57:["어는 이슬비","rain"],
       61:["약한 비","rain"], 63:["비","rain"], 65:["강한 비","rain"],
