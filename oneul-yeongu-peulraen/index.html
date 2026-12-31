@@ -674,12 +674,13 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-30": {
-      line: "수요일 부산은 대체로 흐리고 최고 9도까지 올라 어제보다 덜 추워. 연구실 가기 전에 Supabase 크레딧 쓸지 오늘 정해두자.",
+    "2026-12-31": {
+      line: "2026년 마지막 날 부산은 흐리고 최고 6도라 쌀쌀해. 10시에 적금이랑 가족통장 챙기고, Supabase 크레딧 결정도 오늘 마무리하자.",
       items: [
+        { time: "10:00", title: "적금 넣기 + 카뱅 가족통장에 돈 넣기" },
         { time: "10:00–17:00", title: "연구실 필수 근무" },
-        { title: "Paseo 연결 확인", note: "탭 정리 이틀 연속 실패, PC 켜져 있는지" },
-        { title: "USB LLM 키트 확인", note: "PC RAM 알려주면 모델 확정" }
+        { time: "미정", title: "Supabase $75 크레딧 코드 사용 결정", note: "오늘 12/31 마감" },
+        { time: "미정", title: "Paseo 연결 확인", note: "탭 정리 사흘 연속 실패, PC 켜져 있는지" }
       ]
     }
   };
@@ -689,8 +690,8 @@
      busan: { code: Open-Meteo 날씨 코드, now: 현재 기온(선택), max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-30",
-    busan: { code: 3, now: 0, max: 9, min: 3, rain: 0 }
+    date: "2026-12-31",
+    busan: { code: 3, now: 4, max: 6, min: 3, rain: 2 }
   };
 
   var DEADLINES = [

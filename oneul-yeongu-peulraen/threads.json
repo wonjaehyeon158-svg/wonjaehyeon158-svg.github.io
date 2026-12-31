@@ -1,7 +1,17 @@
 {
-  "updated_at": "2026-12-30",
-  "total": 565,
+  "updated_at": "2026-12-31",
+  "total": 566,
   "items": [
+    {
+      "id": "18002016816063606",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "Colab에서 96GB VRAM GPU 쓰는 법",
+      "author": "j.g_y_",
+      "date": "2026-12-29",
+      "url": "https://www.threads.com/@j.g_y_/post/DhkER66iOhI",
+      "summary": "Google AI Pro나 Colab Pro 구독자는 Colab에서 G4 런타임을 골라 96GB VRAM을 가진 RTX PRO 6000 Blackwell GPU를 구독 포함 컴퓨팅 유닛으로 쓸 수 있다는 소개다. H100보다 메모리가 커서 30B급 이상 오픈소스 LLM이나 비디오 모델을 테스트하기에 유리하다는 내용이다."
+    },
     {
       "id": "18133835026646644",
       "type": "like",
