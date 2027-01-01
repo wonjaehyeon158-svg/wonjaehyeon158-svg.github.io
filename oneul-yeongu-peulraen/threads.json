@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-31",
-  "total": 566,
+  "updated_at": "2027-01-01",
+  "total": 568,
   "items": [
+    {
+      "id": "18115034375620481",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "슬랙 뮤즈 답장을 5초대로 줄인 방법",
+      "author": "lndsy.yoo",
+      "date": "2026-12-30",
+      "url": "https://www.threads.com/@lndsy.yoo/post/Dhmc6G0CZTR",
+      "summary": "슬랙에 뮤즈를 초대해 일정 간격으로 새 메시지를 확인하게 하는 폴링 방식은 답장이 느리다는 지적이다. 대신 Muse Gadget SDK로 연결 방식을 바꾸면 답장까지 걸리던 시간이 2분 40초에서 5.44초로 줄었다는 실측 사례를 공유한다. 슬랙 연동 속도를 개선하려는 사람에게 참고가 되는 글이다."
+    },
+    {
+      "id": "18118698524268852",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "포테토가 공유한 최신 프롬프트 이미지",
+      "author": "appcast",
+      "date": "2026-12-30",
+      "url": "https://www.threads.com/@appcast/post/DhmJMdhHtbY",
+      "summary": "스페이스X 포테토가 요즘 쓰는 새 프롬프트를 소개하는 짧은 글이다. 캡션 자체는 한 줄뿐이라 프롬프트의 실제 내용은 첨부 이미지에 담긴 사진 위주 게시물이다."
+    },
     {
       "id": "18002016816063606",
       "type": "like",

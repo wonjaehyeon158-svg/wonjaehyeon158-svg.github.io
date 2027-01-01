@@ -674,13 +674,12 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2026-12-31": {
-      line: "2026년 마지막 날 부산은 흐리고 최고 6도라 쌀쌀해. 10시에 적금이랑 가족통장 챙기고, Supabase 크레딧 결정도 오늘 마무리하자.",
+    "2027-01-01": {
+      line: "새해 첫날 부산은 맑지만 최고 3도, 아침 -7도라 많이 추워. 정해진 일정은 없으니 Paseo 연결이랑 Cloudflare 결정만 가볍게 챙기고 쉬어.",
       items: [
-        { time: "10:00", title: "적금 넣기 + 카뱅 가족통장에 돈 넣기" },
-        { time: "10:00–17:00", title: "연구실 필수 근무" },
-        { time: "미정", title: "Supabase $75 크레딧 코드 사용 결정", note: "오늘 12/31 마감" },
-        { time: "미정", title: "Paseo 연결 확인", note: "탭 정리 사흘 연속 실패, PC 켜져 있는지" }
+        { time: "미정", title: "Paseo 연결 확인", note: "탭 정리 나흘 연속 HTTP 502 실패, PC·데몬 켜져 있는지" },
+        { time: "미정", title: "Cloudflare D1 한도 대응 결정", note: "오늘 07:21 한도 초과, 09:00 리셋. Workers Paid 전환 vs 읽기량 점검" },
+        { time: "미정", title: "반도체 뉴스 오후판 푸시 승인", note: "12/31 오후 4건 준비됐으나 푸시 승인 시간 초과로 공개 주소는 오전판" }
       ]
     }
   };
@@ -690,16 +689,16 @@
      busan: { code: Open-Meteo 날씨 코드, now: 현재 기온(선택), max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2026-12-31",
-    busan: { code: 3, now: 4, max: 6, min: 3, rain: 2 }
+    date: "2027-01-01",
+    busan: { code: 1, now: -7, max: 3, min: -7, rain: 0 }
   };
 
   var DEADLINES = [
-    { date:"2026-12-17", title:"PSK-이녹스 웨비나", note:"웨비나 마감" },
-    { date:"2026-12-18", title:"BK21 대학원 만족도 조사", note:"조사 응답 마감" },
-    { date:"2026-12-20", title:"BK21 핵심역량 진단", note:"진단 응답 마감" },
-    { date:"2026-12-21", title:"Google One Basic 100GB 중복 구독 취소 확인", note:"12/21까지 안내받음" },
-    { date:"2026-12-31", title:"Supabase $75 크레딧 코드 사용 결정", note:"12/31까지 코드 사용 여부 결정" }
+    { date:"2027-01-03", title:"짐워크 PRO 만료", note:"만료 예정" },
+    { date:"2027-01-05", title:"Arch Calendar 구독 자동 갱신", note:"유지·취소 여부 미확인" },
+    { date:"2027-01-07", title:"BK21 PNU-STAR 선발 마감 17:00", note:"PLATO 비밀글 업로드" },
+    { date:"2027-01-07", title:"과기정통부 AI 연구동료 경진대회 마감 18:00", note:"Track 1·2" },
+    { date:"2027-01-15", title:"Claude Pro 만료", note:"취소됨, 이날 만료" }
   ];
 
   /* ---------- built-in shortcuts (user's own services) ---------- */
