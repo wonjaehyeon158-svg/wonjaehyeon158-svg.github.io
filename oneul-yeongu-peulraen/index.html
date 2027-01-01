@@ -674,12 +674,11 @@
      }
      지난 날짜는 지워도 되고, 며칠치를 미리 넣어 둬도 됨. */
   var SCHEDULE = {
-    "2027-01-01": {
-      line: "새해 첫날 부산은 맑지만 최고 3도, 아침 -7도라 많이 추워. 정해진 일정은 없으니 Paseo 연결이랑 Cloudflare 결정만 가볍게 챙기고 쉬어.",
+    "2027-01-02": {
+      line: "토요일 부산은 오전에 눈 소식이 있고 최고 5도, 최저 -5도라 바람까지 차가워. 정해진 일정은 없으니 Paseo 연결이랑 Cloudflare 결정만 가볍게 챙기고 따뜻하게 쉬어.",
       items: [
-        { time: "미정", title: "Paseo 연결 확인", note: "탭 정리 나흘 연속 HTTP 502 실패, PC·데몬 켜져 있는지" },
-        { time: "미정", title: "Cloudflare D1 한도 대응 결정", note: "오늘 07:21 한도 초과, 09:00 리셋. Workers Paid 전환 vs 읽기량 점검" },
-        { time: "미정", title: "반도체 뉴스 오후판 푸시 승인", note: "12/31 오후 4건 준비됐으나 푸시 승인 시간 초과로 공개 주소는 오전판" }
+        { time: "미정", title: "Paseo 연결 확인", note: "탭 정리 닷새 연속 HTTP 502 실패, PC·데몬 켜져 있는지" },
+        { time: "미정", title: "Cloudflare D1 한도 대응 결정", note: "1/1 두 번 한도 초과, Workers Paid 전환 vs 읽기량 점검" }
       ]
     }
   };
@@ -689,8 +688,8 @@
      busan: { code: Open-Meteo 날씨 코드, now: 현재 기온(선택), max: 최고 기온, min: 최저 기온, rain: 비 올 확률(%) }
      열 때 직접 가져오기를 먼저 시도하고, 실패하면 이 값을 "아침 기준"으로 보여줌. */
   var WEATHER = {
-    date: "2027-01-01",
-    busan: { code: 1, now: -7, max: 3, min: -7, rain: 0 }
+    date: "2027-01-02",
+    busan: { code: 85, now: -2, max: 5, min: -5, rain: 40 }
   };
 
   var DEADLINES = [

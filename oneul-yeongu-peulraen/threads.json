@@ -1,7 +1,17 @@
 {
-  "updated_at": "2027-01-01",
-  "total": 568,
+  "updated_at": "2027-01-02",
+  "total": 569,
   "items": [
+    {
+      "id": "17923289550538820",
+      "type": "like",
+      "category": "AI·에이전트",
+      "title": "맥북 노치를 누르면 뜨는 메모장",
+      "author": "dryflowww",
+      "date": "2026-12-31",
+      "url": "https://www.threads.com/@dryflowww/post/DhpMchqGDJz",
+      "summary": "맥북 노치 영역을 눌러 여는 메모 앱을 소개하는 글이다. 아침에는 오늘 할 일이 먼저 보이고, 일하다 잊을 때쯤 다시 알려주는 방식으로 하루 일정을 챙긴다는 설명이다. 영상과 이미지가 함께 있는 캐러셀 게시물이라 실제 사용 모습은 첨부에서 확인할 수 있다."
+    },
     {
       "id": "18115034375620481",
       "type": "like",

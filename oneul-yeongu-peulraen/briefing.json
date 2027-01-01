@@ -1,34 +1,30 @@
 {
   "app_url": "https://wonjaehyeon158-svg.github.io/oneul-yeongu-peulraen/",
   "city": "부산",
-  "date": "2027-01-01",
-  "date_label_en": "FRI · JAN 1",
-  "date_label_ko": "1월 1일 금요일",
+  "date": "2027-01-02",
+  "date_label_en": "SAT · JAN 2",
+  "date_label_ko": "1월 2일 토요일",
   "next_deadline": {
-    "d_day": 2,
+    "d_day": 1,
     "date": "2027-01-03",
     "title": "짐워크 PRO 만료"
   },
-  "one_liner": "새해 첫날 부산은 맑지만 최고 3도, 아침 -7도라 많이 추워. 정해진 일정은 없으니 Paseo 연결이랑 Cloudflare 결정만 가볍게 챙기고 쉬어.",
+  "one_liner": "토요일 부산은 오전에 눈 소식이 있고 최고 5도, 최저 -5도라 바람까지 차가워. 정해진 일정은 없으니 Paseo 연결이랑 Cloudflare 결정만 가볍게 챙기고 따뜻하게 쉬어.",
   "schedule": [
     {
       "time": "",
-      "title": "Paseo 연결 확인 (탭 정리 나흘 연속 HTTP 502, PC·데몬 확인)"
+      "title": "Paseo 연결 확인 (탭 정리 닷새 연속 HTTP 502, PC·데몬 확인)"
     },
     {
       "time": "",
-      "title": "Cloudflare D1 한도 대응 결정 (오늘 07:21 초과, 09:00 리셋)"
-    },
-    {
-      "time": "",
-      "title": "반도체 뉴스 오후판 푸시 승인 (12/31 오후 4건, 공개 주소는 오전판)"
+      "title": "Cloudflare D1 한도 대응 결정 (1/1 두 번 초과, Paid 전환 vs 점검)"
     }
   ],
   "weather": {
-    "condition": "대체로 맑음",
-    "rain_probability": 0,
-    "temp_max": 3,
-    "temp_min": -7,
-    "temp_now": -7
+    "condition": "오전 눈",
+    "rain_probability": 40,
+    "temp_max": 5,
+    "temp_min": -5,
+    "temp_now": -2
   }
 }
